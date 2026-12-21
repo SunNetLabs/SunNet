@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <PublishAot>true</PublishAot>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- The name of the mod's folder and of its settings: no other mod may have it. -->
+    <SunNetModId>my-mod</SunNetModId>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="SunNet" Version="0.1.0-preview.1" />
+  </ItemGroup>
+</Project>

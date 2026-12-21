@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- dotnet new sunnet-mod: the projects under this folder are packed as they are, never built here. -->
+  <PropertyGroup>
+    <PackageType>Template</PackageType>
+    <Description>A new mod in C# for the PC port of Super Mario Sunshine: dotnet new sunnet-mod.</Description>
+    <IsPackable>true</IsPackable>
+    <IncludeBuildOutput>false</IncludeBuildOutput>
+    <IncludeContentInPack>true</IncludeContentInPack>
+    <ContentTargetFolders>content</ContentTargetFolders>
+    <EnableDefaultItems>false</EnableDefaultItems>
+    <!-- A package without a library. -->
+    <NoWarn>$(NoWarn);NU5128;NU5110;NU5111</NoWarn>
+    <NoDefaultExcludes>true</NoDefaultExcludes>
+  </PropertyGroup>
+  <ItemGroup>
+    <Content Include="sunnet-mod/**" />
+  </ItemGroup>
+</Project>
