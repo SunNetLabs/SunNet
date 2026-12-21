@@ -12,5 +12,6 @@
     <!-- The C# of the .NET SDK a native mod is built with (Directory.Packages.props has the older one of the generator). -->
     <PackageReference Include="Microsoft.CodeAnalysis.CSharp" VersionOverride="5.12.0" />
     <ProjectReference Include="../SunNet/SunNet.csproj" />
+    <ProjectReference Include="../SunNet.Engine/SunNet.Engine.csproj" />
   </ItemGroup>
 </Project>

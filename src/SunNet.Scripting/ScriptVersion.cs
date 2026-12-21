@@ -1,5 +1,4 @@
 using System.Reflection;
-using System.Runtime.Loader;
 using SunNet.Hosting;
 
 namespace SunNet.Scripting;
@@ -25,8 +24,8 @@ internal sealed class ScriptVersion
     /// <exception cref="ScriptException">It has no mod, or several.</exception>
     public static ScriptVersion Open(string name, byte[] library)
     {
-        var context = new AssemblyLoadContext(name);
-        Assembly sunnet = context.LoadFromAssemblyPath(typeof(Mod).Assembly.Location);
+        var context = new ScriptContext(name);
+        Assembly sunnet = context.LoadFromAssemblyName(typeof(Mod).Assembly.GetName());
         Type mod = sunnet.GetType(typeof(Mod).FullName!, true)!;
         Type[] found = [.. context.LoadFromStream(new MemoryStream(library)).GetTypes().Where(t => !t.IsAbstract && t.IsSubclassOf(mod))];
         return found switch

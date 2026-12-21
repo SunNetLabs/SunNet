@@ -6,6 +6,7 @@ using Microsoft.CodeAnalysis;
 using Microsoft.CodeAnalysis.CSharp;
 using Microsoft.CodeAnalysis.Emit;
 using Microsoft.CodeAnalysis.Text;
+using SunNet.Engine;
 
 namespace SunNet.Scripting;
 
@@ -97,7 +98,7 @@ internal static class ScriptCompiler
     private static string Key((string Path, string Text)[] sources)
     {
         using var hash = IncrementalHash.CreateHash(HashAlgorithmName.SHA256);
-        foreach (Type type in new[] { typeof(ScriptCompiler), typeof(Mod), typeof(CSharpCompilation), typeof(object) })
+        foreach (Type type in new[] { typeof(ScriptCompiler), typeof(Mod), typeof(GameClass), typeof(CSharpCompilation), typeof(object) })
         {
             hash.AppendData(type.Module.ModuleVersionId.ToByteArray());
         }
@@ -117,6 +118,7 @@ internal static class ScriptCompiler
             .. ((string)AppContext.GetData("TRUSTED_PLATFORM_ASSEMBLIES")!).Split(Path.PathSeparator)
                 .Where(p => string.Equals(Path.GetDirectoryName(p), framework, StringComparison.OrdinalIgnoreCase))
                 .Select(p => MetadataReference.CreateFromFile(p)),
-            MetadataReference.CreateFromFile(typeof(Mod).Assembly.Location)];
+            MetadataReference.CreateFromFile(typeof(Mod).Assembly.Location),
+            MetadataReference.CreateFromFile(typeof(GameClass).Assembly.Location)];
     }
 }

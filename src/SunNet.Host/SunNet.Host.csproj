@@ -19,7 +19,7 @@
     <MSBuild Projects="../SunNet.Scripting/SunNet.Scripting.csproj" Targets="Restore" Properties="Configuration=$(Configuration);RuntimeIdentifier=$(RuntimeIdentifier);SelfContained=false;PublishReadyToRun=true;MSBuildRestoreSessionId=$([System.Guid]::NewGuid())" />
     <MSBuild Projects="../SunNet.Scripting/SunNet.Scripting.csproj" Targets="Publish" Properties="Configuration=$(Configuration);RuntimeIdentifier=$(RuntimeIdentifier);SelfContained=false;PublishReadyToRun=true;PublishDir=$(SunNetScriptingFolder)" />
     <ItemGroup>
-      <ScriptingFile Include="$(SunNetScriptingFolder)**" Exclude="$(SunNetScriptingFolder)**/*.pdb" />
+      <ScriptingFile Include="$(SunNetScriptingFolder)**" Exclude="$(SunNetScriptingFolder)**/*.pdb;$(SunNetScriptingFolder)**/*.xml" />
       <DotNetFile Include="$(DotNetFolder)/$(RuntimeFolder)**" Base="$(RuntimeFolder)" />
       <DotNetFile Include="$(DotNetFolder)/$(HostFolder)**" Base="$(HostFolder)" />
       <DotNetFile Include="$(DotNetFolder)/LICENSE.txt;$(DotNetFolder)/ThirdPartyNotices.txt" />
