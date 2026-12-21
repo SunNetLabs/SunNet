@@ -21,7 +21,7 @@ public sealed class SmokeEngine : Mod
 
     protected override void OnLoad()
     {
-        Checks.Expect("reading", "calling", "lists", "making", "running", "leaving", "second stage");
+        Checks.Expect("reading", "calling", "lists", "making", "hooks", "running", "leaving", "second stage");
         var watch = Stopwatch.StartNew();
         GameProgram game = GameProgram.Current;
         Log.Info($"SMOKE the game was read in {watch.ElapsedMilliseconds} ms");
@@ -65,7 +65,7 @@ public sealed class SmokeEngine : Mod
 
         if (_ticks % 100 == 0)
         {
-            Log.Info($"SMOKE {Checks.Verdict}, tick {_ticks}, stage {_stages}, {LevelCoin.Performed} performs of coins, {CircleCoin.Turns} turns");
+            Log.Info($"SMOKE {Checks.Verdict}, tick {_ticks}, stage {_stages}, {LevelCoin.Performed} performs of coins, {CircleCoin.Turns} turns, {Hooks.Performs} hooked performs, {Hooks.Jumps} jumps");
         }
     }
 
@@ -84,6 +84,9 @@ public sealed class SmokeEngine : Mod
                 break;
             case 2203:
                 Make();
+                break;
+            case 2204:
+                Hooks.Check();
                 break;
             case 2400:
                 Run();

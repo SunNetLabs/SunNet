@@ -1,4 +1,5 @@
 using System.Diagnostics;
+using System.Reflection;
 using SunNet.Hosting;
 using SunNet.Native;
 using SunNet.Scripting;
@@ -12,6 +13,7 @@ public sealed class ScriptTests : IDisposable
     private readonly string _root = Directory.CreateTempSubdirectory("sunnet-script").FullName;
     private readonly string _folder;
     private readonly string _cache;
+    private readonly List<string> _told = [];
 
     public ScriptTests()
     {
@@ -33,7 +35,7 @@ public sealed class ScriptTests : IDisposable
         Write("main.cs", Mod("Log.Info(\"fine\");"));
         Write("inner/Other.cs", "class Other\n{\n    int Wrong() => \"text\";\n}");
         Write("obj/Left.cs", "nothing to compile");
-        ScriptException error = Assert.Throws<ScriptException>(() => ScriptCompiler.Compile("test", _folder, _cache));
+        ScriptException error = Assert.Throws<ScriptException>(() => ScriptCompiler.Compile("test", _folder, _cache, _told.Add));
         Assert.Equal([$"{Path.Combine("inner", "Other.cs")}(3,20): CS0029: Cannot implicitly convert type 'string' to 'int'"], error.Errors);
     }
 
@@ -41,11 +43,11 @@ public sealed class ScriptTests : IDisposable
     public void TheSameFilesAreCompiledOnce()
     {
         Write("main.cs", Mod("Log.Info(\"one\");"));
-        byte[] first = ScriptCompiler.Compile("test", _folder, _cache);
+        byte[] first = ScriptCompiler.Compile("test", _folder, _cache, _told.Add);
         File.WriteAllBytes(Path.Combine(_cache, "test.dll"), [1, 2, 3]);
-        Assert.Equal([1, 2, 3], ScriptCompiler.Compile("test", _folder, _cache));
+        Assert.Equal([1, 2, 3], ScriptCompiler.Compile("test", _folder, _cache, _told.Add));
         Write("main.cs", Mod("Log.Info(\"two\");"));
-        Assert.True(ScriptCompiler.Compile("test", _folder, _cache).Length > first.Length / 2);
+        Assert.True(ScriptCompiler.Compile("test", _folder, _cache, _told.Add).Length > first.Length / 2);
     }
 
     [Theory]
@@ -55,8 +57,22 @@ public sealed class ScriptTests : IDisposable
     public void AScriptIsOneMod(string source, string expected)
     {
         Write("main.cs", source);
-        ScriptException error = Assert.Throws<ScriptException>(() => ScriptVersion.Open("test", ScriptCompiler.Compile("test", _folder, _cache)));
+        ScriptException error = Assert.Throws<ScriptException>(() => ScriptVersion.Open("test", ScriptCompiler.Compile("test", _folder, _cache, _told.Add)));
         Assert.Contains(expected, error.Message, StringComparison.Ordinal);
+    }
+
+    [Fact]
+    public void TheHooksOfAScriptAreWritten()
+    {
+        const string Hook = "using SunNet.Engine; class A : Mod { protected override void OnLoad() { } [Hook(typeof(TMario), \"$\")] private int H(TMario mario) => 1; }";
+        Write("main.cs", Hook.Replace("$", "ascend", StringComparison.Ordinal));
+        byte[] library = ScriptCompiler.Compile("test", _folder, _cache, _told.Add);
+        Assert.StartsWith("main.cs(1,120): SUNNET008: The game's compiler put copies of TMario.ascend", Assert.Single(_told), StringComparison.Ordinal);
+        Assert.NotNull(Assembly.Load(library).GetType("SunNetHooks"));
+
+        Write("main.cs", Hook.Replace("$", "ascent", StringComparison.Ordinal));
+        ScriptException error = Assert.Throws<ScriptException>(() => ScriptCompiler.Compile("test", _folder, _cache, _told.Add));
+        Assert.StartsWith("main.cs(1,120): SUNNET005: The game has no function TMario.ascent", Assert.Single(error.Errors), StringComparison.Ordinal);
     }
 
     [Fact]

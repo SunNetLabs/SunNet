@@ -30,7 +30,11 @@ public sealed class EngineScript : Mod
 {
     private const int Coins = 5;
 
+    // The version before this one has its hook taken away, or this would add to it.
+    private const float Bonus = 20;
+
     private int _ticks;
+    private int _performs;
 
     protected override void OnLoad()
     {
@@ -40,6 +44,17 @@ public sealed class EngineScript : Mod
         Events.PadRead += e => e.Pads[0].Buttons |= _ticks % 40 < 5 ? PadButtons.A : 0;
         Events.Tick += _ => OnTick();
     }
+
+    [Hook(typeof(TMario), nameof(TMario.perform))]
+    private void OnPerform(Action<TMario, uint, TGraphics> original, TMario mario, uint cue, TGraphics graphics)
+    {
+        _performs++;
+        original(mario, cue, graphics);
+    }
+
+    // The smoke test of the engine hooks it as well, and throws there: this gets the game's own then.
+    [Hook(typeof(TMario), nameof(TMario.getPumpFrame))]
+    private static float OnPump(Func<TMario, float> original, TMario mario) => original(mario) + Bonus;
 
     private void OnTick()
     {
@@ -64,7 +79,9 @@ public sealed class EngineScript : Mod
 
         if (_ticks == 400)
         {
-            Log.Info($"ENGINE SCRIPT {(RoundCoin.Turns > 0 ? "good" : "BAD")} with {Coins}: {RoundCoin.Turns} turns");
+            float pump = Scene.Mario!.getPumpFrame();
+            bool isGood = RoundCoin.Turns > 0 && _performs > 400 && pump == Bonus;
+            Log.Info($"ENGINE SCRIPT {(isGood ? "good" : "BAD")} with {Coins}: {RoundCoin.Turns} turns, {_performs} hooked performs, a pump of {pump}");
         }
     }
 }
