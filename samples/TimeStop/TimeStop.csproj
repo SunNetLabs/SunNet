@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- For the editor only: the game compiles the .cs files itself. -->
+  <Import Project="../Mod.props" />
+  <ItemGroup>
+    <ProjectReference Include="../../src/SunNet.Engine/SunNet.Engine.csproj" />
+  </ItemGroup>
+</Project>

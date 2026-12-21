@@ -173,5 +173,5 @@ It is told only of the kinds in the third number: `0x80000000` is Mario, `0x4000
 
 - **A function that the compiler wrote inside those that call it**: `getModel()` is nowhere in the game's build. Use the field it reads, `mModel`.
 - **Overrides of a second base class**: only the functions of the first line of classes can be overridden.
-- **Functions that are not virtual cannot be replaced yet.** Hooks are the next stage of the [roadmap](roadmap.md).
+- **An override is for the objects of your class only.** To change what a function does for all, or one that is not virtual, [hook it](hooks.md).
 - **Windows x64 only**, as the launcher builds the game there.

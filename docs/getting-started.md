@@ -19,7 +19,7 @@ A mod is made in one of two ways. Both have the same API:
 
 Start with a script. Its class goes into a native mod as it is, the day you want to give it to players.
 
-Players of a native mod need none of this: a mod is one file of about 1 MB, a `mod.ini`, and your images and sounds.
+Players of a native mod need none of this: a mod is one file of about 1 MB (3 with the game's own classes), a `mod.ini`, and your images and sounds.
 
 ## Get SunNet
 
@@ -218,7 +218,7 @@ Data that comes with the mod is under `Mod.Folder`.
 | `Net` | Multiplayer games: commands of the host for the players' games |
 | `CustomEvent`, `Services` | Talk to other mods |
 
-**[The game's own objects](game-objects.md)** goes further: the classes of the game itself in C#, to change what a coin does or make an actor the game never had.
+**[The game's own objects](game-objects.md)** goes further: the classes of the game itself in C#, to change what a coin does or make an actor the game never had. **[Hooks](hooks.md)** put a method of yours in place of any of 12,400 functions of the game.
 
 [samples/AirJump](../samples/AirJump/AirJumpMod.cs) is a whole mod in a hundred lines: a jump in the air on FLUDD's water, with settings, a key, a panel, a sound and a splash.
 

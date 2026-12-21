@@ -1,6 +1,6 @@
 # Roadmap
 
-SunNet stays private until its three stages are complete.
+The three stages are complete. What comes next is what mods need.
 
 ## Stage 1: the game's mod API
 
@@ -22,7 +22,10 @@ SunNet stays private until its three stages are complete.
 
 ## Stage 3: hooks
 
-- [ ] Run C# before, after or in place of the game's functions
+- [x] C# before, after or in place of 12,400 of the game's functions, by their names: `[Hook]`
+- [x] Several mods on one function, in a clear order, and hooks that go with their mod
+- [x] The build says when the game has copies of a function that a hook does not reach
+- [x] All of it in scripts too
 
 ## Known limits
 
@@ -32,5 +35,7 @@ SunNet stays private until its three stages are complete.
 - Each version of a script stays in memory until the game closes: the game may still hold an address in it. It is small, and only making a script does it.
 - Scripts cannot use NuGet packages.
 - The game's own objects may change with any update of the game. What is gone is told by name.
+- A hook does not reach the copies of a function that the game's compiler wrote inside of others, and takes a whole function, never the middle of one. See [hooks](hooks.md).
+- .NET 11.0.1 fails to make a native mod that reads or writes a static `Vector3` field: "Code generation failed for method". Keep it in the mod's class.
 - Only the functions of the first line of base classes can be overridden, and only virtual ones.
 - Only Windows x64 is tested. Linux and macOS mods have to be published on those systems.

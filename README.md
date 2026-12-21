@@ -19,11 +19,12 @@ public sealed class HighJumpMod : Mod
 SunNet is in development: see the [roadmap](docs/roadmap.md) for what is there and what is next.
 
 - **Scripts load again as you save them**, while the game runs, and show their errors over it.
-- **Finished mods are native libraries** of about 1 MB: players install nothing but the mod.
+- **Finished mods are native libraries** of about 1 MB, 3 with the game's own classes: players install nothing but the mod.
 - **Everything the game's mod API has**: 76 events, Mario, the camera, drawing, settings, water, models, multiplayer.
 - **The game's own classes**, in C#: read them, call them, derive from them, and [make actors the game never had](docs/game-objects.md).
+- **Hooks**: a method of yours before, after or in place of [12,400 functions of the game](docs/hooks.md), with one attribute.
 - **Your exceptions never close the game**, and `await` comes back to its thread.
-- **[samples/AirJump](samples/AirJump/AirJumpMod.cs)** is a whole mod to read and play, [samples/Glide](samples/Glide/main.cs) a script, and [samples/Buddy](samples/Buddy/Buddy.cs) a new actor.
+- **[samples/AirJump](samples/AirJump/AirJumpMod.cs)** is a whole mod to read and play, [samples/Glide](samples/Glide/main.cs) a script, [samples/Buddy](samples/Buddy/Buddy.cs) a new actor, and [samples/TimeStop](samples/TimeStop/main.cs) stops time with two hooks.
 
 What the library has no easy way for is in `SunNet.Native`: every function of the mod API, as in C.
 
@@ -32,8 +33,8 @@ What the library has no easy way for is in `SunNet.Native`: every function of th
 | Folder | |
 | --- | --- |
 | `src/SunNet` | The library. `Native` is the mod API as in C, `Hosting` what runs a mod. |
-| `src/SunNet.Engine` | The game's own classes. `Generated` is all of them, `Symbols` reads the game's debug information. |
-| `src/SunNet.Generators` | Writes the functions the game calls into each mod, and notes what its classes override. |
+| `src/SunNet.Engine` | The game's own classes. `Generated` is all of them, `Symbols` reads the game's debug information, `Machine` writes the code of the hooks. |
+| `src/SunNet.Generators` | Writes the functions the game calls into each mod, notes what its classes override, and writes its hooks. |
 | `src/SunNet.Scripting` | Compiles the scripts and loads them again. Runs on the .NET that `SunNet.Host` carries. |
 | `src/SunNet.Host` | The mod that starts .NET in the game for the scripts. |
 | `templates` | The projects `dotnet new sunnet-mod` and `dotnet new sunnet-script` make. |

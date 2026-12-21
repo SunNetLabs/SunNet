@@ -24,5 +24,6 @@
     <Project Path="samples/Buddy/Buddy.csproj" />
     <Project Path="samples/Glide/Glide.csproj" />
     <Project Path="samples/HelloSunshine/HelloSunshine.csproj" />
+    <Project Path="samples/TimeStop/TimeStop.csproj" />
   </Folder>
 </Solution>
