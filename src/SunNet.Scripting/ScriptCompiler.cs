@@ -7,6 +7,7 @@ using Microsoft.CodeAnalysis.CSharp;
 using Microsoft.CodeAnalysis.Emit;
 using Microsoft.CodeAnalysis.Text;
 using SunNet.Engine;
+using SunNet.Generators;
 
 namespace SunNet.Scripting;
 
@@ -38,8 +39,9 @@ internal static class ScriptCompiler
     /// <param name="name">The script's id.</param>
     /// <param name="folder">Its folder.</param>
     /// <param name="cache">Where compiled scripts are kept.</param>
+    /// <param name="warn">Takes what its author should know of the hooks, when it is compiled.</param>
     /// <exception cref="ScriptException">The compiler refuses it.</exception>
-    public static byte[] Compile(string name, string folder, string cache)
+    public static byte[] Compile(string name, string folder, string cache, Action<string> warn)
     {
         FileInfo[] files = ScriptSources.Find(folder);
         if (files.Length == 0)
@@ -55,7 +57,7 @@ internal static class ScriptCompiler
             return File.ReadAllBytes(library);
         }
 
-        byte[] compiled = Compile(name, folder, sources);
+        byte[] compiled = Compile(name, folder, sources, warn);
         _ = Directory.CreateDirectory(cache);
 
         // The key last: without it, a file cut short is not taken for a whole one.
@@ -65,17 +67,30 @@ internal static class ScriptCompiler
         return compiled;
     }
 
-    private static byte[] Compile(string name, string folder, (string Path, string Text)[] sources)
+    private static byte[] Compile(string name, string folder, (string Path, string Text)[] sources, Action<string> warn)
     {
         IEnumerable<SyntaxTree> trees = sources.Select(s => CSharpSyntaxTree.ParseText(SourceText.From(s.Text, Encoding.UTF8), Parsing, s.Path))
             .Prepend(CSharpSyntaxTree.ParseText(SourceText.From(GlobalUsings, Encoding.UTF8), Parsing));
         var compilation = CSharpCompilation.Create(name, trees, References.Value, Options);
+
+        // The overrides need nothing written here: a script finds them as it runs.
+        _ = CSharpGeneratorDriver.Create([new HookGenerator().AsSourceGenerator()], parseOptions: Parsing).RunGeneratorsAndUpdateCompilation(compilation, out Compilation whole, out ImmutableArray<Diagnostic> told);
         using var library = new MemoryStream();
-        EmitResult result = compilation.Emit(library, options: new EmitOptions(debugInformationFormat: DebugInformationFormat.Embedded));
-        return result.Success ? library.ToArray()
-            : throw new ScriptException([.. result.Diagnostics.Where(d => d.Severity == DiagnosticSeverity.Error)
+        EmitResult result = whole.Emit(library, options: new EmitOptions(debugInformationFormat: DebugInformationFormat.Embedded));
+        Diagnostic[] errors = [.. result.Diagnostics.Concat(told).Where(d => d.Severity == DiagnosticSeverity.Error)];
+        if (errors.Length > 0)
+        {
+            throw new ScriptException([.. errors
                 .OrderBy(d => d.Location.SourceTree?.FilePath, StringComparer.Ordinal).ThenBy(d => d.Location.SourceSpan.Start)
                 .Take(MostErrors).Select(d => Describe(d, folder))]);
+        }
+
+        foreach (Diagnostic warning in told.Where(d => d.Severity == DiagnosticSeverity.Warning))
+        {
+            warn(Describe(warning, folder));
+        }
+
+        return library.ToArray();
     }
 
     /// <summary>"main.cs(12,5): CS1002: ; expected".</summary>
@@ -98,7 +113,7 @@ internal static class ScriptCompiler
     private static string Key((string Path, string Text)[] sources)
     {
         using var hash = IncrementalHash.CreateHash(HashAlgorithmName.SHA256);
-        foreach (Type type in new[] { typeof(ScriptCompiler), typeof(Mod), typeof(GameClass), typeof(CSharpCompilation), typeof(object) })
+        foreach (Type type in new[] { typeof(ScriptCompiler), typeof(Mod), typeof(GameClass), typeof(HookGenerator), typeof(CSharpCompilation), typeof(object) })
         {
             hash.AppendData(type.Module.ModuleVersionId.ToByteArray());
         }

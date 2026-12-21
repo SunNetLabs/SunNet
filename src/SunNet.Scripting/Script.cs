@@ -49,7 +49,7 @@ internal sealed class Script(string id, string folder, string cache, nint handle
         long start = Stopwatch.GetTimestamp();
         try
         {
-            return new BuiltScript(ScriptVersion.Open(Id, ScriptCompiler.Compile(Id, folder, cache)), [], Stopwatch.GetElapsedTime(start));
+            return new BuiltScript(ScriptVersion.Open(Id, ScriptCompiler.Compile(Id, folder, cache, w => log(LogLevel.Warn, w))), [], Stopwatch.GetElapsedTime(start));
         }
         catch (ScriptException e)
         {
