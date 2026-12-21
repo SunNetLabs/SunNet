@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Writes the *.g.cs files of src/SunNet and tests/SunNet.Tests from external/sms-mod-sdk/sms_mod.h. Needs clang.
+       Run from the root of the repository: dotnet run (project) tools/SunNet.Bindings -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+</Project>

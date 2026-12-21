@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Run in the real game by tools/SunNet.GameRunner: checks the bindings against it, and says so in its log. -->
+  <Import Project="../../samples/Mod.props" />
+  <PropertyGroup>
+    <SunNetModId>sunnet-smoke</SunNetModId>
+  </PropertyGroup>
+</Project>

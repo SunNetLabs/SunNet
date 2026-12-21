@@ -1,0 +1,11 @@
+<Project>
+  <!-- The projects of src/ keep one type per file (SA1402), in a file named after it (SA1649). .editorconfig turns these two
+       rules into errors and every other StyleCop rule off. -->
+  <PropertyGroup>
+    <SunNetProjectPath>$([MSBuild]::MakeRelative('$(MSBuildThisFileDirectory)', '$(MSBuildProjectDirectory)').Replace('\', '/'))</SunNetProjectPath>
+  </PropertyGroup>
+  <ItemGroup Condition="$(SunNetProjectPath.StartsWith('src/'))">
+    <PackageReference Include="StyleCop.Analyzers" PrivateAssets="all" />
+    <AdditionalFiles Include="$(MSBuildThisFileDirectory)src/stylecop.json" Link="stylecop.json" Visible="false" />
+  </ItemGroup>
+</Project>

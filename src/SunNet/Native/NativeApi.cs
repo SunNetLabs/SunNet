@@ -1,0 +1,55 @@
+using System.Runtime.InteropServices;
+
+namespace SunNet.Native;
+
+/// <summary>The game's own tables of functions, for what the library has no easier way to do. Nothing here is checked.</summary>
+public static unsafe class NativeApi
+{
+    private static SmsApi* _table;
+    private static SmsMod* _mod;
+    private static int _thread;
+
+    /// <summary>The tables. Only on the game's thread, from the mod's load on.</summary>
+    /// <exception cref="InvalidOperationException">No game runs the mod, or this is another thread than the game's.</exception>
+    public static SmsApi* Table
+    {
+        get
+        {
+            if (_table is null)
+            {
+                throw new InvalidOperationException("The game is not there yet: use it from OnLoad on.");
+            }
+
+            return Environment.CurrentManagedThreadId == _thread ? _table
+                : throw new InvalidOperationException("The game can be used on its own thread only: use GameThread.Post.");
+        }
+    }
+
+    /// <summary>The mod, as the functions of the tables take it.</summary>
+    public static SmsMod* Mod => _mod;
+
+    internal static bool IsGameThread => _table is not null && Environment.CurrentManagedThreadId == _thread;
+
+    internal static void Attach(SmsMod* mod, SmsApi* table)
+    {
+        _mod = mod;
+        _table = table;
+        _thread = Environment.CurrentManagedThreadId;
+    }
+
+    /// <summary>Writes to the game's log, from any thread.</summary>
+    internal static void Log(LogLevel level, string message)
+    {
+        SmsApi* table = _table;
+        if (table is null)
+        {
+            Console.Error.WriteLine(message);
+            return;
+        }
+
+        // The message is a printf format to the game.
+        nint text = Marshal.StringToCoTaskMemUTF8(message.Replace("%", "%%", StringComparison.Ordinal));
+        table->Core->Log(_mod, (int)level, (byte*)text);
+        Marshal.FreeCoTaskMem(text);
+    }
+}

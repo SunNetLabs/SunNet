@@ -1,0 +1,27 @@
+<Project>
+  <!-- dotnet publish leaves the mod's folder in SunNetModsFolder, ready for the game: mod.ini, the library under bin/<platform>/, and
+       the files of assets/. Set SunNetModsFolder to the game's mods folder to install it there. -->
+  <PropertyGroup>
+    <SunNetModId Condition="'$(SunNetModId)' == ''">$(AssemblyName.ToLowerInvariant())</SunNetModId>
+    <SunNetPlatform Condition="'$(RuntimeIdentifier)' == 'win-x64'">windows-x86_64</SunNetPlatform>
+    <SunNetPlatform Condition="'$(RuntimeIdentifier)' == 'linux-x64'">linux-x86_64</SunNetPlatform>
+    <SunNetPlatform Condition="'$(RuntimeIdentifier)' == 'linux-arm64'">linux-arm64</SunNetPlatform>
+    <SunNetPlatform Condition="'$(RuntimeIdentifier)' == 'osx-arm64'">macos-arm64</SunNetPlatform>
+    <SunNetPlatform Condition="'$(RuntimeIdentifier)' == 'osx-x64'">macos-x86_64</SunNetPlatform>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(SunNetNativeMod)' == 'true'">
+    <ModFile Include="$(MSBuildProjectDirectory)/mod.ini" Condition="Exists('$(MSBuildProjectDirectory)/mod.ini')" />
+    <ModFile Include="$(MSBuildProjectDirectory)/assets/**" ModPath="assets/" />
+  </ItemGroup>
+  <Target Name="SunNetModFolder" AfterTargets="Publish" Condition="'$(SunNetNativeMod)' == 'true'">
+    <Error Condition="'$(SunNetPlatform)' == ''" Text="The game does not run on $(RuntimeIdentifier)." />
+    <Error Condition="!Exists('$(MSBuildProjectDirectory)/mod.ini')" Text="The mod needs a mod.ini beside its project." />
+    <PropertyGroup>
+      <SunNetModsFolder Condition="'$(SunNetModsFolder)' == ''">$(PublishDir)mods</SunNetModsFolder>
+      <SunNetModFolderPath>$([System.IO.Path]::Combine('$(SunNetModsFolder)', '$(SunNetModId)'))</SunNetModFolderPath>
+    </PropertyGroup>
+    <Copy SourceFiles="@(ModFile)" DestinationFiles="@(ModFile->'$(SunNetModFolderPath)/%(ModPath)%(RecursiveDir)%(Filename)%(Extension)')" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="$(PublishDir)$(AssemblyName)$(NativeBinaryExt)" DestinationFiles="$(SunNetModFolderPath)/bin/$(SunNetPlatform)/$(SunNetModId)$(NativeBinaryExt)" />
+    <Message Importance="high" Text="$(MSBuildProjectName) -> $([System.IO.Path]::GetFullPath('$(SunNetModFolderPath)'))" />
+  </Target>
+</Project>

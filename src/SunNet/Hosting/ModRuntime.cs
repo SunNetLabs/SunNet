@@ -1,0 +1,84 @@
+using System.Runtime.ExceptionServices;
+using SunNet.Native;
+
+namespace SunNet.Hosting;
+
+/// <summary>Runs a mod for the game. For the entry points SunNet.Generators writes: mods have no use for it.</summary>
+public static unsafe class ModRuntime
+{
+    /// <summary>The version of the game's mod API the library is written for.</summary>
+    public const uint ApiVersion = ((uint)SmsConstants.ModApiMajor << 16) | SmsConstants.ModApiMinor;
+
+    /// <summary>The number of its beta, 0 for a release.</summary>
+    public const uint ApiPrerelease = SmsConstants.ModApiPrerelease;
+
+    private static Mod? _mod;
+
+    /// <summary>Loads the mod. Returns 0, or 1 when it refuses.</summary>
+    /// <param name="mod">The game's SmsMod.</param>
+    /// <param name="api">The game's SmsApi.</param>
+    /// <param name="create">Makes the mod.</param>
+    public static int Load(nint mod, nint api, Func<Mod> create)
+    {
+        try
+        {
+            ArgumentNullException.ThrowIfNull(create);
+            var table = (SmsApi*)api;
+            NativeApi.Attach((SmsMod*)mod, table);
+            if (table->Minor < SmsConstants.ModApiMinor)
+            {
+                Log.Error($"This mod needs mod API {SmsConstants.ModApiMajor}.{SmsConstants.ModApiMinor}, and the game has {table->Major}.{table->Minor}: update the game.");
+                return 1;
+            }
+
+            GameThread.Enter();
+            Events.Subscribe<FrameEvent>(static _ => GameThread.RunWaiting(), EventPriority.First);
+            _mod = create();
+            _mod.OnLoad();
+            return 0;
+        }
+        catch (Exception e)
+        {
+            Log.Error("The mod could not be loaded", e);
+            _mod = null;
+            RemoveHandlers();
+            return 1;
+        }
+    }
+
+    /// <summary>Unloads the mod.</summary>
+    public static void Unload()
+    {
+        try
+        {
+            GameThread.Enter();
+            _mod?.OnUnload();
+        }
+        catch (Exception e)
+        {
+            Log.Error("The mod failed as it was unloaded", e);
+        }
+
+        _mod = null;
+        RemoveHandlers();
+    }
+
+    /// <summary>Logs the exceptions no one catches on the mod's own threads, instead of closing the game. Only for a runtime the mod has to itself.</summary>
+    public static void GuardThreads() => ExceptionHandling.SetUnhandledExceptionHandler(static e =>
+    {
+        Log.Error("A thread of the mod failed", e);
+        return true;
+    });
+
+    private static void RemoveHandlers()
+    {
+        try
+        {
+            Subscription.RemoveAll();
+        }
+        catch (Exception e)
+        {
+            Log.Error("The handlers of the mod could not be removed", e);
+        }
+    }
+}

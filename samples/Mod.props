@@ -1,0 +1,12 @@
+<Project>
+  <!-- What the SunNet package brings a mod, for the mods of this repository: import it at the top of the project. -->
+  <Import Project="$(MSBuildThisFileDirectory)../src/SunNet/build/SunNet.props" />
+  <PropertyGroup>
+    <CustomAfterMicrosoftCommonTargets>$(MSBuildThisFileDirectory)../src/SunNet/build/SunNet.targets</CustomAfterMicrosoftCommonTargets>
+  </PropertyGroup>
+  <ItemGroup>
+    <Using Include="SunNet" />
+    <ProjectReference Include="$(MSBuildThisFileDirectory)../src/SunNet/SunNet.csproj" />
+    <ProjectReference Include="$(MSBuildThisFileDirectory)../src/SunNet.Generators/SunNet.Generators.csproj" OutputItemType="Analyzer" ReferenceOutputAssembly="false" SetTargetFramework="TargetFramework=netstandard2.0" GlobalPropertiesToRemove="RuntimeIdentifier;SelfContained;PublishAot" />
+  </ItemGroup>
+</Project>
