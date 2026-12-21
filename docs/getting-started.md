@@ -218,6 +218,8 @@ Data that comes with the mod is under `Mod.Folder`.
 | `Net` | Multiplayer games: commands of the host for the players' games |
 | `CustomEvent`, `Services` | Talk to other mods |
 
+**[The game's own objects](game-objects.md)** goes further: the classes of the game itself in C#, to change what a coin does or make an actor the game never had.
+
 [samples/AirJump](../samples/AirJump/AirJumpMod.cs) is a whole mod in a hundred lines: a jump in the air on FLUDD's water, with settings, a key, a panel, a sound and a splash.
 
 ## When something goes wrong

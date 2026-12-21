@@ -1,6 +1,7 @@
 <Solution>
   <Folder Name="/src/">
     <Project Path="src/SunNet/SunNet.csproj" />
+    <Project Path="src/SunNet.Engine/SunNet.Engine.csproj" />
     <Project Path="src/SunNet.Generators/SunNet.Generators.csproj" />
     <Project Path="src/SunNet.Host/SunNet.Host.csproj" />
     <Project Path="src/SunNet.Scripting/SunNet.Scripting.csproj" />
@@ -10,14 +11,17 @@
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/SunNet.Tests/SunNet.Tests.csproj" />
+    <Project Path="tests/SunNet.SmokeEngine/SunNet.SmokeEngine.csproj" />
     <Project Path="tests/SunNet.SmokeMod/SunNet.SmokeMod.csproj" />
   </Folder>
   <Folder Name="/tools/">
     <Project Path="tools/SunNet.Bindings/SunNet.Bindings.csproj" />
+    <Project Path="tools/SunNet.EngineBindings/SunNet.EngineBindings.csproj" />
     <Project Path="tools/SunNet.GameRunner/SunNet.GameRunner.csproj" />
   </Folder>
   <Folder Name="/samples/">
     <Project Path="samples/AirJump/AirJump.csproj" />
+    <Project Path="samples/Buddy/Buddy.csproj" />
     <Project Path="samples/Glide/Glide.csproj" />
     <Project Path="samples/HelloSunshine/HelloSunshine.csproj" />
   </Folder>

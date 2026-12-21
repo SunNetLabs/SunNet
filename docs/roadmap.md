@@ -15,8 +15,10 @@ SunNet stays private until its three stages are complete.
 
 ## Stage 2: the game's own objects
 
-- [ ] Trial: read a field of `TMario` and call one of its methods from C#
-- [ ] The game's classes, found by name in the player's build
+- [x] The game's classes, fields and functions in C#, found by name in the player's build
+- [x] Classes of a mod that derive from the game's, and override its virtual functions
+- [x] New actors in the stage, and in place of those the levels name
+- [x] All of it in scripts too
 
 ## Stage 3: hooks
 
@@ -29,4 +31,6 @@ SunNet stays private until its three stages are complete.
 - The commands of `Net` are tested without a multiplayer game: what they send is checked, not yet what players see.
 - Each version of a script stays in memory until the game closes: the game may still hold an address in it. It is small, and only making a script does it.
 - Scripts cannot use NuGet packages.
+- The game's own objects may change with any update of the game. What is gone is told by name.
+- Only the functions of the first line of base classes can be overridden, and only virtual ones.
 - Only Windows x64 is tested. Linux and macOS mods have to be published on those systems.
