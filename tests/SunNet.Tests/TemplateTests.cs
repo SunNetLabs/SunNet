@@ -13,6 +13,6 @@ public sealed class TemplateTests
         XElement build = XElement.Load(Path.Combine(Repository.Root, "Directory.Build.props"));
         XElement template = XElement.Load(Path.Combine(Repository.Root, "templates", folder, $"{project}.csproj"));
         string version = $"{build.Descendants("VersionPrefix").Single().Value}-{build.Descendants("VersionSuffix").Single().Value}";
-        Assert.Equal(version, template.Descendants("PackageReference").Single(p => (string?)p.Attribute("Include") == "SunNet").Attribute("Version")?.Value);
+        Assert.All(template.Descendants("PackageReference"), p => Assert.Equal(version, p.Attribute("Version")?.Value));
     }
 }

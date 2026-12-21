@@ -13,6 +13,7 @@ public sealed class SmokeMod : Mod
 
     protected override unsafe void OnLoad()
     {
+        Checks.Expect("tables", "awaits", "nozzle", "outside a stage", "in a stage", "drawing", "later");
         SmsApi* api = NativeApi.Table;
         Log.Info($"SMOKE api {api->Major}.{api->Minor}, id {Id}, folder {Folder}, version {Info("version")}, missing {Info("nothing") ?? "null"}, 100% of the text");
         Checks.Equal("api", api->Size, (uint)sizeof(SmsApi));

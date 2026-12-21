@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Run in the real game by tools/SunNet.GameRunner: uses the game's own classes, and says in its log how it went. -->
+  <Import Project="../../samples/Mod.props" />
+  <PropertyGroup>
+    <SunNetModId>sunnet-smoke-engine</SunNetModId>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../SunNet.SmokeMod/Checks.cs" />
+    <ProjectReference Include="../../src/SunNet.Engine/SunNet.Engine.csproj" />
+  </ItemGroup>
+</Project>
