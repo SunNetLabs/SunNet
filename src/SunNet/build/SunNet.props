@@ -1,19 +1,20 @@
 <Project>
-  <!-- What a project that makes a mod starts from. -->
+  <!-- What a project that makes a mod starts from. With a runtime in its mod.ini it is a script: the game compiles it, and the project is
+       for the editor. -->
   <PropertyGroup>
+    <SunNetModIni>$(MSBuildProjectDirectory)/mod.ini</SunNetModIni>
+    <SunNetNativeMod Condition="'$(SunNetNativeMod)' == '' and Exists('$(SunNetModIni)') and $([System.Text.RegularExpressions.Regex]::IsMatch($([System.IO.File]::ReadAllText('$(SunNetModIni)')), '(?m)^\s*runtime\s*='))">false</SunNetNativeMod>
     <SunNetNativeMod Condition="'$(SunNetNativeMod)' == ''">true</SunNetNativeMod>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
   </PropertyGroup>
   <PropertyGroup Condition="'$(SunNetNativeMod)' == 'true'">
     <OutputType>Library</OutputType>
     <PublishAot>true</PublishAot>
-    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <InvariantGlobalization>true</InvariantGlobalization>
     <RuntimeIdentifier Condition="'$(RuntimeIdentifier)' == '' and $([MSBuild]::IsOSPlatform('Windows'))">win-x64</RuntimeIdentifier>
   </PropertyGroup>
-  <ItemGroup Condition="'$(SunNetNativeMod)' == 'true'">
-    <Using Include="SunNet" />
-  </ItemGroup>
   <ItemGroup>
+    <Using Include="SunNet" />
     <CompilerVisibleProperty Include="SunNetNativeMod" />
   </ItemGroup>
 </Project>

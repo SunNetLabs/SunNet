@@ -41,7 +41,10 @@ public static unsafe class NativeApi
     }
 
     /// <summary>Writes to the game's log, from any thread.</summary>
-    internal static void Log(LogLevel level, string message)
+    internal static void Log(LogLevel level, string message) => Log(_mod, level, message);
+
+    /// <summary>The same, under the name of another mod: a script the mod runs.</summary>
+    internal static void Log(SmsMod* mod, LogLevel level, string message)
     {
         SmsApi* table = _table;
         if (table is null)
@@ -52,7 +55,7 @@ public static unsafe class NativeApi
 
         // The message is a printf format to the game.
         nint text = Marshal.StringToCoTaskMemUTF8(message.Replace("%", "%%", StringComparison.Ordinal));
-        table->Core->Log(_mod, (int)level, (byte*)text);
+        table->Core->Log(mod, (int)level, (byte*)text);
         Marshal.FreeCoTaskMem(text);
     }
 }

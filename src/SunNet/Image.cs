@@ -1,3 +1,4 @@
+using SunNet.Hosting;
 using SunNet.Native;
 using static SunNet.Native.NativeApi;
 
@@ -9,6 +10,7 @@ public sealed unsafe class Image : IDisposable
     private Image(uint handle)
     {
         Handle = handle;
+        Undo.Note(this, Dispose);
         int width, height;
         _ = Table->Draw->ImageSize(handle, &width, &height);
         Width = width;
@@ -56,6 +58,7 @@ public sealed unsafe class Image : IDisposable
         {
             Table->Draw->ImageFree(Self, Handle);
             Handle = 0;
+            Undo.Forget(this);
         }
     }
 }

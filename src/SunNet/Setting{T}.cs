@@ -34,6 +34,9 @@ public sealed class Setting<T> : MenuOption
         return setting.Value;
     }
 
+    /// <summary>Its value as text.</summary>
+    public override string ToString() => $"{Value}";
+
     internal Setting<T> Show(string label, OptionType type, float value, float min, float max, float step, string[]? choices = null)
     {
         AddToMenu(label, type, value, min, max, step, choices ?? []);

@@ -1,3 +1,4 @@
+using SunNet.Hosting;
 using SunNet.Native;
 using static SunNet.Native.NativeApi;
 
@@ -86,7 +87,11 @@ public static unsafe class Game
 
     /// <summary>Hides parts of the game's HUD, across stages, until this mod is unloaded.</summary>
     /// <param name="parts">All the parts this mod hides: none shows them again.</param>
-    public static void HideHud(HudParts parts) => Table->Game->SetHudHidden(Self, (uint)parts);
+    public static void HideHud(HudParts parts)
+    {
+        Undo.Note(nameof(HideHud), static () => HideHud(HudParts.None));
+        Table->Game->SetHudHidden(Self, (uint)parts);
+    }
 
     /// <summary>Whether the file has a Shine.</summary>
     /// <param name="shine">Its number, 0 to 119.</param>

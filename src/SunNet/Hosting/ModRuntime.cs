@@ -1,3 +1,5 @@
+using System.Diagnostics.CodeAnalysis;
+using System.Reflection;
 using System.Runtime.ExceptionServices;
 using SunNet.Native;
 
@@ -43,6 +45,8 @@ public static unsafe class ModRuntime
             Log.Error("The mod could not be loaded", e);
             _mod = null;
             RemoveHandlers();
+            MenuOption.ForgetAll();
+            Undo.Run();
             return 1;
         }
     }
@@ -62,7 +66,17 @@ public static unsafe class ModRuntime
 
         _mod = null;
         RemoveHandlers();
+        MenuOption.ForgetAll();
+        Undo.Run();
     }
+
+    /// <summary>Loads a mod found in an assembly made while the game runs: a script.</summary>
+    /// <param name="mod">The game's SmsMod.</param>
+    /// <param name="api">The game's SmsApi.</param>
+    /// <param name="type">The mod's class.</param>
+    /// <returns>0, or 1 when it refuses.</returns>
+    public static int Load(nint mod, nint api, [DynamicallyAccessedMembers(DynamicallyAccessedMemberTypes.PublicParameterlessConstructor)] Type type) =>
+        Load(mod, api, () => (Mod)type.GetConstructor(Type.EmptyTypes)!.Invoke(BindingFlags.DoNotWrapExceptions, null, null, null));
 
     /// <summary>Logs the exceptions no one catches on the mod's own threads, instead of closing the game. Only for a runtime the mod has to itself.</summary>
     public static void GuardThreads()

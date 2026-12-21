@@ -1,4 +1,5 @@
 using System.Numerics;
+using SunNet.Hosting;
 using SunNet.Native;
 using static SunNet.Native.NativeApi;
 
@@ -162,14 +163,22 @@ public static unsafe class Player
     /// <summary>Has his body and FLUDD face a way whichever way he walks, until <see cref="StopAiming"/>.</summary>
     /// <param name="yaw">The way, in degrees as <see cref="Yaw"/>.</param>
     /// <param name="pitch">How far up FLUDD tilts, in degrees.</param>
-    public static bool Aim(float yaw, float pitch) => Table->Player->SetAim(1, yaw, pitch) != 0;
+    public static bool Aim(float yaw, float pitch)
+    {
+        Undo.Note(nameof(Aim), StopAiming);
+        return Table->Player->SetAim(1, yaw, pitch) != 0;
+    }
 
     /// <summary>Gives him his own aim back.</summary>
     public static void StopAiming() => _ = Table->Player->SetAim(0, 0, 0);
 
     /// <summary>Leaves parts of him out of the picture, until this mod is unloaded.</summary>
     /// <param name="parts">All the parts this mod hides: none shows them again.</param>
-    public static bool HideParts(PlayerParts parts) => Table->Player->SetHiddenParts((uint)parts) != 0;
+    public static bool HideParts(PlayerParts parts)
+    {
+        Undo.Note(nameof(HideParts), static () => HideParts(PlayerParts.None));
+        return Table->Player->SetHiddenParts((uint)parts) != 0;
+    }
 
     /// <summary>Takes health the game's own way: with none left he loses a life. Under water it takes air.</summary>
     /// <param name="points">How much.</param>

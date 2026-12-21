@@ -9,6 +9,7 @@
   </PropertyGroup>
   <ItemGroup>
     <InternalsVisibleTo Include="SunNet.Tests" />
+    <InternalsVisibleTo Include="SunNet.Scripting" />
   </ItemGroup>
   <!-- What the package brings a mod beside the library: the generator of its entry points, and the layout of its folder. -->
   <ItemGroup>

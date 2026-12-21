@@ -1,4 +1,5 @@
 using System.Numerics;
+using SunNet.Hosting;
 using SunNet.Native;
 using static SunNet.Native.NativeApi;
 
@@ -23,6 +24,8 @@ public sealed unsafe class Mesh : IDisposable
         {
             throw new InvalidOperationException("The game cannot make this model.");
         }
+
+        Undo.Note(this, Dispose);
     }
 
     /// <summary>Draws it for this tick: ask each tick.</summary>
@@ -43,6 +46,7 @@ public sealed unsafe class Mesh : IDisposable
         {
             Table->Models->Destroy(Self, _handle);
             _handle = 0;
+            Undo.Forget(this);
         }
     }
 }

@@ -1,4 +1,5 @@
 using System.Numerics;
+using SunNet.Hosting;
 using SunNet.Native;
 using static SunNet.Native.NativeApi;
 
@@ -57,7 +58,11 @@ public static unsafe class Input
 
     /// <summary>Takes the controllers and the keyboard from the game, while a menu of the mod is open.</summary>
     /// <returns>False when another mod has them.</returns>
-    public static bool Capture() => Table->Input->Capture(Self, 1) != 0;
+    public static bool Capture()
+    {
+        Undo.Note(nameof(Capture), Release);
+        return Table->Input->Capture(Self, 1) != 0;
+    }
 
     /// <summary>Gives them back.</summary>
     public static void Release() => _ = Table->Input->Capture(Self, 0);

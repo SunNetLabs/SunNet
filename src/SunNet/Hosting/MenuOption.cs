@@ -7,7 +7,8 @@ namespace SunNet.Hosting;
 /// <summary>A line of the game's Mods menu. Made with <see cref="Settings"/>.</summary>
 public abstract unsafe class MenuOption
 {
-    private static readonly List<MenuOption> All = [];
+    // The game is given a place in this list, never used again: it may still hold the line of a mod loaded again.
+    private static readonly List<MenuOption?> All = [];
 
     private protected MenuOption(string key)
     {
@@ -17,6 +18,8 @@ public abstract unsafe class MenuOption
 
     /// <summary>Its name in the settings' file.</summary>
     public string Key { get; }
+
+    internal static void ForgetAll() => CollectionsMarshal.AsSpan(All).Clear();
 
     private protected abstract void OnChanged();
 
@@ -66,7 +69,7 @@ public abstract unsafe class MenuOption
         try
         {
             GameThread.Enter();
-            All[(int)user].OnChanged();
+            All[(int)user]?.OnChanged();
         }
         catch (Exception e)
         {

@@ -1,5 +1,6 @@
 using System.Numerics;
 using System.Text;
+using SunNet.Hosting;
 using SunNet.Native;
 using static SunNet.Native.NativeApi;
 
@@ -67,6 +68,7 @@ public static unsafe class World
     /// <param name="name">The name, in one line, or null for the game's own.</param>
     public static bool SetEpisodeName(Area area, int episode, string? name)
     {
+        Undo.Note((nameof(SetEpisodeName), area, episode), () => SetEpisodeName(area, episode, null));
         fixed (byte* text = NativeText.Bytes(name))
         {
             return Table->World->SetEpisodeName(Self, (int)area, episode, text) != 0;

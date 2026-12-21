@@ -1,4 +1,5 @@
 using System.Numerics;
+using SunNet.Hosting;
 using SunNet.Native;
 using static SunNet.Native.NativeApi;
 
@@ -31,19 +32,31 @@ public static unsafe class HeldFludd
     /// <param name="scale">Its size, 1 for its own.</param>
     /// <param name="aim">How far ahead the point it aims at is.</param>
     /// <returns>Whether Mario is there.</returns>
-    public static bool Hold(Vector3 offset, float scale, float aim) => Table->HeldFludd->Set(1, offset.X, offset.Y, offset.Z, scale, aim) != 0;
+    public static bool Hold(Vector3 offset, float scale, float aim)
+    {
+        Undo.Note(nameof(Hold), Release);
+        return Table->HeldFludd->Set(1, offset.X, offset.Y, offset.Z, scale, aim) != 0;
+    }
 
     /// <summary>Puts it back on his back.</summary>
     public static void Release() => _ = Table->HeldFludd->Set(0, 0, 0, 0, 0, 0);
 
     /// <summary>Tells the other mods whether this one's camera in first person is on.</summary>
     /// <param name="on">Whether it is.</param>
-    public static bool SetFirstPerson(bool on) => Table->HeldFludd->SetView(on ? 1 : 0) != 0;
+    public static bool SetFirstPerson(bool on)
+    {
+        Undo.Note(nameof(SetFirstPerson), static () => SetFirstPerson(false));
+        return Table->HeldFludd->SetView(on ? 1 : 0) != 0;
+    }
 
     /// <summary>Asks the mod with the camera for a zoom.</summary>
     /// <param name="fieldOfView">What the camera should see from top to bottom, in degrees. 0 for no zoom.</param>
     /// <param name="options">How.</param>
-    public static bool SetZoom(float fieldOfView, ZoomOptions options = ZoomOptions.None) => Table->HeldFludd->SetZoom(fieldOfView, (int)options) != 0;
+    public static bool SetZoom(float fieldOfView, ZoomOptions options = ZoomOptions.None)
+    {
+        Undo.Note(nameof(SetZoom), static () => SetZoom(0));
+        return Table->HeldFludd->SetZoom(fieldOfView, (int)options) != 0;
+    }
 
     /// <summary>How the mouse moved since the last call, in pixels, right and down positive. Null when the game does not hold it (its mouse camera, F10).</summary>
     public static Vector2? TakeMouse()
@@ -66,7 +79,11 @@ public static unsafe class HeldFludd
     /// <summary>Shows it in a picture instead of its own.</summary>
     /// <param name="texture">The picture, or null for its own again.</param>
     /// <param name="player">Whose FLUDD, in split screen: 0 or 1.</param>
-    public static bool Dress(Texture? texture, int player = 0) => Table->HeldFludd->Dress(player, texture?.Handle ?? 0) != 0;
+    public static bool Dress(Texture? texture, int player = 0)
+    {
+        Undo.Note((nameof(Dress), player), () => Dress(null, player));
+        return Table->HeldFludd->Dress(player, texture?.Handle ?? 0) != 0;
+    }
 
     /// <summary>Poses it for this tick: ask each tick.</summary>
     /// <param name="pose">How it is held.</param>

@@ -1,4 +1,5 @@
 using System.Numerics;
+using SunNet.Hosting;
 using SunNet.Native;
 using static SunNet.Native.NativeApi;
 
@@ -141,5 +142,9 @@ public static unsafe class Stage
 
     /// <summary>Has the enemies and the characters seen and moving from further.</summary>
     /// <param name="scale">How many times the game's own distances: 1 for the game's own.</param>
-    public static bool SetViewDistance(float scale) => Table->Game->SetViewDistance(scale) != 0;
+    public static bool SetViewDistance(float scale)
+    {
+        Undo.Note(nameof(SetViewDistance), static () => SetViewDistance(1));
+        return Table->Game->SetViewDistance(scale) != 0;
+    }
 }

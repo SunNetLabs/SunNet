@@ -1,3 +1,4 @@
+using SunNet.Hosting;
 using SunNet.Native;
 using static SunNet.Native.NativeApi;
 
@@ -27,6 +28,8 @@ public sealed unsafe class Texture : IDisposable
         {
             throw new InvalidOperationException($"The game cannot make a picture of {width} by {height}: it takes powers of two up to 512.");
         }
+
+        Undo.Note(this, Dispose);
     }
 
     internal uint Handle { get; private set; }
@@ -49,6 +52,7 @@ public sealed unsafe class Texture : IDisposable
         {
             Table->Models->TextureDestroy(Self, Handle);
             Handle = 0;
+            Undo.Forget(this);
         }
     }
 }
