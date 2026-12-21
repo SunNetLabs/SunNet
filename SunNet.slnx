@@ -3,6 +3,9 @@
     <Project Path="src/SunNet/SunNet.csproj" />
     <Project Path="src/SunNet.Generators/SunNet.Generators.csproj" />
   </Folder>
+  <Folder Name="/templates/">
+    <Project Path="templates/SunNet.Templates.csproj" />
+  </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/SunNet.Tests/SunNet.Tests.csproj" />
     <Project Path="tests/SunNet.SmokeMod/SunNet.SmokeMod.csproj" />
@@ -12,6 +15,7 @@
     <Project Path="tools/SunNet.GameRunner/SunNet.GameRunner.csproj" />
   </Folder>
   <Folder Name="/samples/">
+    <Project Path="samples/AirJump/AirJump.csproj" />
     <Project Path="samples/HelloSunshine/HelloSunshine.csproj" />
   </Folder>
 </Solution>

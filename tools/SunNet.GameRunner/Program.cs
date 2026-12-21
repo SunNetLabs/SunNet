@@ -3,7 +3,7 @@ using SunNet.GameRunner;
 if (args.Length == 0)
 {
     Console.Error.WriteLine("""
-        usage: SunNet.GameRunner <mod folder>... [--seconds 40] [--stage 1,1] [--shots 600,900] [--expect "text of the log"] [--out artifacts/game]
+        usage: SunNet.GameRunner <mod folder>... [--seconds 40] [--stage 1,1] [--shots 600,900] [--press a@1400+10,stick_up@1500+60] [--expect "text of the log"] [--out artifacts/game]
         SUNNET_DISC_IMAGE names the disc image of the game; SUNNET_GAME its sms.exe, the launcher's by default.
         """);
     return 2;
@@ -11,7 +11,7 @@ if (args.Length == 0)
 
 var mods = new List<string>();
 int seconds = 40;
-string stage = "1,1", shots = "", expected = "", output = Path.Combine("artifacts", "game");
+string stage = "1,1", shots = "", presses = "", expected = "", output = Path.Combine("artifacts", "game");
 for (int i = 0; i < args.Length; i++)
 {
     switch (args[i])
@@ -19,6 +19,7 @@ for (int i = 0; i < args.Length; i++)
         case "--seconds": seconds = int.Parse(args[++i]); break;
         case "--stage": stage = args[++i]; break;
         case "--shots": shots = args[++i]; break;
+        case "--press": presses = args[++i]; break;
         case "--expect": expected = args[++i]; break;
         case "--out": output = args[++i]; break;
         default: mods.Add(args[i]); break;
@@ -73,6 +74,11 @@ if (shots.Length > 0)
 {
     environment["SMS_WINDOW_SHOTS"] = shots;
     environment["SMS_SHOT_DIR"] = Folder("shots");
+}
+
+if (presses.Length > 0)
+{
+    environment["SMS_AUTOPRESS"] = presses;
 }
 
 string log = Path.Combine(output, "game.log");

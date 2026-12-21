@@ -1,4 +1,3 @@
-using System.Reflection;
 using SunNet.Native;
 
 namespace SunNet.Tests;
@@ -13,7 +12,7 @@ public sealed class CoverageTests
     public void EveryFunctionIsUsed()
     {
         string sources = string.Concat(Directory
-            .EnumerateFiles(Path.Combine(Root(), "src", "SunNet"), "*.cs", SearchOption.AllDirectories)
+            .EnumerateFiles(Path.Combine(Repository.Root, "src", "SunNet"), "*.cs", SearchOption.AllDirectories)
             .Where(f => !f.EndsWith(".g.cs", StringComparison.Ordinal))
             .Select(File.ReadAllText));
         string[] functions = [.. typeof(SmsApi).GetFields()
@@ -23,16 +22,5 @@ public sealed class CoverageTests
                 .Select(f => $"{table.Name}->{f.Name}"))];
         Assert.Equal(196, functions.Length);
         Assert.Equal(LeftOut, functions.Where(f => !sources.Contains($"->{f}(", StringComparison.Ordinal)));
-    }
-
-    private static string Root()
-    {
-        string? folder = AppContext.BaseDirectory;
-        while (folder is not null && !File.Exists(Path.Combine(folder, "SunNet.slnx")))
-        {
-            folder = Path.GetDirectoryName(folder);
-        }
-
-        return folder ?? throw new DirectoryNotFoundException("The tests do not run in the repository.");
     }
 }

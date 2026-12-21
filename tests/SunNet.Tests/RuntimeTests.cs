@@ -105,6 +105,23 @@ public sealed class RuntimeTests : IDisposable
         Assert.Contains("could not be loaded", Assert.Single(FakeGame.Lines));
     }
 
+    /// <summary>The player switches a mod off and on in the Mods menu, and its library stays loaded between the two.</summary>
+    [Fact]
+    public unsafe void AModIsLoadedAgainInTheSameLibrary()
+    {
+        int ticks = 0;
+        for (int i = 0; i < 2; i++)
+        {
+            ModRuntime.GuardThreads();
+            Assert.Equal(0, FakeGame.Load(new TestMod(() => Events.Shutdown += _ => ticks++)));
+            _ = FakeGame.Send(EventId.Shutdown);
+            ModRuntime.Unload();
+            Assert.Empty(FakeGame.Handlers);
+        }
+
+        Assert.Equal(2, ticks);
+    }
+
     [Fact]
     public void AnOlderGameIsRefused()
     {

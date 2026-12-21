@@ -1,6 +1,6 @@
 <Project>
   <!-- dotnet publish leaves the mod's folder in SunNetModsFolder, ready for the game: mod.ini, the library under bin/<platform>/, and
-       the files of assets/. Set SunNetModsFolder to the game's mods folder to install it there. -->
+       the files of assets/. SunNetInstall=true puts it among the launcher's mods, and SunNetModsFolder in a folder of yours. -->
   <PropertyGroup>
     <SunNetModId Condition="'$(SunNetModId)' == ''">$(AssemblyName.ToLowerInvariant())</SunNetModId>
     <SunNetPlatform Condition="'$(RuntimeIdentifier)' == 'win-x64'">windows-x86_64</SunNetPlatform>
@@ -15,8 +15,13 @@
   </ItemGroup>
   <Target Name="SunNetModFolder" AfterTargets="Publish" Condition="'$(SunNetNativeMod)' == 'true'">
     <Error Condition="'$(SunNetPlatform)' == ''" Text="The game does not run on $(RuntimeIdentifier)." />
+    <Error Condition="'$(PublishAot)' != 'true'" Text="A mod is a native library: put &lt;PublishAot&gt;true&lt;/PublishAot&gt; in its project." />
     <Error Condition="!Exists('$(MSBuildProjectDirectory)/mod.ini')" Text="The mod needs a mod.ini beside its project." />
     <PropertyGroup>
+      <SunNetLauncherFolder Condition="$([MSBuild]::IsOSPlatform('Windows'))">$(APPDATA)/sms-launcher</SunNetLauncherFolder>
+      <SunNetLauncherFolder Condition="$([MSBuild]::IsOSPlatform('Linux'))">$(HOME)/.config/sms-launcher</SunNetLauncherFolder>
+      <SunNetLauncherFolder Condition="$([MSBuild]::IsOSPlatform('OSX'))">$(HOME)/Library/Application Support/sms-launcher</SunNetLauncherFolder>
+      <SunNetModsFolder Condition="'$(SunNetModsFolder)' == '' and '$(SunNetInstall)' == 'true'">$(SunNetLauncherFolder)/native-mods</SunNetModsFolder>
       <SunNetModsFolder Condition="'$(SunNetModsFolder)' == ''">$(PublishDir)mods</SunNetModsFolder>
       <SunNetModFolderPath>$([System.IO.Path]::Combine('$(SunNetModsFolder)', '$(SunNetModId)'))</SunNetModFolderPath>
     </PropertyGroup>

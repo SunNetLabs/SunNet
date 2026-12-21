@@ -10,6 +10,9 @@
     <InvariantGlobalization>true</InvariantGlobalization>
     <RuntimeIdentifier Condition="'$(RuntimeIdentifier)' == '' and $([MSBuild]::IsOSPlatform('Windows'))">win-x64</RuntimeIdentifier>
   </PropertyGroup>
+  <ItemGroup Condition="'$(SunNetNativeMod)' == 'true'">
+    <Using Include="SunNet" />
+  </ItemGroup>
   <ItemGroup>
     <CompilerVisibleProperty Include="SunNetNativeMod" />
   </ItemGroup>
