@@ -3,46 +3,36 @@
 Write mods for the [PC port of Super Mario Sunshine](https://github.com/chasem-dev/sms-pc-port) in C#.
 
 ```csharp
-public sealed class HelloSunshineMod : Mod
+public sealed class HighJumpMod : Mod
 {
+    private readonly Setting<float> _strength = Settings.Number("strength", "Strength", 1.5f, min: 1, max: 3);
+
     protected override void OnLoad()
     {
-        Log.Info("Hello, Isle Delfino!");
-        Events.PlayerJump += e => Log.Info($"{e.Status} from {e.Position}");
-        Events.PlayerDamage += e => e.Amount = (e.Amount + 1) / 2;
+        Events.PlayerJump += e => Player.Velocity = e.Velocity with { Y = e.Velocity.Y * _strength };
+        Events.PlayerDamage += e => e.Amount = 1;
     }
 }
 ```
 
+**[Getting started](docs/getting-started.md)** makes a first mod and shows what a mod can do.
 SunNet is in development: see the [roadmap](docs/roadmap.md) for what is there and what is next.
 
-## Make a mod
+- **Mods are native libraries** of about 1 MB: players install nothing but the mod.
+- **Everything the game's mod API has**: 76 events, Mario, the camera, drawing, settings, water, models, multiplayer.
+- **Your exceptions never close the game**, and `await` comes back to its thread.
+- **[samples/AirJump](samples/AirJump/AirJumpMod.cs)** is a whole mod to read and play.
 
-A mod is a class library with one class deriving from `Mod`, and a `mod.ini` beside its project:
-[samples/HelloSunshine](samples/HelloSunshine) is one. It becomes a native library, so players install nothing but the mod.
-
-You need Windows, the [.NET 11 SDK](https://dotnet.microsoft.com/download) and the C++ tools of Visual Studio (for NativeAOT).
-
-```
-dotnet publish samples/HelloSunshine -c Release
-```
-
-The last line of the output names the mod's folder. Copy it to the game's `mods` folder, or add
-`-p:SunNetModsFolder=<the game's mods folder>` to have it put there.
-
-Things to know:
-
-- **Events are good for the call only.** Copy what you keep. Objects of the game are good until the stage changes.
-- **The game has one thread.** What follows an `await` in a handler comes back to it; elsewhere use `GameThread.Post`.
-- **Exceptions never reach the game.** They are logged under the mod's id, and the game goes on.
-- **What the library has no easy way for yet** is in `SunNet.Native`: every function of the game's mod API, as in C.
+What the library has no easy way for is in `SunNet.Native`: every function of the mod API, as in C.
 
 ## Work on SunNet
 
 | Folder | |
 | --- | --- |
-| `src/SunNet` | The library: events, log, the game's thread, the native layer. |
+| `src/SunNet` | The library. `Native` is the mod API as in C, `Hosting` what runs a mod. |
 | `src/SunNet.Generators` | Writes the functions the game calls into each mod. |
+| `templates` | The project `dotnet new sunnet-mod` makes. |
+| `samples` | Mods to learn from. |
 | `tools/SunNet.Bindings` | Writes every `*.g.cs` file from `external/sms-mod-sdk/sms_mod.h`. Needs clang. |
 | `tools/SunNet.GameRunner` | Runs the installed game unseen with given mods, away from the player's saves. |
 | `tests/SunNet.Tests` | Layouts held to clang's, the runtime against a fake game, the generator. |
@@ -55,6 +45,6 @@ dotnet publish tests/SunNet.SmokeMod -c Release
 dotnet run --project tools/SunNet.GameRunner -- <the folder publish names> --expect "SMOKE PASSED"
 ```
 
-The runner needs `SUNNET_DISC_IMAGE`, the path of your disc image of the game.
+`--press "a@1400+10"` plays for you, and `--shots 1410` keeps the picture of a frame. The runner needs `SUNNET_DISC_IMAGE`, the path of your disc image of the game.
 
 Commits follow [Conventional Commits](https://www.conventionalcommits.org). Generated files are never edited by hand.

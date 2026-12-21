@@ -7,9 +7,9 @@ SunNet stays private until its three stages are complete.
 - [x] Every table, struct and enum of mod API 1.8, checked against the C header and in the game
 - [x] The 76 events, with what may be changed and cancelled
 - [x] Mods as native libraries, exceptions kept from the game, `await` on the game's thread
-- [ ] An easy C# API over the 196 functions: player, camera, drawing, input, settings, files, net, world, water, actors, models
-- [ ] Custom events and services between mods
-- [ ] A project template and a first playable example
+- [x] An easy C# API over the 196 functions: player, camera, drawing, input, settings, files, net, world, water, actors, models
+- [x] Custom events and services between mods
+- [x] A project template and a first playable example
 - [ ] Scripts: `.cs` files compiled and reloaded while the game runs
 - [ ] Mod API 1.9, once it is released
 
@@ -25,4 +25,6 @@ SunNet stays private until its three stages are complete.
 ## Known limits
 
 - The header calls `WATER_LAND` cancellable, but the game ignores the answer in API 1.8: the event has no `Cancel`.
+- What the header calls the floor below Mario is three heights in the game: `Player.FloorHeight` and `Player.WaterHeight` tell them apart.
+- The commands of `Net` are tested without a multiplayer game: what they send is checked, not yet what players see.
 - Only Windows x64 is tested. Linux and macOS mods have to be published on those systems.
