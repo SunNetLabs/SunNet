@@ -78,7 +78,7 @@ public static unsafe class ModRuntime
     public static int Load(nint mod, nint api, [DynamicallyAccessedMembers(DynamicallyAccessedMemberTypes.PublicParameterlessConstructor)] Type type) =>
         Load(mod, api, () => (Mod)type.GetConstructor(Type.EmptyTypes)!.Invoke(BindingFlags.DoNotWrapExceptions, null, null, null));
 
-    /// <summary>Logs the exceptions no one catches on the mod's own threads, instead of closing the game. Only for a runtime the mod has to itself.</summary>
+    /// <summary>Logs the exceptions no one catches on the mod's own threads and in tasks, instead of closing the game. Only for a runtime the mod has to itself.</summary>
     public static void GuardThreads()
     {
         // Once: the player may switch a mod off and on again, and its library stays loaded meanwhile.
@@ -93,6 +93,13 @@ public static unsafe class ModRuntime
             Log.Error("A thread of the mod failed", e);
             return true;
         });
+
+        // Told once the task is collected: a while after it failed.
+        TaskScheduler.UnobservedTaskException += static (_, e) =>
+        {
+            Log.Error("A task nobody awaits failed", e.Exception.InnerExceptions is [{ } only] ? only : e.Exception);
+            e.SetObserved();
+        };
     }
 
     private static void RemoveHandlers()
