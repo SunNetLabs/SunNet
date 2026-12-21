@@ -4,10 +4,11 @@
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Microsoft.CodeAnalysis.CSharp" />
+    <PackageReference Include="Microsoft.CodeAnalysis.CSharp" VersionOverride="5.12.0" />
     <PackageReference Include="xunit.v3" />
     <Using Include="Xunit" />
     <ProjectReference Include="../../src/SunNet/SunNet.csproj" />
+    <ProjectReference Include="../../src/SunNet.Scripting/SunNet.Scripting.csproj" />
     <ProjectReference Include="../../src/SunNet.Generators/SunNet.Generators.csproj" />
   </ItemGroup>
 </Project>

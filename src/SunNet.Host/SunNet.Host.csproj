@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="../../samples/Mod.props" />
+  <!-- The mod that runs scripts. It carries .NET: players install nothing else. -->
+  <PropertyGroup>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <SunNetModId>csharp</SunNetModId>
+    <SunNetScriptingFolder>$(ArtifactsPath)/publish/SunNet.Scripting/host_$(RuntimeIdentifier)/</SunNetScriptingFolder>
+  </PropertyGroup>
+  <Target Name="AddScripting" AfterTargets="SunNetModFolder">
+    <PropertyGroup>
+      <DotNetFolder>$(NetCoreRoot)</DotNetFolder>
+      <DotNetFolder Condition="'$(DotNetFolder)' == ''">$(DOTNET_ROOT)</DotNetFolder>
+      <RuntimeFolder>shared/Microsoft.NETCore.App/$(BundledNETCoreAppPackageVersion)/</RuntimeFolder>
+      <HostFolder>host/fxr/$(BundledNETCoreAppPackageVersion)/</HostFolder>
+    </PropertyGroup>
+    <Error Condition="!Exists('$(DotNetFolder)/$(RuntimeFolder)')" Text="The .NET SDK's runtime is not in $(DotNetFolder)/$(RuntimeFolder)." />
+    <!-- Compiled ahead for the most part: the compiler would take seconds to start otherwise. -->
+    <RemoveDir Directories="$(SunNetScriptingFolder);$(SunNetModFolderPath)/scripting;$(SunNetModFolderPath)/dotnet" />
+    <MSBuild Projects="../SunNet.Scripting/SunNet.Scripting.csproj" Targets="Restore" Properties="Configuration=$(Configuration);RuntimeIdentifier=$(RuntimeIdentifier);SelfContained=false;PublishReadyToRun=true;MSBuildRestoreSessionId=$([System.Guid]::NewGuid())" />
+    <MSBuild Projects="../SunNet.Scripting/SunNet.Scripting.csproj" Targets="Publish" Properties="Configuration=$(Configuration);RuntimeIdentifier=$(RuntimeIdentifier);SelfContained=false;PublishReadyToRun=true;PublishDir=$(SunNetScriptingFolder)" />
+    <ItemGroup>
+      <ScriptingFile Include="$(SunNetScriptingFolder)**" Exclude="$(SunNetScriptingFolder)**/*.pdb" />
+      <DotNetFile Include="$(DotNetFolder)/$(RuntimeFolder)**" Base="$(RuntimeFolder)" />
+      <DotNetFile Include="$(DotNetFolder)/$(HostFolder)**" Base="$(HostFolder)" />
+      <DotNetFile Include="$(DotNetFolder)/LICENSE.txt;$(DotNetFolder)/ThirdPartyNotices.txt" />
+    </ItemGroup>
+    <Copy SourceFiles="@(ScriptingFile)" DestinationFiles="@(ScriptingFile->'$(SunNetModFolderPath)/scripting/%(RecursiveDir)%(Filename)%(Extension)')" />
+    <Copy SourceFiles="@(DotNetFile)" DestinationFiles="@(DotNetFile->'$(SunNetModFolderPath)/dotnet/%(Base)%(RecursiveDir)%(Filename)%(Extension)')" />
+  </Target>
+</Project>

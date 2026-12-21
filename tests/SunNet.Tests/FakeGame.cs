@@ -16,6 +16,9 @@ internal static unsafe class FakeGame
     private static readonly SmsModelApi* Models = (SmsModelApi*)NativeMemory.AllocZeroed((nuint)sizeof(SmsModelApi));
     private static readonly List<string> EventNames = [];
 
+    private static delegate* unmanaged[Cdecl]<SmsMod*, SmsMod*, void*, int> _startScript;
+    private static delegate* unmanaged[Cdecl]<SmsMod*, SmsMod*, void*, void> _stopScript;
+
     public static List<string> Lines { get; } = [];
 
     public static List<(int Handle, uint Type, nint Function, nint User, int Priority)> Handlers { get; } = [];
@@ -35,6 +38,12 @@ internal static unsafe class FakeGame
     /// <summary>The mod's files, by scope and name.</summary>
     public static Dictionary<(int Scope, string Name), byte[]> Kept { get; } = [];
 
+    /// <summary>The folder of the script, the mod of handle 2.</summary>
+    public static string ScriptFolder { get; set; } = "";
+
+    /// <summary>Where the mods keep their data.</summary>
+    public static string DataFolder { get; set; } = "";
+
     /// <summary>The place the last model was drawn at.</summary>
     public static float[] Place { get; } = new float[12];
 
@@ -47,6 +56,10 @@ internal static unsafe class FakeGame
         Commands.Clear();
         Provided.Clear();
         Kept.Clear();
+        Core->HostRuntime = &HostRuntime;
+        Core->ModId = &ModId;
+        Core->ModDir = &ModDir;
+        Core->DataDir = &DataDir;
         Core->EventId = &GetEventId;
         Core->Emit = &Emit;
         Core->Provide = &Provide;
@@ -90,6 +103,29 @@ internal static unsafe class FakeGame
 
         return refused;
     }
+
+    /// <summary>Has the mod that runs scripts start one.</summary>
+    public static int StartScript() => _startScript((SmsMod*)1, (SmsMod*)2, null);
+
+    /// <summary>Has it stop the script.</summary>
+    public static void StopScript() => _stopScript((SmsMod*)1, (SmsMod*)2, null);
+
+    [UnmanagedCallersOnly(CallConvs = [typeof(CallConvCdecl)])]
+    private static int HostRuntime(SmsMod* host, byte* runtime, delegate* unmanaged[Cdecl]<SmsMod*, SmsMod*, void*, int> start, delegate* unmanaged[Cdecl]<SmsMod*, SmsMod*, void*, void> stop, void* user)
+    {
+        _startScript = start;
+        _stopScript = stop;
+        return 1;
+    }
+
+    [UnmanagedCallersOnly(CallConvs = [typeof(CallConvCdecl)])]
+    private static byte* ModId(SmsMod* mod) => (byte*)Marshal.StringToCoTaskMemUTF8("test-script");
+
+    [UnmanagedCallersOnly(CallConvs = [typeof(CallConvCdecl)])]
+    private static byte* ModDir(SmsMod* mod) => (byte*)Marshal.StringToCoTaskMemUTF8(ScriptFolder);
+
+    [UnmanagedCallersOnly(CallConvs = [typeof(CallConvCdecl)])]
+    private static byte* DataDir(SmsMod* mod) => (byte*)Marshal.StringToCoTaskMemUTF8(DataFolder);
 
     [UnmanagedCallersOnly(CallConvs = [typeof(CallConvCdecl)])]
     private static void Log(SmsMod* mod, int level, byte* text) => Lines.Add($"{(LogLevel)level}: {Marshal.PtrToStringUTF8((nint)text)}");

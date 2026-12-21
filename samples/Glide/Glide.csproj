@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- For the editor only: the game compiles main.cs itself. -->
+  <Import Project="../Mod.props" />
+</Project>

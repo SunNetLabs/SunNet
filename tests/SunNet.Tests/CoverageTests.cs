@@ -5,14 +5,14 @@ namespace SunNet.Tests;
 /// <summary>Every function of the game's mod API is used by the library: a new version of the header cannot leave one out unseen.</summary>
 public sealed class CoverageTests
 {
-    // For the host of the scripts, still to come, and two places the game leaves empty.
-    private static readonly string[] LeftOut = ["Core->HostRuntime", "HeldFludd->Unused1", "HeldFludd->Unused2"];
+    // Two places the game leaves empty.
+    private static readonly string[] LeftOut = ["HeldFludd->Unused1", "HeldFludd->Unused2"];
 
     [Fact]
     public void EveryFunctionIsUsed()
     {
-        string sources = string.Concat(Directory
-            .EnumerateFiles(Path.Combine(Repository.Root, "src", "SunNet"), "*.cs", SearchOption.AllDirectories)
+        string sources = string.Concat(new[] { "SunNet", "SunNet.Scripting" }
+            .SelectMany(p => Directory.EnumerateFiles(Path.Combine(Repository.Root, "src", p), "*.cs", SearchOption.AllDirectories))
             .Where(f => !f.EndsWith(".g.cs", StringComparison.Ordinal))
             .Select(File.ReadAllText));
         string[] functions = [.. typeof(SmsApi).GetFields()
