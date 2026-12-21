@@ -50,6 +50,14 @@ internal sealed class GameWay
         return all;
     }
 
+    /// <summary>An object of the game.</summary>
+    /// <param name="type">Its full name.</param>
+    public static GameWay ForClass(string type) => new($"{type}\tnint\tglobal::SunNet.Engine.HookValues.To($)\tglobal::SunNet.Engine.HookValues.At<{type}>($)\t\t\t");
+
+    /// <summary>A number or an address, that is the same on both sides.</summary>
+    /// <param name="type">Its name.</param>
+    public static GameWay ForValue(string type) => new($"{type}\t{type}\t$\t$\t\t\t");
+
     public string ToNative(string name) => _toNative.Replace("$", name);
 
     public string ToManaged(string name) => _toManaged.Replace("$", name);

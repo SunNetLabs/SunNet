@@ -74,7 +74,7 @@ internal static class ScriptCompiler
         var compilation = CSharpCompilation.Create(name, trees, References.Value, Options);
 
         // The overrides need nothing written here: a script finds them as it runs.
-        _ = CSharpGeneratorDriver.Create([new HookGenerator().AsSourceGenerator()], parseOptions: Parsing).RunGeneratorsAndUpdateCompilation(compilation, out Compilation whole, out ImmutableArray<Diagnostic> told);
+        _ = CSharpGeneratorDriver.Create([new HookGenerator().AsSourceGenerator(), new GameCubeHookGenerator().AsSourceGenerator()], parseOptions: Parsing).RunGeneratorsAndUpdateCompilation(compilation, out Compilation whole, out ImmutableArray<Diagnostic> told);
         using var library = new MemoryStream();
         EmitResult result = whole.Emit(library, options: new EmitOptions(debugInformationFormat: DebugInformationFormat.Embedded));
         Diagnostic[] errors = [.. result.Diagnostics.Concat(told).Where(d => d.Severity == DiagnosticSeverity.Error)];

@@ -20,7 +20,7 @@ public sealed class HookGenerator : IIncrementalGenerator
     private static readonly DiagnosticDescriptor Differs = new(
         "SUNNET006", "A hook does not take what the function takes", "{0} does not fit {1}: write {2}", "SunNet", DiagnosticSeverity.Error, true);
 
-    private static readonly DiagnosticDescriptor Unreachable = new(
+    internal static readonly DiagnosticDescriptor Unreachable = new(
         "SUNNET007", "The method of a hook cannot be called", "{0}: {1}", "SunNet", DiagnosticSeverity.Error, true);
 
     private static readonly DiagnosticDescriptor Copied = new(
@@ -128,7 +128,7 @@ public sealed class HookGenerator : IIncrementalGenerator
     private static List<GameFunction> FunctionsOf(INamedTypeSymbol type) =>
         ListOf(type, "GameFunctionsAttribute") is { } list && ListOf(type.ContainingAssembly, "GameTypesAttribute") is { } ways ? GameFunction.ReadAll(list, GameWay.ReadAll(ways)) : [];
 
-    private static string? ListOf(ISymbol of, string attribute) => of.GetAttributes().Where(a => a.AttributeClass?.Name == attribute && a.AttributeClass.ContainingNamespace.ToDisplayString() == Space)
+    internal static string? ListOf(ISymbol of, string attribute) => of.GetAttributes().Where(a => a.AttributeClass?.Name == attribute && a.AttributeClass.ContainingNamespace.ToDisplayString() == Space)
         .Select(a => a.ConstructorArguments.FirstOrDefault().Value as string).FirstOrDefault();
 
     private static INamedTypeSymbol? OriginalOf(IMethodSymbol method) => method.Parameters.FirstOrDefault()?.Type is INamedTypeSymbol { TypeKind: TypeKind.Delegate } original ? original : null;
@@ -164,7 +164,7 @@ public sealed class HookGenerator : IIncrementalGenerator
     }
 
     /// <summary>How the method is called, or null when it cannot be: it is private most of the time.</summary>
-    private static string? FindCall(IMethodSymbol method, out string members, out string? why)
+    internal static string? FindCall(IMethodSymbol method, out string members, out string? why)
     {
         INamedTypeSymbol type = method.ContainingType;
         (members, why) = ("", null);
