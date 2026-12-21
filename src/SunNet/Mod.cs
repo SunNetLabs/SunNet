@@ -1,4 +1,3 @@
-using System.Text;
 using SunNet.Native;
 
 namespace SunNet;
@@ -19,9 +18,19 @@ public abstract unsafe class Mod
     /// <param name="key">Its key.</param>
     public static string? Info(string key)
     {
-        fixed (byte* text = Encoding.UTF8.GetBytes(key + '\0'))
+        fixed (byte* text = NativeText.Bytes(key))
         {
             return NativeText.Read(NativeApi.Table->Core->ModInfo(NativeApi.Mod, text));
+        }
+    }
+
+    /// <summary>Whether another mod is loaded.</summary>
+    /// <param name="id">Its id.</param>
+    public static bool IsLoaded(string id)
+    {
+        fixed (byte* text = NativeText.Bytes(id))
+        {
+            return NativeApi.Table->Core->IsLoaded(text) != 0;
         }
     }
 

@@ -21,7 +21,7 @@ internal static class EveryEvent
         Events.FileSelected += e => Seen.Add(EventId.FileSelected, $"{e.Area} {e.Episode} {e.Reason} {e.Shine}");
         Events.ItemCollected += e => Seen.Add(EventId.ItemCollected, $"{e.Item} {e.Taker} {e.Kind} {e.ActorType} {e.Position}");
         Events.PadRead += e => Seen.Add(EventId.PadRead, $"{e.Pads[0]}");
-        Events.Key += e => Seen.Add(EventId.Key, $"{e.Scancode} {e.Down} {e.Repeat} {e.Modifiers}");
+        Events.Key += e => Seen.Add(EventId.Key, $"{e.Key} {e.Down} {e.Repeat} {e.Modifiers}");
         Events.Cutscene += e => Seen.Add(EventId.Cutscene, $"{e.Name} {e.HasPosition} {e.Position} {e.Frames} {e.Actor}");
         Events.GoopCleaned += e => Seen.Add(EventId.GoopCleaned, $"{e.Position} {e.Size}");
         Events.ObjectHit += e => Seen.Add(EventId.ObjectHit, $"{e.Object} {e.Sender} {e.Message}");

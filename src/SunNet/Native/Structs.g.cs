@@ -1646,50 +1646,6 @@ public unsafe struct SmsWaterMeter
     public float SpotRadius;
 }
 
-/// <summary>SmsCorner of sms_mod.h.</summary>
-[StructLayout(LayoutKind.Sequential)]
-public unsafe struct SmsCorner
-{
-    /// <summary>X.</summary>
-    public float X;
-    /// <summary>Y.</summary>
-    public float Y;
-    /// <summary>Z.</summary>
-    public float Z;
-    /// <summary>R.</summary>
-    public byte R;
-    /// <summary>G.</summary>
-    public byte G;
-    /// <summary>B.</summary>
-    public byte B;
-    /// <summary>A.</summary>
-    public byte A;
-}
-
-/// <summary>SmsTexCorner of sms_mod.h.</summary>
-[StructLayout(LayoutKind.Sequential)]
-public unsafe struct SmsTexCorner
-{
-    /// <summary>X.</summary>
-    public float X;
-    /// <summary>Y.</summary>
-    public float Y;
-    /// <summary>Z.</summary>
-    public float Z;
-    /// <summary>U.</summary>
-    public float U;
-    /// <summary>V.</summary>
-    public float V;
-    /// <summary>R.</summary>
-    public byte R;
-    /// <summary>G.</summary>
-    public byte G;
-    /// <summary>B.</summary>
-    public byte B;
-    /// <summary>A.</summary>
-    public byte A;
-}
-
 /// <summary>SmsModelApi of sms_mod.h.</summary>
 [StructLayout(LayoutKind.Sequential)]
 public unsafe struct SmsModelApi
@@ -1697,13 +1653,13 @@ public unsafe struct SmsModelApi
     /// <summary>Size.</summary>
     public uint Size;
     /// <summary>A model of `count` corners (a multiple of 3: each three a triangle), in its own units, copied. 0 when it could not be made. Gone when the mod unloads.</summary>
-    public delegate* unmanaged[Cdecl]<SmsMod*, SmsCorner*, int, uint> Create;
+    public delegate* unmanaged[Cdecl]<SmsMod*, SunNet.Corner*, int, uint> Create;
     /// <summary>Destroy.</summary>
     public delegate* unmanaged[Cdecl]<SmsMod*, uint, void> Destroy;
     /// <summary>Drawn this tick in `frame` (ModelFrame) of `player` (the world&apos;s: any), at `place` in it: its own units to the frame&apos;s (rows: x, y, z; the last column where its origin is). 1 asked.</summary>
     public delegate* unmanaged[Cdecl]<uint, int, int, float*, int> Draw;
     /// <summary>Triangles in the world drawn this tick only (`count` corners, a multiple of 3; copied).</summary>
-    public delegate* unmanaged[Cdecl]<SmsCorner*, int, int> DrawTriangles;
+    public delegate* unmanaged[Cdecl]<SunNet.Corner*, int, int> DrawTriangles;
     /// <summary>Where a frame of a player&apos;s is in the world, as it was last drawn (rows: x, y, z, its axes in the first three columns, its origin in the last): 1, 0 when it is not there (not held, no FLUDD).</summary>
     public delegate* unmanaged[Cdecl]<int, int, float*, int> Frame;
     /// <summary>A player&apos;s FLUDD left out of drawing this tick, where it is held in view (1 &lt; &lt; ModelFrame.Held) and on his back (1 &lt; &lt; ModelFrame.Back), ORed (a model of a mod&apos;s own in its place).</summary>
@@ -1715,7 +1671,7 @@ public unsafe struct SmsModelApi
     /// <summary>Texture_destroy.</summary>
     public delegate* unmanaged[Cdecl]<SmsMod*, uint, void> TextureDestroy;
     /// <summary>Triangles in the world with a picture (`texture`, 0 none: their colours alone), its colour times each corner&apos;s, drawn this tick (in Events.DrawScene: at once, in that view): `blend` BlendMode. Copied.</summary>
-    public delegate* unmanaged[Cdecl]<SmsTexCorner*, int, uint, int, int> DrawTextured;
+    public delegate* unmanaged[Cdecl]<SunNet.TexturedCorner*, int, uint, int, int> DrawTextured;
 }
 
 /// <summary>SmsApi of sms_mod.h.</summary>

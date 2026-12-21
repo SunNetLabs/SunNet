@@ -1,0 +1,61 @@
+using SunNet.Native;
+using static SunNet.Native.NativeApi;
+
+namespace SunNet;
+
+/// <summary>An image to draw over the game. The game frees those left when the mod is unloaded.</summary>
+public sealed unsafe class Image : IDisposable
+{
+    private Image(uint handle)
+    {
+        Handle = handle;
+        int width, height;
+        _ = Table->Draw->ImageSize(handle, &width, &height);
+        Width = width;
+        Height = height;
+    }
+
+    /// <summary>Its width, in pixels.</summary>
+    public int Width { get; }
+
+    /// <summary>Its height, in pixels.</summary>
+    public int Height { get; }
+
+    internal uint Handle { get; private set; }
+
+    /// <summary>Loads an image: PNG, JPEG, TGA or BMP.</summary>
+    /// <param name="path">Its path in the mod's folder: "assets/heart.png".</param>
+    /// <exception cref="FileNotFoundException">The game cannot load it.</exception>
+    public static Image Load(string path)
+    {
+        fixed (byte* text = NativeText.Bytes(path))
+        {
+            uint handle = Table->Draw->ImageLoad(Self, text);
+            return handle != 0 ? new Image(handle) : throw new FileNotFoundException("The game cannot load this image.", path);
+        }
+    }
+
+    /// <summary>Makes an image from pixels.</summary>
+    /// <param name="rgba">The red, green, blue and alpha of each pixel, from the top left.</param>
+    /// <param name="width">Its width.</param>
+    /// <param name="height">Its height.</param>
+    public static Image Create(ReadOnlySpan<byte> rgba, int width, int height)
+    {
+        Pixels.Check(rgba, width, height);
+        fixed (byte* pixels = rgba)
+        {
+            uint handle = Table->Draw->ImageCreate(Self, pixels, width, height);
+            return handle != 0 ? new Image(handle) : throw new InvalidOperationException("The game cannot make this image.");
+        }
+    }
+
+    /// <summary>Frees it.</summary>
+    public void Dispose()
+    {
+        if (Handle != 0)
+        {
+            Table->Draw->ImageFree(Self, Handle);
+            Handle = 0;
+        }
+    }
+}

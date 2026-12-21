@@ -622,7 +622,7 @@ public readonly unsafe ref struct StageLoadedEvent : IGameEvent<StageLoadedEvent
     static EventId IGameEvent<StageLoadedEvent>.Id => EventId.StageLoaded;
 
     /// <summary>The stage: see docs/MODDING.md for the area numbers</summary>
-    public int Area => Data->Area;
+    public Area Area => (Area)Data->Area;
 
     /// <summary>The stage: see docs/MODDING.md for the area numbers</summary>
     public int Episode => Data->Episode;
@@ -657,7 +657,7 @@ public readonly unsafe ref struct StageExitRequestEvent : IGameEvent<StageExitRe
     public uint Code => Data->Code;
 
     /// <summary>Decoded from code</summary>
-    public int Area => Data->Area;
+    public Area Area => (Area)Data->Area;
 
     /// <summary>Decoded from code</summary>
     public int Episode => Data->Episode;
@@ -683,10 +683,10 @@ public readonly unsafe ref struct StageLeavingEvent : IGameEvent<StageLeavingEve
     static EventId IGameEvent<StageLeavingEvent>.Id => EventId.StageLeaving;
 
     /// <summary>The stage: see docs/MODDING.md for the area numbers</summary>
-    public int Area
+    public Area Area
     {
-        get => Data->Area;
-        set => Data->Area = value;
+        get => (Area)Data->Area;
+        set => Data->Area = (int)value;
     }
 
     /// <summary>The stage: see docs/MODDING.md for the area numbers</summary>
@@ -717,10 +717,10 @@ public readonly unsafe ref struct LifeLostEvent : IGameEvent<LifeLostEvent>
     static EventId IGameEvent<LifeLostEvent>.Id => EventId.LifeLost;
 
     /// <summary>The stage: see docs/MODDING.md for the area numbers</summary>
-    public int Area
+    public Area Area
     {
-        get => Data->Area;
-        set => Data->Area = value;
+        get => (Area)Data->Area;
+        set => Data->Area = (int)value;
     }
 
     /// <summary>The stage: see docs/MODDING.md for the area numbers</summary>
@@ -793,10 +793,10 @@ public readonly unsafe ref struct FileSelectedEvent : IGameEvent<FileSelectedEve
     static EventId IGameEvent<FileSelectedEvent>.Id => EventId.FileSelected;
 
     /// <summary>The stage: see docs/MODDING.md for the area numbers</summary>
-    public int Area
+    public Area Area
     {
-        get => Data->Area;
-        set => Data->Area = value;
+        get => (Area)Data->Area;
+        set => Data->Area = (int)value;
     }
 
     /// <summary>The stage: see docs/MODDING.md for the area numbers</summary>
@@ -879,7 +879,7 @@ public readonly unsafe ref struct KeyEvent : IGameEvent<KeyEvent>
     public string? CancelledBy => NativeText.Read(_context->Event->CancelledBy);
 
     /// <summary>SDL scancode (USB HID usage): input-&gt;key_from_name(&quot;F3&quot;)</summary>
-    public int Scancode => Data->Scancode;
+    public Key Key => (Key)Data->Scancode;
 
     /// <summary>1 pressed, 0 released</summary>
     public bool Down => Data->Down != 0;
@@ -1309,7 +1309,7 @@ public readonly unsafe ref struct NetSessionEvent : IGameEvent<NetSessionEvent>
     static EventId IGameEvent<NetSessionEvent>.Id => EventId.NetSession;
 
     /// <summary>Area.</summary>
-    public int Area => Data->Area;
+    public Area Area => (Area)Data->Area;
 
     /// <summary>Episode.</summary>
     public int Episode => Data->Episode;
@@ -1332,7 +1332,7 @@ public readonly unsafe ref struct StageStartEvent : IGameEvent<StageStartEvent>
     static EventId IGameEvent<StageStartEvent>.Id => EventId.StageStart;
 
     /// <summary>The stage: see docs/MODDING.md for the area numbers</summary>
-    public int Area => Data->Area;
+    public Area Area => (Area)Data->Area;
 
     /// <summary>The stage: see docs/MODDING.md for the area numbers</summary>
     public int Episode => Data->Episode;
@@ -2161,10 +2161,10 @@ public readonly unsafe ref struct StageLoadingEvent : IGameEvent<StageLoadingEve
     static EventId IGameEvent<StageLoadingEvent>.Id => EventId.StageLoading;
 
     /// <summary>The stage about to load. Changeable: that one loads instead, as if the game had chosen it (a world&apos;s episode is recorded as its episode select records it, and a new visit&apos;s coins start afresh). An area and episode the game has no stage for are not taken; nor is the title&apos;s (area 15), to or from.</summary>
-    public int Area
+    public Area Area
     {
-        get => Data->Area;
-        set => Data->Area = value;
+        get => (Area)Data->Area;
+        set => Data->Area = (int)value;
     }
 
     /// <summary>The stage about to load. Changeable: that one loads instead, as if the game had chosen it (a world&apos;s episode is recorded as its episode select records it, and a new visit&apos;s coins start afresh). An area and episode the game has no stage for are not taken; nor is the title&apos;s (area 15), to or from.</summary>
@@ -2181,10 +2181,10 @@ public readonly unsafe ref struct StageLoadingEvent : IGameEvent<StageLoadingEve
     public int Shine => Data->Shine;
 
     /// <summary>Where the game has Mario come from: the stage before; after a world&apos;s episode select, that world with SMS_EPISODE_SELECT. The plaza starts him where that world&apos;s way in is (its painting, its pipe, the boat), and a stage reads it for how he arrives. Changeable (an area 0..254, an episode 0..255).</summary>
-    public int FromArea
+    public Area FromArea
     {
-        get => Data->FromArea;
-        set => Data->FromArea = value;
+        get => (Area)Data->FromArea;
+        set => Data->FromArea = (int)value;
     }
 
     /// <summary>Where the game has Mario come from: the stage before; after a world&apos;s episode select, that world with SMS_EPISODE_SELECT. The plaza starts him where that world&apos;s way in is (its painting, its pipe, the boat), and a stage reads it for how he arrives. Changeable (an area 0..254, an episode 0..255).</summary>
@@ -2344,7 +2344,7 @@ public readonly unsafe ref struct EpisodeShineEvent : IGameEvent<EpisodeShineEve
     static EventId IGameEvent<EpisodeShineEvent>.Id => EventId.EpisodeShine;
 
     /// <summary>The world&apos;s area (game-&gt;state&apos;s numbers)</summary>
-    public int Area => Data->Area;
+    public Area Area => (Area)Data->Area;
 
     /// <summary>0..7</summary>
     public int Episode => Data->Episode;
@@ -2426,7 +2426,7 @@ public readonly unsafe ref struct EpisodeSelectEvent : IGameEvent<EpisodeSelectE
     static EventId IGameEvent<EpisodeSelectEvent>.Id => EventId.EpisodeSelect;
 
     /// <summary>The world&apos;s area (game-&gt;state&apos;s numbers)</summary>
-    public int Area => Data->Area;
+    public Area Area => (Area)Data->Area;
 
     /// <summary>How many episodes it offers, from the first (1..max_offered); changeable</summary>
     public int Offered

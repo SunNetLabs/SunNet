@@ -4,6 +4,7 @@ using SunNet.Native;
 namespace SunNet.Tests;
 
 /// <summary>What a mod is told, what it answers, and that none of its exceptions gets to the game.</summary>
+[Collection("The one game")]
 public sealed class RuntimeTests : IDisposable
 {
     public void Dispose() => ModRuntime.Unload();

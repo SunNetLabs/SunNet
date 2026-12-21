@@ -13,6 +13,7 @@ public static unsafe class ModRuntime
     public const uint ApiPrerelease = SmsConstants.ModApiPrerelease;
 
     private static Mod? _mod;
+    private static bool _guarded;
 
     /// <summary>Loads the mod. Returns 0, or 1 when it refuses.</summary>
     /// <param name="mod">The game's SmsMod.</param>
@@ -64,11 +65,21 @@ public static unsafe class ModRuntime
     }
 
     /// <summary>Logs the exceptions no one catches on the mod's own threads, instead of closing the game. Only for a runtime the mod has to itself.</summary>
-    public static void GuardThreads() => ExceptionHandling.SetUnhandledExceptionHandler(static e =>
+    public static void GuardThreads()
     {
-        Log.Error("A thread of the mod failed", e);
-        return true;
-    });
+        // Once: the player may switch a mod off and on again, and its library stays loaded meanwhile.
+        if (_guarded)
+        {
+            return;
+        }
+
+        _guarded = true;
+        ExceptionHandling.SetUnhandledExceptionHandler(static e =>
+        {
+            Log.Error("A thread of the mod failed", e);
+            return true;
+        });
+    }
 
     private static void RemoveHandlers()
     {

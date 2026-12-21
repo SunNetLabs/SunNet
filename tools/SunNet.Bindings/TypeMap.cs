@@ -11,6 +11,8 @@ internal static partial class TypeMap
         ["SmsVec3"] = "System.Numerics.Vector3",
         ["SmsRect"] = "SunNet.Rect",
         ["SmsPadStatus"] = "SunNet.PadStatus",
+        ["SmsCorner"] = "SunNet.Corner",
+        ["SmsTexCorner"] = "SunNet.TexturedCorner",
         ["SmsWaterDrop"] = "SunNet.WaterDrop",
     };
 

@@ -102,8 +102,8 @@ internal static class NativeLayouts
         (typeof(SmsWaterApi), 72, [0, 8, 16, 24, 32, 40, 48, 56, 64]),
         (typeof(SmsActorApi), 184, [0, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128, 136, 144, 152, 160, 168, 176]),
         (typeof(SmsWaterMeter), 36, [0, 4, 8, 12, 16, 20, 32]),
-        (typeof(SmsCorner), 16, [0, 4, 8, 12, 13, 14, 15]),
-        (typeof(SmsTexCorner), 24, [0, 4, 8, 12, 16, 20, 21, 22, 23]),
+        (typeof(SunNet.Corner), 16, [0, 4, 8, 12, 13, 14, 15]),
+        (typeof(SunNet.TexturedCorner), 24, [0, 4, 8, 12, 16, 20, 21, 22, 23]),
         (typeof(SmsModelApi), 88, [0, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80]),
         (typeof(SmsApi), 144, [0, 4, 6, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128, 136]),
     ];

@@ -28,6 +28,9 @@ public static unsafe class NativeApi
     /// <summary>The mod, as the functions of the tables take it.</summary>
     public static SmsMod* Mod => _mod;
 
+    /// <summary>The same, under a name no type of the library has.</summary>
+    internal static SmsMod* Self => _mod;
+
     internal static bool IsGameThread => _table is not null && Environment.CurrentManagedThreadId == _thread;
 
     internal static void Attach(SmsMod* mod, SmsApi* table)

@@ -10,31 +10,81 @@ internal static unsafe class FakeGame
 {
     private static readonly SmsApi* Api = (SmsApi*)NativeMemory.AllocZeroed((nuint)sizeof(SmsApi));
     private static readonly SmsCoreApi* Core = (SmsCoreApi*)NativeMemory.AllocZeroed((nuint)sizeof(SmsCoreApi));
+    private static readonly SmsConfigApi* Config = (SmsConfigApi*)NativeMemory.AllocZeroed((nuint)sizeof(SmsConfigApi));
+    private static readonly SmsNetApi* Net = (SmsNetApi*)NativeMemory.AllocZeroed((nuint)sizeof(SmsNetApi));
+    private static readonly SmsFilesApi* Files = (SmsFilesApi*)NativeMemory.AllocZeroed((nuint)sizeof(SmsFilesApi));
+    private static readonly SmsModelApi* Models = (SmsModelApi*)NativeMemory.AllocZeroed((nuint)sizeof(SmsModelApi));
+    private static readonly List<string> EventNames = [];
 
     public static List<string> Lines { get; } = [];
 
     public static List<(int Handle, uint Type, nint Function, nint User, int Priority)> Handlers { get; } = [];
 
+    /// <summary>The settings' file.</summary>
+    public static Dictionary<string, float> Values { get; } = [];
+
+    /// <summary>The lines of the Mods menu, their texts read.</summary>
+    public static List<(SmsOption Option, string Key, string Label, string[] Choices)> Options { get; } = [];
+
+    /// <summary>The commands sent to players.</summary>
+    public static List<(uint To, SmsCmd Command, string? Text)> Commands { get; } = [];
+
+    /// <summary>The services, by name.</summary>
+    public static Dictionary<string, (uint Version, nint Service)> Provided { get; } = [];
+
+    /// <summary>The mod's files, by scope and name.</summary>
+    public static Dictionary<(int Scope, string Name), byte[]> Kept { get; } = [];
+
+    /// <summary>The place the last model was drawn at.</summary>
+    public static float[] Place { get; } = new float[12];
+
     public static int Load(Mod mod, ushort minor = SmsConstants.ModApiMinor)
     {
         Lines.Clear();
         Handlers.Clear();
+        Values.Clear();
+        Options.Clear();
+        Commands.Clear();
+        Provided.Clear();
+        Kept.Clear();
+        Core->EventId = &GetEventId;
+        Core->Emit = &Emit;
+        Core->Provide = &Provide;
+        Core->Require = &Require;
+        Config->GetInt = &GetInt;
+        Config->SetInt = &SetInt;
+        Config->GetFloat = &GetFloat;
+        Config->SetFloat = &SetFloat;
+        Config->AddOption = &AddOption;
+        Net->Send = &SendCommand;
+        Files->Read = &ReadFile;
+        Files->Write = &WriteFile;
+        Files->Remove = &RemoveFile;
+        Models->Create = &CreateModel;
+        Models->Draw = &DrawModel;
+        Models->Frame = &FrameOf;
+        Models->Destroy = &DestroyModel;
         Core->Log = &Log;
         Core->Subscribe = &Subscribe;
         Core->Unsubscribe = &Unsubscribe;
         Api->Major = 1;
         Api->Minor = minor;
         Api->Core = Core;
+        Api->Config = Config;
+        Api->Net = Net;
+        Api->Files = Files;
+        Api->Models = Models;
         return ModRuntime.Load(1, (nint)Api, () => mod);
     }
 
     /// <summary>Sends an event as the game does. Returns whether a handler refused it.</summary>
-    public static bool Send(EventId id, void* data = null)
+    public static bool Send(EventId id, void* data = null, uint size = 0)
     {
         bool refused = false;
-        var sent = new SmsEvent { Type = (uint)id, Data = data };
+        var sent = new SmsEvent { Type = (uint)id, Data = data, Size = size };
         foreach ((int _, uint _, nint function, nint user, int _) in Handlers.Where(h => h.Type == (uint)id).OrderBy(h => h.Priority).ToArray())
         {
+            sent.Cancelled = refused ? 1 : 0;
             refused |= ((delegate* unmanaged[Cdecl]<SmsMod*, SmsEvent*, void*, int>)function)((SmsMod*)1, &sent, (void*)user) == SmsConstants.Cancel;
         }
 
@@ -54,4 +104,115 @@ internal static unsafe class FakeGame
 
     [UnmanagedCallersOnly(CallConvs = [typeof(CallConvCdecl)])]
     private static void Unsubscribe(SmsMod* mod, int handle) => Handlers.RemoveAll(h => h.Handle == handle);
+
+    [UnmanagedCallersOnly(CallConvs = [typeof(CallConvCdecl)])]
+    private static uint GetEventId(byte* name)
+    {
+        string text = Marshal.PtrToStringUTF8((nint)name)!;
+        if (!EventNames.Contains(text))
+        {
+            EventNames.Add(text);
+        }
+
+        return 0x10000u + (uint)EventNames.IndexOf(text);
+    }
+
+    [UnmanagedCallersOnly(CallConvs = [typeof(CallConvCdecl)])]
+    private static int Emit(SmsMod* mod, uint type, void* data, uint size) => Send((EventId)type, data, size) ? 1 : 0;
+
+    [UnmanagedCallersOnly(CallConvs = [typeof(CallConvCdecl)])]
+    private static int Provide(SmsMod* mod, byte* name, uint version, void* service)
+    {
+        Provided[Marshal.PtrToStringUTF8((nint)name)!] = (version, (nint)service);
+        return 1;
+    }
+
+    [UnmanagedCallersOnly(CallConvs = [typeof(CallConvCdecl)])]
+    private static void* Require(SmsMod* mod, byte* name, uint version) =>
+        Provided.TryGetValue(Marshal.PtrToStringUTF8((nint)name)!, out (uint Version, nint Service) found) && found.Version >= version ? (void*)found.Service : null;
+
+    [UnmanagedCallersOnly(CallConvs = [typeof(CallConvCdecl)])]
+    private static int GetInt(SmsMod* mod, byte* key, int value) => (int)Values.GetValueOrDefault(Marshal.PtrToStringUTF8((nint)key)!, value);
+
+    [UnmanagedCallersOnly(CallConvs = [typeof(CallConvCdecl)])]
+    private static void SetInt(SmsMod* mod, byte* key, int value) => Values[Marshal.PtrToStringUTF8((nint)key)!] = value;
+
+    [UnmanagedCallersOnly(CallConvs = [typeof(CallConvCdecl)])]
+    private static float GetFloat(SmsMod* mod, byte* key, float value) => Values.GetValueOrDefault(Marshal.PtrToStringUTF8((nint)key)!, value);
+
+    [UnmanagedCallersOnly(CallConvs = [typeof(CallConvCdecl)])]
+    private static void SetFloat(SmsMod* mod, byte* key, float value) => Values[Marshal.PtrToStringUTF8((nint)key)!] = value;
+
+    [UnmanagedCallersOnly(CallConvs = [typeof(CallConvCdecl)])]
+    private static int AddOption(SmsMod* mod, SmsOption* option)
+    {
+        var choices = new string[option->ChoiceCount];
+        for (int i = 0; i < choices.Length; i++)
+        {
+            choices[i] = Marshal.PtrToStringUTF8((nint)option->Choices[i])!;
+        }
+
+        Options.Add((*option, Marshal.PtrToStringUTF8((nint)option->Key)!, Marshal.PtrToStringUTF8((nint)option->Label)!, choices));
+        return 1;
+    }
+
+    [UnmanagedCallersOnly(CallConvs = [typeof(CallConvCdecl)])]
+    private static uint SendCommand(uint to, SmsCmd* command)
+    {
+        Commands.Add((to, *command, Marshal.PtrToStringUTF8((nint)command->Text)));
+        return to;
+    }
+
+    [UnmanagedCallersOnly(CallConvs = [typeof(CallConvCdecl)])]
+    private static int ReadFile(SmsMod* mod, int scope, byte* name, void* buffer, uint room)
+    {
+        if (!Kept.TryGetValue((scope, Marshal.PtrToStringUTF8((nint)name)!), out byte[]? data))
+        {
+            return -1;
+        }
+
+        if (buffer is not null)
+        {
+            data.AsSpan(0, Math.Min(data.Length, (int)room)).CopyTo(new Span<byte>(buffer, (int)room));
+        }
+
+        return data.Length;
+    }
+
+    [UnmanagedCallersOnly(CallConvs = [typeof(CallConvCdecl)])]
+    private static int WriteFile(SmsMod* mod, int scope, byte* name, void* data, uint size)
+    {
+        if (data is null)
+        {
+            return 0;
+        }
+
+        Kept[(scope, Marshal.PtrToStringUTF8((nint)name)!)] = new Span<byte>(data, (int)size).ToArray();
+        return 1;
+    }
+
+    [UnmanagedCallersOnly(CallConvs = [typeof(CallConvCdecl)])]
+    private static int RemoveFile(SmsMod* mod, int scope, byte* name) => Kept.Remove((scope, Marshal.PtrToStringUTF8((nint)name)!)) ? 1 : 0;
+
+    [UnmanagedCallersOnly(CallConvs = [typeof(CallConvCdecl)])]
+    private static uint CreateModel(SmsMod* mod, Corner* corners, int count) => 7;
+
+    [UnmanagedCallersOnly(CallConvs = [typeof(CallConvCdecl)])]
+    private static void DestroyModel(SmsMod* mod, uint mesh)
+    {
+    }
+
+    [UnmanagedCallersOnly(CallConvs = [typeof(CallConvCdecl)])]
+    private static int DrawModel(uint mesh, int frame, int player, float* place)
+    {
+        new Span<float>(place, 12).CopyTo(Place);
+        return 1;
+    }
+
+    [UnmanagedCallersOnly(CallConvs = [typeof(CallConvCdecl)])]
+    private static int FrameOf(int frame, int player, float* place)
+    {
+        Place.CopyTo(new Span<float>(place, 12));
+        return 1;
+    }
 }
