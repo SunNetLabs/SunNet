@@ -1,0 +1,41 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "SunNetLabs",
+  "classifications": [ "Game", "Mod", "Super Mario Sunshine" ],
+  "identity": "SunNet.Script",
+  "name": "SunNet script for Super Mario Sunshine",
+  "description": "A mod in one C# file, loaded again each time it is saved.",
+  "shortName": "sunnet-script",
+  "tags": { "language": "C#", "type": "project" },
+  "sourceName": "MyScript",
+  "preferNameDirectory": true,
+  "defaultName": "MyScript",
+  "symbols": {
+    "modAuthor": {
+      "type": "parameter",
+      "datatype": "text",
+      "description": "Who makes the mod, as the game's Mods menu shows it.",
+      "defaultValue": "You",
+      "replaces": "MOD_AUTHOR"
+    },
+    "modId": {
+      "type": "derived",
+      "valueSource": "name",
+      "valueTransform": "id",
+      "replaces": "my-script"
+    }
+  },
+  "forms": {
+    "id": { "identifier": "chain", "steps": [ "words", "kebabCase" ] },
+    "words": { "identifier": "replace", "pattern": "([a-z0-9])([A-Z])", "replacement": "$1-$2" }
+  },
+  "primaryOutputs": [ { "path": "MyScript.csproj" } ],
+  "postActions": [
+    {
+      "description": "Restore the packages the editor needs.",
+      "manualInstructions": [ { "text": "Run 'dotnet restore'" } ],
+      "actionId": "210D431B-A78B-4D2F-B762-4ED3E3EA9025",
+      "continueOnError": true
+    }
+  ]
+}

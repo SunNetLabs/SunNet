@@ -8,7 +8,18 @@ This guide takes you from nothing to a mod running in the game, then shows what 
 - The [.NET 11 SDK](https://dotnet.microsoft.com/download).
 - Visual Studio, or its Build Tools, with **Desktop development with C++**. .NET uses its linker to make the mod a native library.
 
-Players need none of this: a mod is one file of about 1 MB, a `mod.ini`, and your images and sounds.
+A mod is made in one of two ways. Both have the same API:
+
+| | [Script](#write-a-script) | [Native mod](#make-a-native-mod) |
+| --- | --- | --- |
+| What it is | `.cs` files the game compiles | A library you publish |
+| To see a change | Save the file: the game loads it again as you play | Close the game, publish, start it |
+| You need | The .NET SDK, and the C++ tools once, to make the mod that runs scripts | The .NET SDK and the C++ tools |
+| Players need | The mod that runs scripts, about 50 MB | Nothing else |
+
+Start with a script. Its class goes into a native mod as it is, the day you want to give it to players.
+
+Players of a native mod need none of this: a mod is one file of about 1 MB, a `mod.ini`, and your images and sounds.
 
 ## Get SunNet
 
@@ -24,7 +35,33 @@ dotnet new install SunNet.Templates@0.1.0-preview.1
 
 `%CD%` is for the command prompt. In PowerShell, write `$PWD` instead.
 
-## Make a mod
+## Write a script
+
+Scripts are run by a mod, **C# Scripts**. Put it among the launcher's mods, once:
+
+```
+dotnet publish src/SunNet.Host -c Release -p:SunNetInstall=true
+```
+
+Then make a script there too, from the command prompt:
+
+```
+cd "%APPDATA%\sms-launcher\native-mods"
+dotnet new sunnet-script -n CoolScript --modAuthor "Your name"
+```
+
+Start the game from the launcher: Mario's speed is on the left of the screen. Now open `CoolScript/main.cs`, change `"Speed: "` to something else, and save. The game says the script is loaded again, and shows your text.
+
+- **A mistake does not stop the game.** The compiler's errors show over it, with their file and line, and the version before goes on until you correct them.
+- **The new version starts afresh**, in `OnLoad`. What the old one had changed in the game with `Game.HideHud`, `Stage.SetViewDistance` and the like is put back, and its images and models are freed. What Mario had, his coins or his place, stays.
+- **A thread of your own must stop in `OnUnload`.** Nothing else stops it.
+- **A setting you take out of the code** stays in the Mods menu until the mod is switched off and on.
+- **All the `.cs` files of the folder** are compiled together, those of its folders too. Images and sounds may be anywhere in it.
+- `CoolScript.csproj` is for your editor, to complete and check what you write. The game does not read it: a package you add there is not found.
+
+[samples/Glide](../samples/Glide/main.cs) is a script to play with: hold A as Mario falls.
+
+## Make a native mod
 
 ```
 dotnet new sunnet-mod -n CoolMod --modAuthor "Your name"
@@ -42,6 +79,8 @@ Close the game before you publish again: Windows does not let go of a library in
 | `mod.ini` | What the game and the launcher show: name, version, author, description. |
 | `CoolMod.csproj` | The project. `SunNetModId` is the mod's id: it names its folder and its settings, so do not change it later. |
 | `assets/` | Make it for your images, sounds and data: it is copied beside the mod. |
+
+To make a native mod of a script, put its `.cs` files in place of `ModMain.cs`.
 
 To give your mod to someone, zip the folder that the last line of the output names.
 
@@ -186,4 +225,5 @@ Data that comes with the mod is under `Mod.Folder`.
 - **The mod is not in the Mods menu.** The game looks for `mods/<id>/mod.ini` and `mods/<id>/bin/windows-x86_64/<id>.dll`. Its log says what it found.
 - **"This mod needs mod API 1.8"** in the log: update the game in the launcher.
 - **The linker is not found** when you publish: install the C++ tools of Visual Studio, above.
+- **"needs a mod that runs csharp scripts"** in the Mods menu: C# Scripts is missing or off.
 - **Your code fails**: the log has the exception, under your mod's id.

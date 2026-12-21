@@ -1,8 +1,8 @@
 <Project Sdk="Microsoft.NET.Sdk">
-  <!-- dotnet new sunnet-mod: the projects under this folder are packed as they are, never built here. -->
+  <!-- dotnet new sunnet-mod and sunnet-script: the projects under this folder are packed as they are, never built here. -->
   <PropertyGroup>
     <PackageType>Template</PackageType>
-    <Description>A new mod in C# for the PC port of Super Mario Sunshine: dotnet new sunnet-mod.</Description>
+    <Description>New mods in C# for the PC port of Super Mario Sunshine: dotnet new sunnet-mod, dotnet new sunnet-script.</Description>
     <IsPackable>true</IsPackable>
     <IncludeBuildOutput>false</IncludeBuildOutput>
     <IncludeContentInPack>true</IncludeContentInPack>
@@ -13,6 +13,6 @@
     <NoDefaultExcludes>true</NoDefaultExcludes>
   </PropertyGroup>
   <ItemGroup>
-    <Content Include="sunnet-mod/**" />
+    <Content Include="sunnet-mod/**;sunnet-script/**" />
   </ItemGroup>
 </Project>

@@ -18,10 +18,11 @@ public sealed class HighJumpMod : Mod
 **[Getting started](docs/getting-started.md)** makes a first mod and shows what a mod can do.
 SunNet is in development: see the [roadmap](docs/roadmap.md) for what is there and what is next.
 
-- **Mods are native libraries** of about 1 MB: players install nothing but the mod.
+- **Scripts load again as you save them**, while the game runs, and show their errors over it.
+- **Finished mods are native libraries** of about 1 MB: players install nothing but the mod.
 - **Everything the game's mod API has**: 76 events, Mario, the camera, drawing, settings, water, models, multiplayer.
 - **Your exceptions never close the game**, and `await` comes back to its thread.
-- **[samples/AirJump](samples/AirJump/AirJumpMod.cs)** is a whole mod to read and play.
+- **[samples/AirJump](samples/AirJump/AirJumpMod.cs)** is a whole mod to read and play, and [samples/Glide](samples/Glide/main.cs) a script.
 
 What the library has no easy way for is in `SunNet.Native`: every function of the mod API, as in C.
 
@@ -31,18 +32,28 @@ What the library has no easy way for is in `SunNet.Native`: every function of th
 | --- | --- |
 | `src/SunNet` | The library. `Native` is the mod API as in C, `Hosting` what runs a mod. |
 | `src/SunNet.Generators` | Writes the functions the game calls into each mod. |
-| `templates` | The project `dotnet new sunnet-mod` makes. |
+| `src/SunNet.Scripting` | Compiles the scripts and loads them again. Runs on the .NET that `SunNet.Host` carries. |
+| `src/SunNet.Host` | The mod that starts .NET in the game for the scripts. |
+| `templates` | The projects `dotnet new sunnet-mod` and `dotnet new sunnet-script` make. |
 | `samples` | Mods to learn from. |
 | `tools/SunNet.Bindings` | Writes every `*.g.cs` file from `external/sms-mod-sdk/sms_mod.h`. Needs clang. |
 | `tools/SunNet.GameRunner` | Runs the installed game unseen with given mods, away from the player's saves. |
-| `tests/SunNet.Tests` | Layouts held to clang's, the runtime against a fake game, the generator. |
+| `tests/SunNet.Tests` | Layouts held to clang's, the runtime and the scripts against a fake game, the generator. |
 | `tests/SunNet.SmokeMod` | A mod that checks SunNet inside the real game. |
+| `tests/SunNet.SmokeScript` | A script that checks the scripts there, and the edits made to it as it runs. |
 
 ```
 dotnet run --project tools/SunNet.Bindings       # after a change of the header or of the generator
 dotnet test --project tests/SunNet.Tests
 dotnet publish tests/SunNet.SmokeMod -c Release
 dotnet run --project tools/SunNet.GameRunner -- <the folder publish names> --expect "SMOKE PASSED"
+```
+
+The scripts, with an edit that does not compile, then one that does:
+
+```
+dotnet publish src/SunNet.Host -c Release
+dotnet run --project tools/SunNet.GameRunner -- <the folder publish names> tests/SunNet.SmokeScript/smoke-script --seconds 50 --edit "28 smoke-script/main.cs tests/SunNet.SmokeScript/edits/broken.cs" --edit "36 smoke-script/main.cs tests/SunNet.SmokeScript/edits/second.cs" --expect "SCRIPT SMOKE PASSED"
 ```
 
 `--press "a@1400+10"` plays for you, and `--shots 1410` keeps the picture of a frame. The runner needs `SUNNET_DISC_IMAGE`, the path of your disc image of the game.
