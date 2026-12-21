@@ -65,3 +65,9 @@ dotnet run --project tools/SunNet.GameRunner -- <the folder publish names> tests
 `--press "a@1400+10"` plays for you, and `--shots 1410` keeps the picture of a frame. The runner needs `SUNNET_DISC_IMAGE`, the path of your disc image of the game.
 
 Commits follow [Conventional Commits](https://www.conventionalcommits.org). Generated files are never edited by hand.
+
+## License
+
+[MIT](LICENSE). The header of the mod API, in `external/sms-mod-sdk`, is under its own [MIT license](external/sms-mod-sdk/LICENSE). A mod you make with SunNet is yours, under the license you want.
+
+SunNet is a fan project, and has no tie to Nintendo. It holds nothing of the game's files: you need your own copy of the game.
