@@ -21,7 +21,7 @@ public sealed class SmokeEngine : Mod
 
     protected override void OnLoad()
     {
-        Checks.Expect("reading", "calling", "lists", "making", "hooks", "running", "leaving", "second stage");
+        Checks.Expect("reading", "calling", "lists", "making", "hooks", "places", "running", "leaving", "second stage");
         var watch = Stopwatch.StartNew();
         GameProgram game = GameProgram.Current;
         Log.Info($"SMOKE the game was read in {watch.ElapsedMilliseconds} ms");
@@ -87,6 +87,10 @@ public sealed class SmokeEngine : Mod
                 break;
             case 2204:
                 Hooks.Check();
+                GameCubeHooks.Start();
+                break;
+            case 2300:
+                GameCubeHooks.Check();
                 break;
             case 2400:
                 Run();
