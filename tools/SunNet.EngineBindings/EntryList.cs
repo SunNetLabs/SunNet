@@ -5,6 +5,8 @@ internal sealed class EntryList
 {
     private readonly List<string> _entries = [];
 
+    public bool IsEmpty => _entries.Count == 0;
+
     /// <summary>Adds something, unless it is there. Returns its place.</summary>
     public int Add(string entry)
     {
@@ -19,5 +21,5 @@ internal sealed class EntryList
     }
 
     /// <summary>The C# text of it.</summary>
-    public override string ToString() => $"\"{string.Join("\\n", _entries)}\"";
+    public override string ToString() => $"\"{string.Join("\\n", _entries).Replace("\t", "\\t", StringComparison.Ordinal)}\"";
 }

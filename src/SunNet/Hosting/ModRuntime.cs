@@ -37,6 +37,7 @@ public static unsafe class ModRuntime
             GameThread.Enter();
             Events.Subscribe<FrameEvent>(static _ => GameThread.RunWaiting(), EventPriority.First);
             _mod = create();
+            Startup.Run(_mod);
             _mod.OnLoad();
             return 0;
         }

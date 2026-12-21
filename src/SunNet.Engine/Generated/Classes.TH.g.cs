@@ -288,6 +288,7 @@ public unsafe partial class THPVideoInfo : global::SunNet.Engine.GameClass, IGam
     public uint videoType { get => *(uint*)Field(L_.Offset(2)); set => *(uint*)Field(L_.Offset(2)) = value; }
 }
 /// <summary>THamuKuri, 672 bytes. It derives from TWalkerEnemy.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN9THamuKuriC4EPKc\t\t0\t1\t\t14: TBossDangoHamuKuri.TBossDangoHamuKuri, TBossDangoHamuKuriManager.createEnemyInstance, TDangoHamuKuri.TDangoHamuKuri\nattackToMario\t_ZN9THamuKuri13attackToMarioEv\t\t0\t\t\t\nbehaveToFindMario\t_ZN9THamuKuri17behaveToFindMarioEv\t\t0\t\t\t\nbehaveToWater\t_ZN9THamuKuri13behaveToWaterEP9THitActor\t\t0\t218\t\t\nbind\t_ZN9THamuKuri4bindEv\t\t0\t\t\t\ncanDoJitabata\t_ZN9THamuKuri13canDoJitabataEv\t\t3\t\t\t1: THamuKuri.behaveToWater\ncanGoForSearchActor\t_ZN9THamuKuri19canGoForSearchActorEv\t\t3\t\t\t2: THamuKuri.moveObject, THamuKuriManager.setSearchHamuKuri\nchangeCapHolder\t_ZN9THamuKuri15changeCapHolderEv\t\t0\t\t\t\nendHitWaterJump\t_ZN9THamuKuri15endHitWaterJumpEv\t\t0\t\t\t\nforceRoll\t_ZN9THamuKuri9forceRollEN9JGeometry5TVec3IfEEb\t\t0\t13,3\t\t\ngenRandomItem\t_ZN9THamuKuri13genRandomItemEv\t\t0\t\t\t1: TNerveHamuKuriWallDie.execute\ngetBasNameTable\t_ZNK9THamuKuri15getBasNameTableEv\t\t29\t\t\t\ngetGravityY\t_ZNK9THamuKuri11getGravityYEv\t\t5\t\t\t5: TDoroHamuKuri.isCollidMove, THamuKuri.jumpToSearchActor, THamuKuri.makeCapFly\ngetTakingMtx\t_ZN9THamuKuri12getTakingMtxEv\t\t16\t\t\t\ninit\t_ZN9THamuKuri4initEP12TLiveManager\t\t0\t342\t\t\ninitAttacker\t_ZN9THamuKuri12initAttackerEP9THitActor\t\t0\t218\t\t\nisAttackToHam\t_ZN9THamuKuri13isAttackToHamEv\t\t3\t\t\t1: THamuKuri.isCollidMove\nisCollidMove\t_ZN9THamuKuri12isCollidMoveEP9THitActor\t\t3\t218\t\t\nisFindMario\t_ZN9THamuKuri11isFindMarioEf\t\t3\t5\t\t\nisGiveUpSearchActor\t_ZN9THamuKuri19isGiveUpSearchActorEv\t\t3\t\t\t1: TNerveHamuKuriGoForSearchActor.execute\nisHitValid\t_ZN9THamuKuri10isHitValidEj\t\t3\t18\t\t\nisResignationAttack\t_ZN9THamuKuri19isResignationAttackEv\t\t3\t\t\t\nisSerialWallDie\t_ZN9THamuKuri15isSerialWallDieEv\t\t3\t\t\t1: THamuKuriManager.checkSerialKill\njumpToSearchActor\t_ZN9THamuKuri17jumpToSearchActorEv\t\t0\t\t\t\nmakeCapFly\t_ZN9THamuKuri10makeCapFlyEP11TMapObjBase\t\t0\t424\t\t\nmoveObject\t_ZN9THamuKuri10moveObjectEv\t\t0\t\t\t\nonHaveCap\t_ZN9THamuKuri9onHaveCapEv\t\t0\t\t\t1: THamuKuri.makeCapFly\nreleaseCap\t_ZN9THamuKuri10releaseCapEv\t\t0\t\t\t\nreset\t_ZN9THamuKuri5resetEv\t\t0\t\t\t3: TDangoHamuKuri.reset, TDoroHamuKuri.reset, TFireHamuKuri.reset\nselectCapHolder\t_ZN9THamuKuri15selectCapHolderEv\t\t0\t\t\t\nsetAfterDeadEffect\t_ZN9THamuKuri18setAfterDeadEffectEv\t\t0\t\t\t\nsetAppearAnm\t_ZN9THamuKuri12setAppearAnmEv\t\t0\t\t\t\nsetBckAnm\t_ZN9THamuKuri9setBckAnmEi\t\t0\t7\t\t9: TBossDangoHamuKuri.setGenerateAnm, TDangoHamuKuri.setRunAnm, THamuKuri.moveObject\nsetBehavior\t_ZN9THamuKuri11setBehaviorEv\t\t0\t\t\t\nsetCrashAnm\t_ZN9THamuKuri11setCrashAnmEv\t\t0\t\t\t\nsetDeadAnm\t_ZN9THamuKuri10setDeadAnmEv\t\t0\t\t\t\nsetGenerateAnm\t_ZN9THamuKuri14setGenerateAnmEv\t\t0\t\t\t\nsetMActorAndKeeper\t_ZN9THamuKuri18setMActorAndKeeperEv\t\t0\t\t\t\nsetRollAnm\t_ZN9THamuKuri10setRollAnmEv\t\t0\t\t\t1: TNerveHamuKuriBoundFreeze.execute\nsetRunAnm\t_ZN9THamuKuri9setRunAnmEv\t\t0\t\t\t2: TNerveDoroHamuKuriRobCap.execute, TNerveHamuKuriGoForSearchActor.execute\nsetSearchActor\t_ZN9THamuKuri14setSearchActorEP9THitActor\t\t0\t218\t\t\nsetWaitAnm\t_ZN9THamuKuri10setWaitAnmEv\t\t0\t\t\t1: TNerveDangoHamuKuriWait.execute\nsetWalkAnm\t_ZN9THamuKuri10setWalkAnmEv\t\t0\t\t\t\nsetWallDeadEffect\t_ZN9THamuKuri17setWallDeadEffectEv\t\t0\t\t\t\nwalkBehavior\t_ZN9THamuKuri12walkBehaviorEif\t\t0\t7,5\t\t1: TNerveDoroHamuKuriRobCap.execute")]
 public unsafe partial class THamuKuri : global::SunNet.Engine.TWalkerEnemy, IGameClass<global::SunNet.Engine.THamuKuri>
 {
     private static readonly ClassLayout L_ = new("THamuKuri", "9THamuKuri", 672, "unk194 f32 220\nunk198 u8 224\nunk19C s32 228\nunk1A0 u8 22C\nunk1A1 u8 22D\nunk1A2 u8 22E\nunk1A3 u8 22F\nunk1A4 u8 230\nunk1A8 s32 234\nunk1AC u8 238\nunk1B0 JGeometry::TPosition3<JGeometry::TMatrix34<JGeometry::SMatrix34C<float>_>_> 23C\nunk1E0 s32 26C\nunk1E4 JGeometry::TVec3<float> 270\nunk1F0 u8 27C\nunk1F4 * 280\nunk1F8 * 288\nunk1FC _GXColor 290\nunk200 JGeometry::TVec3<float> 294", "_ZN9THamuKuriC4EPKc\n_ZN9THamuKuri12mCapGravityYE\n_ZN9THamuKuri9mCapSpeedE\n_ZN9THamuKuri16mLandAnmFrameNumE\n_ZN9THamuKuri18mVGenerateGravityYE\n_ZN9THamuKuri10releaseCapEv\n_ZN9THamuKuri14setSearchActorEP9THitActor\n_ZN9THamuKuri19isGiveUpSearchActorEv\n_ZN9THamuKuri17jumpToSearchActorEv\n_ZN9THamuKuri19canGoForSearchActorEv\n_ZN9THamuKuri15changeCapHolderEv\n_ZN9THamuKuri15selectCapHolderEv\n_ZN9THamuKuri10makeCapFlyEP11TMapObjBase\n_ZN9THamuKuri17setWallDeadEffectEv\n_ZN9THamuKuri12setAppearAnmEv\n_ZN9THamuKuri13isAttackToHamEv\n_ZN9THamuKuri15isSerialWallDieEv\n_ZN9THamuKuri9forceRollEN9JGeometry5TVec3IfEEb", "_ZN9THamuKuri10setRollAnmEv\n_ZN9THamuKuri11setCrashAnmEv\n_ZN9THamuKuri13canDoJitabataEv\n_ZN9THamuKuri9onHaveCapEv");
@@ -383,6 +384,7 @@ public unsafe partial class THamuKuri : global::SunNet.Engine.TWalkerEnemy, IGam
     public void forceRoll(Vector3 a1, bool a2) { { ((delegate* unmanaged<nint, nint, byte, void>)L_.Function(17))(Check(), (nint)(&a1), (byte)(a2 ? 1 : 0)); } }
 }
 /// <summary>THamuKuriLauncher, 480 bytes. It derives from TLauncher.</summary>
+[global::SunNet.Engine.GameFunctions("drawObject\t_ZN17THamuKuriLauncher10drawObjectEPN6JDrama9TGraphicsE\t\t0\t19\t\t\nstateLaunch\t_ZN17THamuKuriLauncher11stateLaunchEv\t\t0\t\t\t")]
 public unsafe partial class THamuKuriLauncher : global::SunNet.Engine.TLauncher, IGameClass<global::SunNet.Engine.THamuKuriLauncher>
 {
     private static readonly ClassLayout L_ = new("THamuKuriLauncher", "17THamuKuriLauncher", 480, "", "", "");
@@ -407,6 +409,7 @@ public unsafe partial class THamuKuriLauncherManager : global::SunNet.Engine.TLa
     public THamuKuriLauncherManager() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>THamuKuriManager, 176 bytes. It derives from TSmallEnemyManager.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN16THamuKuriManagerC4EPKc\t\t0\t1\t\t6: TBossDangoHamuKuriManager.TBossDangoHamuKuriManager, TDangoHamuKuriManager.TDangoHamuKuriManager, TDoroHamuKuriManager.TDoroHamuKuriManager\ncheckSerialKill\t_ZN16THamuKuriManager15checkSerialKillEv\t\t0\t\t\t\ncreateAnmData\t_ZN16THamuKuriManager13createAnmDataEv\t\t0\t\t\t\ncreateEnemyInstance\t_ZN16THamuKuriManager19createEnemyInstanceEv\t\t345\t\t\t\ncreateModelData\t_ZN16THamuKuriManager15createModelDataEv\t\t0\t\t\t\nload\t_ZN16THamuKuriManager4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nloadAfter\t_ZN16THamuKuriManager9loadAfterEv\t\t0\t\t\t\nperform\t_ZN16THamuKuriManager7performEjPN6JDrama9TGraphicsE\t\t0\t18,19\t\t\nrequestSerialKill\t_ZN16THamuKuriManager17requestSerialKillEP9THamuKuri\t\t0\t439\t\t\nsetSearchHamuKuri\t_ZN16THamuKuriManager17setSearchHamuKuriEv\t\t0\t\t\t")]
 public unsafe partial class THamuKuriManager : global::SunNet.Engine.TSmallEnemyManager, IGameClass<global::SunNet.Engine.THamuKuriManager>
 {
     private static readonly ClassLayout L_ = new("THamuKuriManager", "16THamuKuriManager", 176, "unk60 u32 94\nunk64 * 98\nunk68 s32 A0\nunk6C s32 A4\nunk70 * A8", "_ZN16THamuKuriManagerC4EPKc\n_ZN16THamuKuriManager12mSearchActSwE\n_ZN16THamuKuriManager17setSearchHamuKuriEv\n_ZN16THamuKuriManager17requestSerialKillEP9THamuKuri\n_ZN16THamuKuriManager15checkSerialKillEv", "");
@@ -437,6 +440,7 @@ public unsafe partial class THamuKuriManager : global::SunNet.Engine.TSmallEnemy
     public void checkSerialKill() { { ((delegate* unmanaged<nint, void>)L_.Function(4))(Check()); } }
 }
 /// <summary>THamuKuriSaveLoadParams, 2160 bytes. It derives from TWalkerEnemyParams.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN23THamuKuriSaveLoadParamsC4EPKc\t\t0\t1\t\t")]
 public unsafe partial class THamuKuriSaveLoadParams : global::SunNet.Engine.TWalkerEnemyParams, IGameClass<global::SunNet.Engine.THamuKuriSaveLoadParams>
 {
     private static readonly ClassLayout L_ = new("THamuKuriSaveLoadParams", "23THamuKuriSaveLoadParams", 2160, "mSLWaterCoeff TParamRT<float> 640\nmSLWaterAttackCoeff TParamRT<float> 668\nmSLFirstVelocityY TParamRT<float> 690\nmSLVelocityRate TParamRT<float> 6B8\nmSLBoundNum TParamRT<int> 6E0\nmSLSearchActorTimer TParamRT<int> 708\nmSLCanSearchDist TParamRT<float> 730\nmSLJitabataTimer TParamRT<int> 758\nmSLFirstKickVelocityY TParamRT<float> 780\nmSLFlyTimer TParamRT<int> 7A8\nmSLTrampleBonusNum TParamRT<int> 7D0\nmSLCrashBonusNum TParamRT<int> 7F8\nmSLSerialCrashFrame TParamRT<int> 820\nmSLKyoroTimer TParamRT<int> 848", "_ZN23THamuKuriSaveLoadParamsC4EPKc", "");
@@ -477,6 +481,7 @@ public unsafe partial class THamuKuriSaveLoadParams : global::SunNet.Engine.TWal
     public global::SunNet.Engine.TParamRT_s32 mSLKyoroTimer => At<global::SunNet.Engine.TParamRT_s32>((nint)Field(L_.Offset(13)));
 }
 /// <summary>THanaSambo, 648 bytes. It derives from TSmallEnemy.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN10THanaSamboC4EPKc\t\t0\t1\t\t1: THanaSamboManager.createEnemyInstance\nbehaveToWater\t_ZN10THanaSambo13behaveToWaterEP9THitActor\t\t0\t218\t\t\ncreatePollen\t_ZN10THanaSambo12createPollenEv\t\t0\t\t\t\ndrawObject\t_ZN10THanaSambo10drawObjectEPN6JDrama9TGraphicsE\t\t0\t19\t\t\ngetBasNameTable\t_ZNK10THanaSambo15getBasNameTableEv\t\t29\t\t\t\ninit\t_ZN10THanaSambo4initEP12TLiveManager\t\t0\t342\t\t\ninitFlower\t_ZN10THanaSambo10initFlowerEv\t\t0\t\t\t\nisCollidMove\t_ZN10THanaSambo12isCollidMoveEP9THitActor\t\t3\t218\t\t\nisHitValid\t_ZN10THanaSambo10isHitValidEj\t\t3\t18\t\t\nkill\t_ZN10THanaSambo4killEv\t\t0\t\t\t\nload\t_ZN10THanaSambo4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nmoveObject\t_ZN10THanaSambo10moveObjectEv\t\t0\t\t\t\nperform\t_ZN10THanaSambo7performEjPN6JDrama9TGraphicsE\t\t0\t18,19\t\t\nreset\t_ZN10THanaSambo5resetEv\t\t0\t\t\t1: THanaSambo.load\nsetAttackAnm\t_ZN10THanaSambo12setAttackAnmEv\t\t0\t\t\t1: TNerveHanaSamboAttack.execute\nsetDeadAnm\t_ZN10THanaSambo10setDeadAnmEv\t\t0\t\t\t\nsetMActorAndKeeper\t_ZN10THanaSambo18setMActorAndKeeperEv\t\t0\t\t\t\nsetWaitAnm\t_ZN10THanaSambo10setWaitAnmEv\t\t0\t\t\t2: TNerveHanaSamboAppear.execute, TNerveHanaSamboWait.execute\nwaterDamage\t_ZN10THanaSambo11waterDamageEv\t\t0\t\t\t")]
 public unsafe partial class THanaSambo : global::SunNet.Engine.TSmallEnemy, IGameClass<global::SunNet.Engine.THanaSambo>
 {
     private static readonly ClassLayout L_ = new("THanaSambo", "10THanaSambo", 648, "mHead * 220\nmSaveParams * 228\nmInitialPos JGeometry::TVec3<float> 230\nmFlower * 240\nmShadow * 248\nmIsAttacking u8 250\nmDieEffectPos JGeometry::TVec3<float>[4] 254", "_ZN10THanaSamboC4EPKc\n_ZN10THanaSambo13mHeadJntIndexE\n_ZN10THanaSambo15mPollenJntIndexE\n_ZN10THanaSambo10initFlowerEv\n_ZN10THanaSambo12createPollenEv\n_ZN10THanaSambo11waterDamageEv\n_ZN10THanaSambo12setAttackAnmEv", "");
@@ -515,6 +520,7 @@ public unsafe partial class THanaSambo : global::SunNet.Engine.TSmallEnemy, IGam
     public void setAttackAnm() { { ((delegate* unmanaged<nint, void>)L_.Function(6))(Check()); } }
 }
 /// <summary>THanaSamboHead, 136 bytes. It derives from THitActor.</summary>
+[global::SunNet.Engine.GameFunctions("checkHit\t_ZN14THanaSamboHead8checkHitEv\t\t0\t\t\t1: THanaSambo.moveObject\nkill\t_ZN14THanaSamboHead4killEv\t\t0\t\t\t2: THanaSambo.kill, THanaSambo.setDeadAnm\nreceiveMessage\t_ZN14THanaSamboHead14receiveMessageEP9THitActorj\t\t7\t218,18\t\t")]
 public unsafe partial class THanaSamboHead : global::SunNet.Engine.THitActor, IGameClass<global::SunNet.Engine.THanaSamboHead>
 {
     private static readonly ClassLayout L_ = new("THanaSamboHead", "14THanaSamboHead", 136, "mOwner * 80", "_ZN14THanaSamboHead4killEv\n_ZN14THanaSamboHead8checkHitEv", "");
@@ -533,6 +539,7 @@ public unsafe partial class THanaSamboHead : global::SunNet.Engine.THitActor, IG
     public void checkHit() { { ((delegate* unmanaged<nint, void>)L_.Function(1))(Check()); } }
 }
 /// <summary>THanaSamboManager, 152 bytes. It derives from TSmallEnemyManager.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN17THanaSamboManagerC4EPKc\t\t0\t1\t\t\ncreateEnemyInstance\t_ZN17THanaSamboManager19createEnemyInstanceEv\t\t345\t\t\t\ncreateModelData\t_ZN17THanaSamboManager15createModelDataEv\t\t0\t\t\t\nload\t_ZN17THanaSamboManager4loadER20JSUMemoryInputStream\t\t0\t200\t\t")]
 public unsafe partial class THanaSamboManager : global::SunNet.Engine.TSmallEnemyManager, IGameClass<global::SunNet.Engine.THanaSamboManager>
 {
     private static readonly ClassLayout L_ = new("THanaSamboManager", "17THanaSamboManager", 152, "", "_ZN17THanaSamboManagerC4EPKc", "");
@@ -545,6 +552,7 @@ public unsafe partial class THanaSamboManager : global::SunNet.Engine.TSmallEnem
     public THanaSamboManager(CString a1) : base(default(GamePointer)) { { { ((delegate* unmanaged<nint, nint, void>)L_.Function(0))(Allocate(), a1.Address); } } Made(); }
 }
 /// <summary>THanaSamboSaveLoadParams, 1792 bytes. It derives from TSmallEnemyParams.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN24THanaSamboSaveLoadParamsC4EPKc\t\t0\t1\t\t")]
 public unsafe partial class THanaSamboSaveLoadParams : global::SunNet.Engine.TSmallEnemyParams, IGameClass<global::SunNet.Engine.THanaSamboSaveLoadParams>
 {
     private static readonly ClassLayout L_ = new("THanaSamboSaveLoadParams", "24THanaSamboSaveLoadParams", 1792, "mSLAttackDist TParamRT<float> 598\nmSLAttackInterval TParamRT<int> 5C0\nmSLAppearDist TParamRT<float> 5E8\nmSLHideDist TParamRT<float> 610\nmSLAttackingTime TParamRT<int> 638\nmSLHeadAttackRadius TParamRT<float> 660\nmSLHeadAttackHeight TParamRT<float> 688\nmSLHeadDamageRadius TParamRT<float> 6B0\nmSLHeadDamageHeight TParamRT<float> 6D8", "_ZN24THanaSamboSaveLoadParamsC4EPKc", "");
@@ -575,6 +583,7 @@ public unsafe partial class THanaSamboSaveLoadParams : global::SunNet.Engine.TSm
     public global::SunNet.Engine.TParamRT_f32 mSLHeadDamageHeight => At<global::SunNet.Engine.TParamRT_f32>((nint)Field(L_.Offset(8)));
 }
 /// <summary>THaneHamuKuri, 720 bytes. It derives from THamuKuri.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN13THaneHamuKuriC4EPKc\t\t0\t1\t\t4: TDoroHaneKuri.TDoroHaneKuri, TDoroHaneKuriManager.createEnemyInstance, THaneHamuKuri2.THaneHamuKuri2\nattackToMario\t_ZN13THaneHamuKuri13attackToMarioEv\t\t0\t\t\t\nbehaveToWater\t_ZN13THaneHamuKuri13behaveToWaterEP9THitActor\t\t0\t218\t\t\nbind\t_ZN13THaneHamuKuri4bindEv\t\t0\t\t\t\ncanDoJitabata\t_ZN13THaneHamuKuri13canDoJitabataEv\t\t3\t\t\t\ngetBasNameTable\t_ZNK13THaneHamuKuri15getBasNameTableEv\t\t29\t\t\t\ninit\t_ZN13THaneHamuKuri4initEP12TLiveManager\t\t0\t342\t\t\nisCollidMove\t_ZN13THaneHamuKuri12isCollidMoveEP9THitActor\t\t3\t218\tTDangoHamuKuri.isCollidMove\t\nisHitValid\t_ZN13THaneHamuKuri10isHitValidEj\t\t3\t18\t\t\nisReachedToGoal\t_ZNK13THaneHamuKuri15isReachedToGoalEv\t\t7\t\t\t\nmoveObject\t_ZN13THaneHamuKuri10moveObjectEv\t\t0\t\t\t\nreset\t_ZN13THaneHamuKuri5resetEv\t\t0\t\t\t1: TDoroHaneKuri.reset\nresetFlyParam\t_ZN13THaneHamuKuri13resetFlyParamEv\t\t0\t\t\t\nsetBckAnm\t_ZN13THaneHamuKuri9setBckAnmEi\t\t0\t7\t\t14: THamuKuri.moveObject, THaneHamuKuri.setCrashAnm, THaneHamuKuri.setDeadAnm\nsetBehavior\t_ZN13THaneHamuKuri11setBehaviorEv\t\t0\t\t\t\nsetCrashAnm\t_ZN13THaneHamuKuri11setCrashAnmEv\t\t0\t\t\t1: TNerveHamuKuriWallDie.execute\nsetDeadAnm\t_ZN13THaneHamuKuri10setDeadAnmEv\t\t0\t\t\t\nsetGenerateAnm\t_ZN13THaneHamuKuri14setGenerateAnmEv\t\t0\t\t\t\nsetMActorAndKeeper\t_ZN13THaneHamuKuri18setMActorAndKeeperEv\t\t0\t\t\t\nsetRollAnm\t_ZN13THaneHamuKuri10setRollAnmEv\t\t0\t\t\t1: TNerveHamuKuriBoundFreeze.execute\nsetRunAnm\t_ZN13THaneHamuKuri9setRunAnmEv\t\t0\t\tTHaneHamuKuri.setWalkAnm, THaneHamuKuri.setWaitAnm\t\nsetWaitAnm\t_ZN13THaneHamuKuri10setWaitAnmEv\t\t0\t\tTHaneHamuKuri.setWalkAnm, THaneHamuKuri.setRunAnm\t\nsetWalkAnm\t_ZN13THaneHamuKuri10setWalkAnmEv\t\t0\t\tTHaneHamuKuri.setRunAnm, THaneHamuKuri.setWaitAnm\t4: TNerveDangoHamuKuriWait.execute, TNerveHamuKuriGoForSearchActor.execute, TNerveHaneHamuKuriMoveOnGraph.execute\nwalkBehavior\t_ZN13THaneHamuKuri12walkBehaviorEif\t\t0\t7,5\t\t")]
 public unsafe partial class THaneHamuKuri : global::SunNet.Engine.THamuKuri, IGameClass<global::SunNet.Engine.THaneHamuKuri>
 {
     private static readonly ClassLayout L_ = new("THaneHamuKuri", "13THaneHamuKuri", 720, "unk20C f32 2A0\nunk210 f32 2A4\nunk214 f32 2A8\nunk218 f32 2AC\nunk21C f32 2B0\nunk220 JGeometry::TVec3<float> 2B4\nunk22C * 2C0\nunk230 f32 2C8\nunk234 f32 2CC", "_ZN13THaneHamuKuriC4EPKc\n_ZN13THaneHamuKuri9mBoundFlyE\n_ZN13THaneHamuKuri13resetFlyParamEv", "");
@@ -609,6 +618,7 @@ public unsafe partial class THaneHamuKuri : global::SunNet.Engine.THamuKuri, IGa
     public void resetFlyParam() { { ((delegate* unmanaged<nint, void>)L_.Function(2))(Check()); } }
 }
 /// <summary>THaneHamuKuri2, 720 bytes. It derives from THaneHamuKuri.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN14THaneHamuKuri2C4EPKc\t\t0\t1\t\t\nbehaveToWater\t_ZN14THaneHamuKuri213behaveToWaterEP9THitActor\t\t0\t218\t\t\nforceKill\t_ZN14THaneHamuKuri29forceKillEv\t\t0\t\t\t\nisHitValid\t_ZN14THaneHamuKuri210isHitValidEj\t\t3\t18\t\t\nisReachedToGoal\t_ZNK14THaneHamuKuri215isReachedToGoalEv\t\t7\t\t\t\nreset\t_ZN14THaneHamuKuri25resetEv\t\t0\t\t\t\nsendAttackMsgToMario\t_ZN14THaneHamuKuri220sendAttackMsgToMarioEv\t\t0\t\t\t2: THamuKuri.selectCapHolder, THaneHamuKuri.attackToMario\nwalkBehavior\t_ZN14THaneHamuKuri212walkBehaviorEif\t\t0\t7,5\t\t")]
 public unsafe partial class THaneHamuKuri2 : global::SunNet.Engine.THaneHamuKuri, IGameClass<global::SunNet.Engine.THaneHamuKuri2>
 {
     private static readonly ClassLayout L_ = new("THaneHamuKuri2", "14THaneHamuKuri2", 720, "", "_ZN14THaneHamuKuri2C4EPKc", "");
@@ -621,6 +631,7 @@ public unsafe partial class THaneHamuKuri2 : global::SunNet.Engine.THaneHamuKuri
     public THaneHamuKuri2(CString a1) : base(default(GamePointer)) { { { ((delegate* unmanaged<nint, nint, void>)L_.Function(0))(Allocate(), a1.Address); } } Made(); }
 }
 /// <summary>THaneHamuKuriManager, 176 bytes. It derives from THamuKuriManager.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN20THaneHamuKuriManagerC4EPKc\t\t0\t1\t\t1: TDoroHaneKuriManager.TDoroHaneKuriManager\ncreateAnmData\t_ZN20THaneHamuKuriManager13createAnmDataEv\t\t0\t\t\t\ncreateEnemyInstance\t_ZN20THaneHamuKuriManager19createEnemyInstanceEv\t\t345\t\t\t\ncreateModelData\t_ZN20THaneHamuKuriManager15createModelDataEv\t\t0\t\t\t\nload\t_ZN20THaneHamuKuriManager4loadER20JSUMemoryInputStream\t\t0\t200\t\t")]
 public unsafe partial class THaneHamuKuriManager : global::SunNet.Engine.THamuKuriManager, IGameClass<global::SunNet.Engine.THaneHamuKuriManager>
 {
     private static readonly ClassLayout L_ = new("THaneHamuKuriManager", "20THaneHamuKuriManager", 176, "", "_ZN20THaneHamuKuriManagerC4EPKc", "");
@@ -633,6 +644,7 @@ public unsafe partial class THaneHamuKuriManager : global::SunNet.Engine.THamuKu
     public THaneHamuKuriManager(CString a1) : base(default(GamePointer)) { { { ((delegate* unmanaged<nint, nint, void>)L_.Function(0))(Allocate(), a1.Address); } } Made(); }
 }
 /// <summary>THaneHamuKuriSaveLoadParams, 2360 bytes. It derives from THamuKuriSaveLoadParams.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN27THaneHamuKuriSaveLoadParamsC4EPKc\t\t0\t1\t\t")]
 public unsafe partial class THaneHamuKuriSaveLoadParams : global::SunNet.Engine.THamuKuriSaveLoadParams, IGameClass<global::SunNet.Engine.THaneHamuKuriSaveLoadParams>
 {
     private static readonly ClassLayout L_ = new("THaneHamuKuriSaveLoadParams", "27THaneHamuKuriSaveLoadParams", 2360, "mSLNormalJumpVy TParamRT<float> 870\nmSLAttackJumpVy TParamRT<float> 898\nmSLFlyBaseHeight TParamRT<float> 8C0\nmSLFlyBaseAmplitude TParamRT<float> 8E8\nmSLFlyBaseFrequency TParamRT<float> 910", "_ZN27THaneHamuKuriSaveLoadParamsC4EPKc", "");
@@ -655,6 +667,7 @@ public unsafe partial class THaneHamuKuriSaveLoadParams : global::SunNet.Engine.
     public global::SunNet.Engine.TParamRT_f32 mSLFlyBaseFrequency => At<global::SunNet.Engine.TParamRT_f32>((nint)Field(L_.Offset(4)));
 }
 /// <summary>THangingBridge, 88 bytes. It derives from JDrama::TViewObj.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN14THangingBridgeC4EPKc\t\t0\t1\t\t\ndrawLowerMinus\t_ZNK14THangingBridge14drawLowerMinusERKN9JGeometry5TVec3IfEES4_RKNS0_5TVec2IfEEi\t\t0\t2,2,440,7\t\t\ndrawLowerPlus\t_ZNK14THangingBridge13drawLowerPlusERKN9JGeometry5TVec3IfEES4_RKNS0_5TVec2IfEEi\t\t0\t2,2,440,7\t\t\ndrawRopeBetweenBoards\t_ZNK14THangingBridge21drawRopeBetweenBoardsEfi\t\t0\t5,7\t\t\ndrawUpper\t_ZNK14THangingBridge9drawUpperERKN9JGeometry5TVec3IfEES4_RKNS0_5TVec2IfEEi\t\t0\t2,2,440,7\t\t\ninitDraw\t_ZNK14THangingBridge8initDrawEv\t\t0\t\t\t\ninitMonte\t_ZN14THangingBridge9initMonteEv\t\t0\t\t\t\nloadAfter\t_ZN14THangingBridge9loadAfterEv\t\t0\t\t\t\nperform\t_ZN14THangingBridge7performEjPN6JDrama9TGraphicsE\t\t0\t18,19\t\t\nsetDrawPos\t_ZNK14THangingBridge10setDrawPosEifPN9JGeometry5TVec3IfEE\t\t0\t7,5,4\t\t1: THangingBridge.drawRopeBetweenBoards")]
 public unsafe partial class THangingBridge : global::SunNet.Engine.JDrama.TViewObj, IGameClass<global::SunNet.Engine.THangingBridge>
 {
     private static readonly ClassLayout L_ = new("THangingBridge", "14THangingBridge", 88, "mBoardNum s32 14\nmBoards * 18\nmStart JGeometry::TVec3<float> 20\nmEnd JGeometry::TVec3<float> 2C\nmSideDir JGeometry::TVec2<float> 38\nmRopeSag * 40\nmRopeOffset f32 48\nmNeighborRate f32 4C\nmNeighbor2Rate f32 50", "_ZN14THangingBridgeC4EPKc\n_ZN14THangingBridge24mBetweenBoardsTexPosRateE\n_ZN14THangingBridge22mPointNumBetweenBoardsE\n_ZN14THangingBridge11mRopeHeightE\n_ZN14THangingBridge23mRopeWidthBetweenBoardsE\n_ZN14THangingBridge24mRopeWidthBetweenBoardsYE\n_ZNK14THangingBridge8initDrawEv\n_ZNK14THangingBridge21drawRopeBetweenBoardsEfi\n_ZNK14THangingBridge9drawUpperERKN9JGeometry5TVec3IfEES4_RKNS0_5TVec2IfEEi\n_ZNK14THangingBridge13drawLowerPlusERKN9JGeometry5TVec3IfEES4_RKNS0_5TVec2IfEEi\n_ZNK14THangingBridge14drawLowerMinusERKN9JGeometry5TVec3IfEES4_RKNS0_5TVec2IfEEi\n_ZN14THangingBridge9initMonteEv\n_ZNK14THangingBridge10setDrawPosEifPN9JGeometry5TVec3IfEE", "");
@@ -709,6 +722,7 @@ public unsafe partial class THangingBridge : global::SunNet.Engine.JDrama.TViewO
     public void setDrawPos(int a1, float a2, Vector3* a3) { { ((delegate* unmanaged<nint, int, float, nint, void>)L_.Function(12))(Check(), a1, a2, (nint)a3); } }
 }
 /// <summary>THangingBridgeBoard, 568 bytes. It derives from TLeanBlock.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN19THangingBridgeBoardC4EPKc\t\t0\t1\t\t\ncalcDefaultMtx\t_ZN19THangingBridgeBoard14calcDefaultMtxEv\t\t0\t\t\t\ncontrol\t_ZN19THangingBridgeBoard7controlEv\t\t0\t\t\t\ndrawOneRope\t_ZNK19THangingBridgeBoard11drawOneRopeERKN9JGeometry5TVec3IfEE\t\t0\t2\t\t\ndrawRopes\t_ZNK19THangingBridgeBoard9drawRopesEv\t\t0\t\t\t1: THangingBridge.perform\ninitMapObj\t_ZN19THangingBridgeBoard10initMapObjEv\t\t0\t\t\t\npush\t_ZN19THangingBridgeBoard4pushEf\t\t0\t5\t\t1: THangingBridgeBoard.control\npushNeighbor\t_ZN19THangingBridgeBoard12pushNeighborEf\t\t0\t5\t\t\nsetGroundCollision\t_ZN19THangingBridgeBoard18setGroundCollisionEv\t\t0\t\t\t")]
 public unsafe partial class THangingBridgeBoard : global::SunNet.Engine.TLeanBlock, IGameClass<global::SunNet.Engine.THangingBridgeBoard>
 {
     private static readonly ClassLayout L_ = new("THangingBridgeBoard", "19THangingBridgeBoard", 568, "mPrev * 1F8\nmNext * 200\nmPrev2 * 208\nmNext2 * 210\nmRopeTop JGeometry::TVec3<float>[2] 218\nmBridge * 230", "_ZN19THangingBridgeBoardC4EPKc\n_ZN19THangingBridgeBoard12mMarioAccelYE\n_ZN19THangingBridgeBoard19mMarioHipDropAccelYE\n_ZN19THangingBridgeBoard16mReturnAccelRateE\n_ZN19THangingBridgeBoard11mRopeWidthXE\n_ZN19THangingBridgeBoard11mRopeWidthZE\n_ZN19THangingBridgeBoard14mSpeedDownRateE\n_ZN19THangingBridgeBoard11mTexPosRateE\n_ZNK19THangingBridgeBoard11drawOneRopeERKN9JGeometry5TVec3IfEE\n_ZNK19THangingBridgeBoard9drawRopesEv\n_ZN19THangingBridgeBoard4pushEf\n_ZN19THangingBridgeBoard12pushNeighborEf", "");
@@ -755,6 +769,7 @@ public unsafe partial class THangingBridgeBoard : global::SunNet.Engine.TLeanBlo
     public void pushNeighbor(float a1) { { ((delegate* unmanaged<nint, float, void>)L_.Function(11))(Check(), a1); } }
 }
 /// <summary>THauntLeg, 584 bytes. It derives from TWalkerEnemy.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN9THauntLegC4EPKc\t\t0\t1\t\t1: THauntLegManager.createEnemyInstance\nattackToMario\t_ZN9THauntLeg13attackToMarioEv\t\t0\t\t\t\ncalcRootMatrix\t_ZN9THauntLeg14calcRootMatrixEv\t\t0\t\t\t\ngetBasNameTable\t_ZNK9THauntLeg15getBasNameTableEv\t\t29\t\t\t\ngetTakingMtx\t_ZN9THauntLeg12getTakingMtxEv\t\t16\t\t\t\ninit\t_ZN9THauntLeg4initEP12TLiveManager\t\t0\t342\t\t\nisCollidMove\t_ZN9THauntLeg12isCollidMoveEP9THitActor\t\t3\t218\t\t\nisUseCallBack\t_ZN9THauntLeg13isUseCallBackEv\t\t3\t\t\t\nreset\t_ZN9THauntLeg5resetEv\t\t0\t\t\t1: THauntLegManager.initSetEnemies\nsetDeadAnm\t_ZN9THauntLeg10setDeadAnmEv\t\t0\t\t\t\nsetGenerateAnm\t_ZN9THauntLeg14setGenerateAnmEv\t\t0\t\t\t\nsetMActorAndKeeper\t_ZN9THauntLeg18setMActorAndKeeperEv\t\t0\t\t\t\nsetRunAnm\t_ZN9THauntLeg9setRunAnmEv\t\t0\t\tTHauntLeg.setWalkAnm\t\nsetWaitAnm\t_ZN9THauntLeg10setWaitAnmEv\t\t0\t\t\t\nsetWalkAnm\t_ZN9THauntLeg10setWalkAnmEv\t\t0\t\tTHauntLeg.setRunAnm\t")]
 public unsafe partial class THauntLeg : global::SunNet.Engine.TWalkerEnemy, IGameClass<global::SunNet.Engine.THauntLeg>
 {
     private static readonly ClassLayout L_ = new("THauntLeg", "9THauntLeg", 584, "unk194 * 220\nunk198 u8 228\nunk199 u8 229\nunk19C * 230\nmJumpVelocity JGeometry::TVec3<float> 238\nmSpinAngle f32 244", "_ZN9THauntLegC4EPKc\n_ZN9THauntLeg13isUseCallBackEv", "");
@@ -781,6 +796,7 @@ public unsafe partial class THauntLeg : global::SunNet.Engine.TWalkerEnemy, IGam
     public bool isUseCallBack() { { return ((delegate* unmanaged<nint, byte>)L_.Function(1))(Check()) != 0; } }
 }
 /// <summary>THauntLegManager, 152 bytes. It derives from TSmallEnemyManager.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN16THauntLegManagerC4EPKc\t\t0\t1\t\t\ncreateEnemyInstance\t_ZN16THauntLegManager19createEnemyInstanceEv\t\t345\t\t\t\ncreateModelData\t_ZN16THauntLegManager15createModelDataEv\t\t0\t\t\t\ninitSetEnemies\t_ZN16THauntLegManager14initSetEnemiesEv\t\t0\t\t\t\nload\t_ZN16THauntLegManager4loadER20JSUMemoryInputStream\t\t0\t200\t\t")]
 public unsafe partial class THauntLegManager : global::SunNet.Engine.TSmallEnemyManager, IGameClass<global::SunNet.Engine.THauntLegManager>
 {
     private static readonly ClassLayout L_ = new("THauntLegManager", "16THauntLegManager", 152, "", "_ZN16THauntLegManagerC4EPKc", "");
@@ -793,6 +809,7 @@ public unsafe partial class THauntLegManager : global::SunNet.Engine.TSmallEnemy
     public THauntLegManager(CString a1) : base(default(GamePointer)) { { { ((delegate* unmanaged<nint, nint, void>)L_.Function(0))(Allocate(), a1.Address); } } Made(); }
 }
 /// <summary>THauntedObject, 136 bytes. It derives from THitActor.</summary>
+[global::SunNet.Engine.GameFunctions("checkHit\t_ZN14THauntedObject8checkHitEv\t\t0\t\t\t\nkill\t_ZN14THauntedObject4killEv\t\t0\t\t\t\nreceiveMessage\t_ZN14THauntedObject14receiveMessageEP9THitActorj\t\t7\t218,18\t\t")]
 public unsafe partial class THauntedObject : global::SunNet.Engine.THitActor, IGameClass<global::SunNet.Engine.THauntedObject>
 {
     private static readonly ClassLayout L_ = new("THauntedObject", "14THauntedObject", 136, "mHaunter * 80", "_ZN14THauntedObject4killEv\n_ZN14THauntedObject8checkHitEv", "");
@@ -811,6 +828,7 @@ public unsafe partial class THauntedObject : global::SunNet.Engine.THitActor, IG
     public void checkHit() { { ((delegate* unmanaged<nint, void>)L_.Function(1))(Check()); } }
 }
 /// <summary>THelpActor, 160 bytes. It derives from THitActor.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN10THelpActorC4EPKc\t\t0\t1\t\t1: TSwitchHelpActor.TSwitchHelpActor\ncheck\t_ZN10THelpActor5checkEv\t\t3\t\t\t1: THelpActor.getHelpID\ngetHelpID\t_ZN10THelpActor9getHelpIDEv\t\t7\t\t\t\nload\t_ZN10THelpActor4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nloadAfter\t_ZN10THelpActor9loadAfterEv\t\t0\t\t\t\nperform\t_ZN10THelpActor7performEjPN6JDrama9TGraphicsE\t\t0\t18,19\t\t")]
 public unsafe partial class THelpActor : global::SunNet.Engine.THitActor, IGameClass<global::SunNet.Engine.THelpActor>
 {
     private static readonly ClassLayout L_ = new("THelpActor", "10THelpActor", 160, "unk68 u32 80\nunk6C * 88\nunk70 * 90\nunk74 bool 98", "_ZN10THelpActorC4EPKc\n_ZN10THelpActor9getHelpIDEv", "_ZN10THelpActor5checkEv");
@@ -837,6 +855,7 @@ public unsafe partial class THelpActor : global::SunNet.Engine.THitActor, IGameC
     public int getHelpID() { { return ((delegate* unmanaged<nint, int>)L_.Function(1))(Check()); } }
 }
 /// <summary>THideObj, 448 bytes. It derives from THideObjBase.</summary>
+[global::SunNet.Engine.GameFunctions("touchPlayer\t_ZN8THideObj11touchPlayerEP9THitActor\t\t0\t218\t\t")]
 public unsafe partial class THideObj : global::SunNet.Engine.THideObjBase, IGameClass<global::SunNet.Engine.THideObj>
 {
     private static readonly ClassLayout L_ = new("THideObj", "8THideObj", 448, "", "", "");
@@ -849,6 +868,7 @@ public unsafe partial class THideObj : global::SunNet.Engine.THideObjBase, IGame
     public THideObj() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>THideObjBase, 448 bytes. It derives from TMapObjBase.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN12THideObjBaseC4EPKc\t\t0\t1\t\t4: TFruitBasketEvent.TFruitBasketEvent, THideObjPictureTwin.THideObjPictureTwin, TWaterHitPictureHideObj.TWaterHitPictureHideObj\nappearObj\t_ZN12THideObjBase9appearObjEf\t\t0\t5\t\t6: TBreakHideObj.control, TFruitBasket.countFruit, TFruitHitHideObj.touchFruit\nappearObjFromPoint\t_ZN12THideObjBase18appearObjFromPointERKN9JGeometry5TVec3IfEE\t\t0\t2\t\t\nemitEffect\t_ZN12THideObjBase10emitEffectEv\t\t0\t\t\t2: TFruitHitHideObj.touchFruit, THideObjBase.appearObjFromPoint\nload\t_ZN12THideObjBase4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nloadAfter\t_ZN12THideObjBase9loadAfterEv\t\t0\t\t\t\nreceiveMessage\t_ZN12THideObjBase14receiveMessageEP9THitActorj\t\t7\t218,18\t\t1: TWaterHitPictureHideObj.receiveMessage")]
 public unsafe partial class THideObjBase : global::SunNet.Engine.TMapObjBase, IGameClass<global::SunNet.Engine.THideObjBase>
 {
     private static readonly ClassLayout L_ = new("THideObjBase", "12THideObjBase", 448, "mHiddenObj * 1A0\nmAppearSpeed f32 1A8\nmAppearYSpeed f32 1AC\nmHiddenShineDemoName * 1B0\nunk148 s32 1B8\nmAllowReveal bool 1BC", "_ZN12THideObjBaseC4EPKc", "_ZN12THideObjBase9appearObjEf\n_ZN12THideObjBase18appearObjFromPointERKN9JGeometry5TVec3IfEE\n_ZN12THideObjBase10emitEffectEv");
@@ -883,6 +903,7 @@ public unsafe partial class THideObjBase : global::SunNet.Engine.TMapObjBase, IG
     [UnmanagedCallersOnly] private static void emitEffect_559(nint self_) { try { Called<global::SunNet.Engine.THideObjBase>(self_).emitEffect(); } catch (Exception e_) { Failed(self_, "emitEffect", e_); } }
 }
 /// <summary>THideObjInfo, 104 bytes. It derives from JDrama::TActor.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN12THideObjInfoC4EPKc\t\t0\t1\t\t\naction\t_ZN12THideObjInfo6actionEi\t\t0\t7\t\t\nload\t_ZN12THideObjInfo4loadER20JSUMemoryInputStream\t\t0\t200\t\t")]
 public unsafe partial class THideObjInfo : global::SunNet.Engine.JDrama.TActor, IGameClass<global::SunNet.Engine.THideObjInfo>
 {
     private static readonly ClassLayout L_ = new("THideObjInfo", "12THideObjInfo", 104, "unk44 u32 58\nunk48 f32 5C\nunk4C f32 60", "_ZN12THideObjInfoC4EPKc", "_ZN12THideObjInfo6actionEi");
@@ -905,6 +926,7 @@ public unsafe partial class THideObjInfo : global::SunNet.Engine.JDrama.TActor, 
     [UnmanagedCallersOnly] private static void action_560(nint self_, int a1) { try { Called<global::SunNet.Engine.THideObjInfo>(self_).action(a1); } catch (Exception e_) { Failed(self_, "action", e_); } }
 }
 /// <summary>THideObjPictureTwin, 520 bytes. It derives from TWaterHitPictureHideObj.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN19THideObjPictureTwinC4EPKc\t\t0\t1\t\t\nafterFinishedAnim\t_ZN19THideObjPictureTwin17afterFinishedAnimEv\t\t0\t\t\t\ngetObjAppearPos\t_ZNK19THideObjPictureTwin15getObjAppearPosEv\t\t428\t\t\t1: TWaterHitPictureHideObj.afterFinishedAnim\ninitMapObj\t_ZN19THideObjPictureTwin10initMapObjEv\t\t0\t\t\t\nloadAfter\t_ZN19THideObjPictureTwin9loadAfterEv\t\t0\t\t\t")]
 public unsafe partial class THideObjPictureTwin : global::SunNet.Engine.TWaterHitPictureHideObj, IGameClass<global::SunNet.Engine.THideObjPictureTwin>
 {
     private static readonly ClassLayout L_ = new("THideObjPictureTwin", "19THideObjPictureTwin", 520, "unk174 * 1E0\nunk178 char[25] 1E8", "_ZN19THideObjPictureTwinC4EPKc", "");
@@ -921,6 +943,7 @@ public unsafe partial class THideObjPictureTwin : global::SunNet.Engine.TWaterHi
     public Span<byte> unk178 => new(Field(L_.Offset(1)), 25);
 }
 /// <summary>THino2Hit, 144 bytes. It derives from THitActor.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN9THino2HitC4EP10THinokuri2iPKc\t\t0\t441,7,1\t\t1: THinokuri2.THinokuri2\nperform\t_ZN9THino2Hit7performEjPN6JDrama9TGraphicsE\t\t0\t18,19\t\t\nreceiveMessage\t_ZN9THino2Hit14receiveMessageEP9THitActorj\t\t7\t218,18\t\t")]
 public unsafe partial class THino2Hit : global::SunNet.Engine.THitActor, IGameClass<global::SunNet.Engine.THino2Hit>
 {
     private static readonly ClassLayout L_ = new("THino2Hit", "9THino2Hit", 144, "mOwner * 80\nmJointIdx s32 88", "_ZN9THino2HitC4EP10THinokuri2iPKc", "");
@@ -937,6 +960,7 @@ public unsafe partial class THino2Hit : global::SunNet.Engine.THitActor, IGameCl
     public int mJointIdx { get => *(int*)Field(L_.Offset(1)); set => *(int*)Field(L_.Offset(1)) = value; }
 }
 /// <summary>THino2Mask, 144 bytes.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN10THino2MaskC4EP10THinokuri2\t\t0\t441\t\t\nbreakMask\t_ZN10THino2Mask9breakMaskEv\t\t0\t\t\t\nperform\t_ZN10THino2Mask7performEjPN6JDrama9TGraphicsE\t\t0\t18,19\t\t\nsetMatrix\t_ZN10THino2Mask9setMatrixEPA4_f\t\t0\t16\t\t1: THinokuri2.perform\nstartDamageMotion\t_ZN10THino2Mask17startDamageMotionEv\t\t0\t\t\t1: THinokuri2.receiveMessageLv2")]
 public unsafe partial class THino2Mask : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.THino2Mask>
 {
     private static readonly ClassLayout L_ = new("THino2Mask", "10THino2Mask", 144, "unk0 * 0\nunk4 s32 8\nunk8 s32 C\nunkC s32 10\nunk10 * 18\nunk14 * 20\nunk18 * 28\nunk1C JGeometry::TVec3<float> 30\nunk28 JGeometry::TVec3<float> 3C\nunk34 JGeometry::TVec3<float> 48\nunk40 JGeometry::TVec3<float> 54\nunk4C f32[3][4] 60", "_ZN10THino2MaskC4EP10THinokuri2\n_ZN10THino2Mask9setMatrixEPA4_f\n_ZN10THino2Mask9breakMaskEv\n_ZN10THino2Mask17startDamageMotionEv\n_ZN10THino2Mask7performEjPN6JDrama9TGraphicsE", "");
@@ -981,6 +1005,7 @@ public unsafe partial class THino2Mask : global::SunNet.Engine.GameClass, IGameC
     public void perform(uint a1, global::SunNet.Engine.JDrama.TGraphics a2) { { ((delegate* unmanaged<nint, uint, nint, void>)L_.Function(4))(Check(), a1, To(a2)); } }
 }
 /// <summary>THino2MtxCalc, 136 bytes. It derives from TMtxCalcFootInv.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN13THino2MtxCalcC4Ettttttf\t\t0\t26,26,26,26,26,26,5\t\t1: THinokuri2.THinokuri2\ncalc\t_ZN13THino2MtxCalc4calcEt\t\t0\t26\t\t")]
 public unsafe partial class THino2MtxCalc : global::SunNet.Engine.TMtxCalcFootInv, IGameClass<global::SunNet.Engine.THino2MtxCalc>
 {
     private static readonly ClassLayout L_ = new("THino2MtxCalc", "13THino2MtxCalc", 136, "unk78 f32 80", "_ZN13THino2MtxCalcC4Ettttttf", "");
@@ -995,6 +1020,7 @@ public unsafe partial class THino2MtxCalc : global::SunNet.Engine.TMtxCalcFootIn
     public float unk78 { get => *(float*)Field(L_.Offset(0)); set => *(float*)Field(L_.Offset(0)) = value; }
 }
 /// <summary>THino2Params, 1736 bytes. It derives from TSpineEnemyParams.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN12THino2ParamsC4EPKc\t\t0\t1\t\t")]
 public unsafe partial class THino2Params : global::SunNet.Engine.TSpineEnemyParams, IGameClass<global::SunNet.Engine.THino2Params>
 {
     private static readonly ClassLayout L_ = new("THino2Params", "12THino2Params", 1736, "mSLMarchSpeedLv0 TParamRT<float> 150\nmSLMarchSpeedLv1 TParamRT<float> 178\nmSLMarchSpeedLv2 TParamRT<float> 1A0\nmSLTurnSpeedLv0 TParamRT<float> 1C8\nmSLTurnSpeedLv1 TParamRT<float> 1F0\nmSLTurnSpeedLv2 TParamRT<float> 218\nmSLBodyScale TParamRT<float> 240\nmSLWalkShake TParamRT<float> 268\nmSLJumpShake TParamRT<float> 290\nmSLGravityY TParamRT<float> 2B8\nmSLPrePolWait TParamRT<int> 2E0\nmSLPolWaitCount TParamRT<int> 308\nmSLPolIntervalMin TParamRT<int> 330\nmSLPolIntervalMax TParamRT<int> 358\nmSLDamageHeadScale TParamRT<float> 380\nmSLDamageTimer TParamRT<int> 3A8\nmSLHeadHitR TParamRT<float> 3D0\nmSLHeadHitH TParamRT<float> 3F8\nmSLBodyHitR TParamRT<float> 420\nmSLBodyHitH TParamRT<float> 448\nmSLBodyHitR0 TParamRT<float> 470\nmSLBodyHitH0 TParamRT<float> 498\nmSLBankProp TParamRT<float> 4C0\nmSLBankLimit TParamRT<float> 4E8\nmSLJumpQuakeLen TParamRT<float> 510\nmSLStampProb TParamRT<float> 538\nmSLStampCount TParamRT<int> 560\nmSLStampQuakeLen TParamRT<float> 588\nmSLWaterEmitPos TParamRT<float> 5B0\nmSLHitPointMaxLv0 TParamRT<unsigned_char> 5D8\nmSLHitPointMaxLv1 TParamRT<unsigned_char> 600\nmSLHitPointMaxLv2 TParamRT<unsigned_char> 628\nmSLFreezeTimerLv0 TParamRT<int> 650\nmSLInvincibleTimer TParamRT<int> 678\nmSLWalkSpeedRateLv0 TParamRT<float> 6A0", "_ZN12THino2ParamsC4EPKc", "");
@@ -1077,6 +1103,7 @@ public unsafe partial class THino2Params : global::SunNet.Engine.TSpineEnemyPara
     public global::SunNet.Engine.TParamRT_f32 mSLWalkSpeedRateLv0 => At<global::SunNet.Engine.TParamRT_f32>((nint)Field(L_.Offset(34)));
 }
 /// <summary>THinokuri2, 592 bytes. It derives from TSpineEnemy.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN10THinokuri2C4EPKc\t\t0\t1\t\t\nchangeBck\t_ZN10THinokuri29changeBckEi\t\t0\t7\t\t14: TNerveHino2Appear.execute, TNerveHino2Burst.execute, TNerveHino2Damage.execute\nemitPolParticle\t_ZN10THinokuri215emitPolParticleEv\t\t0\t\t\t\nemitWaterParticle\t_ZN10THinokuri217emitWaterParticleEv\t\t0\t\t\t\ngenerateEnemy\t_ZN10THinokuri213generateEnemyEv\t\t0\t\t\t\ninit\t_ZN10THinokuri24initEP12TLiveManager\t\t0\t342\t\t\ninvalidateCollisionAll\t_ZN10THinokuri222invalidateCollisionAllEv\t\t0\t\t\t2: THinokuri2.kill, TNerveHino2Die.execute\nkill\t_ZN10THinokuri24killEv\t\t0\t\t\t1: TNerveHino2Die.execute\nmakeQuake\t_ZN10THinokuri29makeQuakeEf\t\t0\t5\t\t\nmoveObject\t_ZN10THinokuri210moveObjectEv\t\t0\t\t\t\nperform\t_ZN10THinokuri27performEjPN6JDrama9TGraphicsE\t\t0\t18,19\t\t\nreceiveMessage\t_ZN10THinokuri214receiveMessageEP9THitActorj\t\t7\t218,18\t\t\nreceiveMessageLv0\t_ZN10THinokuri217receiveMessageLv0EP9THitActorj\t\t7\t218,18\t\t\nreceiveMessageLv1\t_ZN10THinokuri217receiveMessageLv1EP9THitActorj\t\t7\t218,18\t\t\nreceiveMessageLv2\t_ZN10THinokuri217receiveMessageLv2EP9THitActorj\t\t7\t218,18\t\t\nreset\t_ZN10THinokuri25resetEv\t\t0\t\t\t\nresetPolInterval\t_ZN10THinokuri216resetPolIntervalEv\t\t0\t\t\t\nsetLevel\t_ZN10THinokuri28setLevelEi\t\t0\t7\t\t\nshakeCamera\t_ZN10THinokuri211shakeCameraEi\t\t0\t7\t\t\nstopPolParticle\t_ZN10THinokuri215stopPolParticleEv\t\t0\t\t\t\nupdateAnmSound\t_ZN10THinokuri214updateAnmSoundEv\t\t0\t\t\t\nupdatePolTrans\t_ZN10THinokuri214updatePolTransEv\t\t0\t\t\t\nvalidateCollisionAll\t_ZN10THinokuri220validateCollisionAllEv\t\t0\t\t\t2: THinokuri2.init, THinokuri2.reset")]
 public unsafe partial class THinokuri2 : global::SunNet.Engine.TSpineEnemy, IGameClass<global::SunNet.Engine.THinokuri2>
 {
     private static readonly ClassLayout L_ = new("THinokuri2", "10THinokuri2", 592, "unk150 * 1D0\nmCurrentBck s32 1D8\nunk158 s32 1DC\nunk15C u32 1E0\nmWaitTimer s32 1E4\nunk164 s32 1E8\nunk168 s32 1EC\nmHead * 1F0\nmBody * 1F8\nunk174 * 200\nunk178 * 208\nmJointIdxMessageCameFrom s32 210\nunk180 s32 214\nunk184 u32 218\nunk188 s32 21C\nunk18C s32 220\nunk190 s32 224\nunk194 f32 228\nunk198 f32 22C\nunk19C * 230\nunk1A0 * 238\nunk1A4 * 240\nmLevel s32 248", "_ZN10THinokuri2C4EPKc\n_ZN10THinokuri215emitPolParticleEv\n_ZN10THinokuri215stopPolParticleEv\n_ZN10THinokuri214updatePolTransEv\n_ZN10THinokuri216resetPolIntervalEv\n_ZN10THinokuri222invalidateCollisionAllEv\n_ZN10THinokuri220validateCollisionAllEv\n_ZN10THinokuri217emitWaterParticleEv\n_ZN10THinokuri211shakeCameraEi\n_ZN10THinokuri29makeQuakeEf\n_ZN10THinokuri28setLevelEi\n_ZN10THinokuri213generateEnemyEv\n_ZN10THinokuri29changeBckEi\n_ZN10THinokuri217receiveMessageLv0EP9THitActorj\n_ZN10THinokuri217receiveMessageLv1EP9THitActorj\n_ZN10THinokuri217receiveMessageLv2EP9THitActorj", "");
@@ -1165,6 +1192,7 @@ public unsafe partial class THinokuri2 : global::SunNet.Engine.TSpineEnemy, IGam
     public int receiveMessageLv2(global::SunNet.Engine.THitActor a1, uint a2) { { return ((delegate* unmanaged<nint, nint, uint, int>)L_.Function(15))(Check(), To(a1), a2); } }
 }
 /// <summary>THinokuri2Manager, 136 bytes. It derives from TEnemyManager.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN17THinokuri2ManagerC4EPKc\t\t0\t1\t\t\ncreateEnemyInstance\t_ZN17THinokuri2Manager19createEnemyInstanceEv\t\t345\t\t\t\ncreateModelData\t_ZN17THinokuri2Manager15createModelDataEv\t\t0\t\t\t\nload\t_ZN17THinokuri2Manager4loadER20JSUMemoryInputStream\t\t0\t200\t\t")]
 public unsafe partial class THinokuri2Manager : global::SunNet.Engine.TEnemyManager, IGameClass<global::SunNet.Engine.THinokuri2Manager>
 {
     private static readonly ClassLayout L_ = new("THinokuri2Manager", "17THinokuri2Manager", 136, "", "_ZN17THinokuri2ManagerC4EPKc", "");
@@ -1177,6 +1205,7 @@ public unsafe partial class THinokuri2Manager : global::SunNet.Engine.TEnemyMana
     public THinokuri2Manager(CString a1) : base(default(GamePointer)) { { { ((delegate* unmanaged<nint, nint, void>)L_.Function(0))(Allocate(), a1.Address); } } Made(); }
 }
 /// <summary>THipDropHideObj, 448 bytes. It derives from THideObjBase.</summary>
+[global::SunNet.Engine.GameFunctions("touchPlayer\t_ZN15THipDropHideObj11touchPlayerEP9THitActor\t\t0\t218\t\t")]
 public unsafe partial class THipDropHideObj : global::SunNet.Engine.THideObjBase, IGameClass<global::SunNet.Engine.THipDropHideObj>
 {
     private static readonly ClassLayout L_ = new("THipDropHideObj", "15THipDropHideObj", 448, "", "", "");
@@ -1189,6 +1218,7 @@ public unsafe partial class THipDropHideObj : global::SunNet.Engine.THideObjBase
     public THipDropHideObj() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>THitActor, 128 bytes. It derives from JDrama::TActor.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN9THitActorC4EPKc\t\t0\t1\t\t\ncalcEntryRadius\t_ZN9THitActor15calcEntryRadiusEv\t\t0\t\t\t\ninitHitActor\t_ZN9THitActor12initHitActorEjtiffff\t\t0\t18,26,7,5,5,5,5\t\t\nperform\t_ZN9THitActor7performEjPN6JDrama9TGraphicsE\t\t0\t18,19\t\t\nreceiveMessage\t_ZN9THitActor14receiveMessageEPS_j\t\t7\t218,18\t\t")]
 public unsafe partial class THitActor : global::SunNet.Engine.JDrama.TActor, IGameClass<global::SunNet.Engine.THitActor>
 {
     private static readonly ClassLayout L_ = new("THitActor", "9THitActor", 128, "mCollisions * 58\nmColCount u16 60\nmColCapacity u16 62\nmActorType s32 64\nmAttackRadius f32 68\nmAttackHeight f32 6C\nmDamageRadius f32 70\nmDamageHeight f32 74\nmEntryRadius f32 78\nmHitFlags u32 7C", "_ZN9THitActorC4EPKc\n_ZN9THitActor12initHitActorEjtiffff\n_ZN9THitActor15calcEntryRadiusEv", "_ZN9THitActor14receiveMessageEPS_j");
@@ -1229,6 +1259,7 @@ public unsafe partial class THitActor : global::SunNet.Engine.JDrama.TActor, IGa
     public void calcEntryRadius() { { ((delegate* unmanaged<nint, void>)L_.Function(2))(Check()); } }
 }
 /// <summary>THookParams, 496 bytes. It derives from TSpineEnemyParams.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN11THookParamsC4EPKc\t\t0\t1\t\t")]
 public unsafe partial class THookParams : global::SunNet.Engine.TSpineEnemyParams, IGameClass<global::SunNet.Engine.THookParams>
 {
     private static readonly ClassLayout L_ = new("THookParams", "11THookParams", 496, "mSLHitHeight TParamRT<float> 150\nmSLHitRadius TParamRT<float> 178\nmSLHangRadius TParamRT<float> 1A0\nmSLMoveSpeed TParamRT<float> 1C8", "_ZN11THookParamsC4EPKc", "");
@@ -1249,6 +1280,7 @@ public unsafe partial class THookParams : global::SunNet.Engine.TSpineEnemyParam
     public global::SunNet.Engine.TParamRT_f32 mSLMoveSpeed => At<global::SunNet.Engine.TParamRT_f32>((nint)Field(L_.Offset(3)));
 }
 /// <summary>THookTake, 152 bytes. It derives from TTakeActor.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN9THookTakeC4EP10TRiccoHookPKc\t\t0\t442,1\t\t\ngetRadiusAtY\t_ZNK9THookTake12getRadiusAtYEf\t\t5\t5\t\t\ngetTakingMtx\t_ZN9THookTake12getTakingMtxEv\t\t16\t\tTRiccoHookManager.createEnemyInstance\t\nperform\t_ZN9THookTake7performEjPN6JDrama9TGraphicsE\t\t0\t18,19\t\t\nreceiveMessage\t_ZN9THookTake14receiveMessageEP9THitActorj\t\t7\t218,18\t\t")]
 public unsafe partial class THookTake : global::SunNet.Engine.TTakeActor, IGameClass<global::SunNet.Engine.THookTake>
 {
     private static readonly ClassLayout L_ = new("THookTake", "9THookTake", 152, "mOwner * 90", "_ZN9THookTakeC4EP10TRiccoHookPKc", "");
@@ -1263,6 +1295,7 @@ public unsafe partial class THookTake : global::SunNet.Engine.TTakeActor, IGameC
     public global::SunNet.Engine.TRiccoHook mOwner { get => At<global::SunNet.Engine.TRiccoHook>(*(nint*)Field(L_.Offset(0))); set => *(nint*)Field(L_.Offset(0)) = To(value); }
 }
 /// <summary>THorizontalViking, 432 bytes. It derives from TMapObjBase.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN17THorizontalVikingC4EPKc\t\t0\t1\t\t1: TViking.TViking\ncontrol\t_ZN17THorizontalViking7controlEv\t\t0\t\t\t\ninitMapObj\t_ZN17THorizontalViking10initMapObjEv\t\t0\t\t\t\nmoveNormal\t_ZN17THorizontalViking10moveNormalEv\t\t0\t\t\t1: THorizontalViking.control\nreset\t_ZN17THorizontalViking5resetEv\t\t0\t\t\t1: THorizontalViking.initMapObj\nupdateTrans\t_ZN17THorizontalViking11updateTransEv\t\t0\t\t\t")]
 public unsafe partial class THorizontalViking : global::SunNet.Engine.TMapObjBase, IGameClass<global::SunNet.Engine.THorizontalViking>
 {
     private static readonly ClassLayout L_ = new("THorizontalViking", "17THorizontalViking", 432, "mSwingRadius f32 19C\nmSwingAccel f32 1A0\nmSwingSpeedInit f32 1A4\nmSwingSpeed f32 1A8\nmSwingAngle f32 1AC", "_ZN17THorizontalVikingC4EPKc\n_ZN17THorizontalViking11updateTransEv\n_ZN17THorizontalViking10moveNormalEv", "_ZN17THorizontalViking5resetEv");

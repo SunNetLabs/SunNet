@@ -8,6 +8,7 @@ using System.Runtime.InteropServices;
 namespace SunNet.Engine;
 
 /// <summary>TZBufferCatch, 24 bytes. It derives from JDrama::TViewObj.</summary>
+[global::SunNet.Engine.GameFunctions("perform\t_ZN13TZBufferCatch7performEjPN6JDrama9TGraphicsE\t\t0\t18,19\t\t")]
 public unsafe partial class TZBufferCatch : global::SunNet.Engine.JDrama.TViewObj, IGameClass<global::SunNet.Engine.TZBufferCatch>
 {
     private static readonly ClassLayout L_ = new("TZBufferCatch", "13TZBufferCatch", 24, "", "", "");

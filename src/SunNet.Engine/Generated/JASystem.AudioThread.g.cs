@@ -21,6 +21,7 @@ public static unsafe class JASystemAudioThreadGlobals
     public static global::SunNet.Engine.OSThread jac_dvdThread => GameClass.At<global::SunNet.Engine.OSThread>((nint)GameClass.StaticField(L_.Function(3)));
 }
 /// <summary>The functions of the game that no class has.</summary>
+[global::SunNet.Engine.GameFunctions("bootDSP\t_ZN8JASystem11AudioThread7bootDSPEv\ts\t0\t\t\t\ngetDSPSyncCount\t_ZN8JASystem11AudioThread15getDSPSyncCountEv\ts\t18\t\t\t\nsetDSPSyncCount\t_ZN8JASystem11AudioThread15setDSPSyncCountEj\ts\t0\t18\t\t\nsetPriority\t_ZN8JASystem11AudioThread11setPriorityEhh\ts\t0\t12,12\t\t\nstart\t_ZN8JASystem11AudioThread5startEP12JKRSolidHeapjj\ts\t0\t167,18,18\t\t\nstop\t_ZN8JASystem11AudioThread4stopEv\ts\t0\t\t\t")]
 public static unsafe class JASystemAudioThreadFunctions
 {
     private static readonly ClassLayout L_ = new("", "", 0, "", "_ZN8JASystem11AudioThread7bootDSPEv\n_ZN8JASystem11AudioThread15getDSPSyncCountEv\n_ZN8JASystem11AudioThread15setDSPSyncCountEj\n_ZN8JASystem11AudioThread11setPriorityEhh\n_ZN8JASystem11AudioThread5startEP12JKRSolidHeapjj\n_ZN8JASystem11AudioThread4stopEv", "");

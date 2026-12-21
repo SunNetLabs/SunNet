@@ -8,6 +8,7 @@ using System.Runtime.InteropServices;
 namespace SunNet.Engine.JALSystem;
 
 /// <summary>JALSystem::TFlagManager, 128 bytes.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN9JALSystem12TFlagManagerC4Ev\t\t0\t\t\t\naddUseFlag\t_ZN9JALSystem12TFlagManager10addUseFlagEjt\t\t0\t18,26\t\t2: JALSystem.append, JALSystem.appendGrpMember\ngetUseFlag\t_ZN9JALSystem12TFlagManager10getUseFlagEj\t\t26\t18\t\t\nisRegistered\t_ZN9JALSystem12TFlagManager12isRegisteredEjt\t\t3\t18,26\t\t5: JALSystem.gateCheckFunc, JALSystem.processModDistFx, JALSystem.processModDistPitch")]
 public unsafe partial class TFlagManager : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.JALSystem.TFlagManager>
 {
     private static readonly ClassLayout L_ = new("JALSystem::TFlagManager", "N9JALSystem12TFlagManagerE", 128, "unk0 *[16] 0", "_ZN9JALSystem12TFlagManagerC4Ev\n_ZN9JALSystem12TFlagManager10addUseFlagEjt\n_ZN9JALSystem12TFlagManager10getUseFlagEj\n_ZN9JALSystem12TFlagManager12isRegisteredEjt", "");
@@ -63,6 +64,7 @@ public static unsafe class JALSystemGlobals
     public static global::SunNet.Engine.JALSystem.TFlagManager spFManager { get => GameClass.At<global::SunNet.Engine.JALSystem.TFlagManager>(*(nint*)GameClass.StaticField(L_.Function(0))); set => *(nint*)GameClass.StaticField(L_.Function(0)) = GameClass.To(value); }
 }
 /// <summary>The functions of the game that no class has.</summary>
+[global::SunNet.Engine.GameFunctions("append\t_ZN9JALSystem6appendENS_7ModTypeEPKcjfffffN7JALCalc9CurveSignEffh\ts\t0\t1070,1,18,5,5,5,5,5,1069,5,5,12\t\t\nappendGrpMember\t_ZN9JALSystem15appendGrpMemberENS_7ModTypeEjj\ts\t0\t1070,18,18\t\t\ngateCheckFunc\t_ZN9JALSystem13gateCheckFuncEjf\ts\t3\t18,5\t\t\ninit\t_ZN9JALSystem4initEv\ts\t0\t\t\t\nprocessModDistFx\t_ZN9JALSystem16processModDistFxEjf\ts\t5\t18,5\t\t\nprocessModDistPitch\t_ZN9JALSystem19processModDistPitchEjf\ts\t5\t18,5\t\t\nprocessModDistVolume\t_ZN9JALSystem20processModDistVolumeEjf\ts\t5\t18,5\t\t\nprocessModFunc\t_ZN9JALSystem14processModFuncEP8JAISoundfjh\ts\t0\t159,5,18,12\t\t")]
 public static unsafe class JALSystemFunctions
 {
     private static readonly ClassLayout L_ = new("", "", 0, "", "_ZN9JALSystem6appendENS_7ModTypeEPKcjfffffN7JALCalc9CurveSignEffh\n_ZN9JALSystem15appendGrpMemberENS_7ModTypeEjj\n_ZN9JALSystem13gateCheckFuncEjf\n_ZN9JALSystem4initEv\n_ZN9JALSystem16processModDistFxEjf\n_ZN9JALSystem19processModDistPitchEjf\n_ZN9JALSystem20processModDistVolumeEjf\n_ZN9JALSystem14processModFuncEP8JAISoundfjh", "");

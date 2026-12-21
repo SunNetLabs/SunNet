@@ -17,6 +17,7 @@ public static unsafe class JASystemWaveBankMgrGlobals
     public static PointersTo<global::SunNet.Engine.JASystem.TWaveBank> sWaveBank { get => *(PointersTo<global::SunNet.Engine.JASystem.TWaveBank>*)GameClass.StaticField(L_.Function(1)); set => *(PointersTo<global::SunNet.Engine.JASystem.TWaveBank>*)GameClass.StaticField(L_.Function(1)) = value; }
 }
 /// <summary>The functions of the game that no class has.</summary>
+[global::SunNet.Engine.GameFunctions("eraseWave\t_ZN8JASystem11WaveBankMgr9eraseWaveEii\ts\t3\t7,7\t\t\ngetUsedHeapSize\t_ZN8JASystem11WaveBankMgr15getUsedHeapSizeEv\ts\t18\t\t\t\ngetWaveBank\t_ZN8JASystem11WaveBankMgr11getWaveBankEi\ts\t1078\t7\t\t2: JASystem.WaveBankMgr.eraseWave, JASystem.WaveBankMgr.loadWave\ninit\t_ZN8JASystem11WaveBankMgr4initEi\ts\t0\t7\t\t\nloadWave\t_ZN8JASystem11WaveBankMgr8loadWaveEii\ts\t3\t7,7\t\t\nregistWaveBank\t_ZN8JASystem11WaveBankMgr14registWaveBankEiPNS_9TWaveBankE\ts\t3\t7,1078\t\t1: JASystem.WaveBankMgr.registWaveBankWS\nregistWaveBankWS\t_ZN8JASystem11WaveBankMgr16registWaveBankWSEiPv\ts\t3\t7,53\t\t")]
 public static unsafe class JASystemWaveBankMgrFunctions
 {
     private static readonly ClassLayout L_ = new("", "", 0, "", "_ZN8JASystem11WaveBankMgr9eraseWaveEii\n_ZN8JASystem11WaveBankMgr15getUsedHeapSizeEv\n_ZN8JASystem11WaveBankMgr11getWaveBankEi\n_ZN8JASystem11WaveBankMgr4initEi\n_ZN8JASystem11WaveBankMgr8loadWaveEii\n_ZN8JASystem11WaveBankMgr14registWaveBankEiPNS_9TWaveBankE\n_ZN8JASystem11WaveBankMgr16registWaveBankWSEiPv", "");

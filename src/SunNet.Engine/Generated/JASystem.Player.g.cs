@@ -27,6 +27,7 @@ public static unsafe class JASystemPlayerGlobals
     public static global::SunNet.Engine.JASystem.TOscillator.Osc_ sVibratoDef => GameClass.At<global::SunNet.Engine.JASystem.TOscillator.Osc_>((nint)GameClass.StaticField(L_.Function(3)));
 }
 /// <summary>The functions of the game that no class has.</summary>
+[global::SunNet.Engine.GameFunctions("extend8to16\t_ZN8JASystem6Player11extend8to16Eh\ts\t26\t12\t\t\ngetRandomS32\t_ZN8JASystem6Player12getRandomS32Ev\ts\t7\t\t\t\npitchToCent\t_ZN8JASystem6Player11pitchToCentEff\ts\t5\t5,5\t\t\nportCutoffToIIR\t_ZN8JASystem6Player15portCutoffToIIREhPs\ts\t0\t12,9\t\t")]
 public static unsafe class JASystemPlayerFunctions
 {
     private static readonly ClassLayout L_ = new("", "", 0, "", "_ZN8JASystem6Player11extend8to16Eh\n_ZN8JASystem6Player12getRandomS32Ev\n_ZN8JASystem6Player11pitchToCentEff\n_ZN8JASystem6Player15portCutoffToIIREhPs", "");

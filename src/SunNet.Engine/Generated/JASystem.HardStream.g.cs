@@ -8,6 +8,7 @@ using System.Runtime.InteropServices;
 namespace SunNet.Engine.JASystem.HardStream;
 
 /// <summary>JASystem::HardStream::TControl, 88 bytes.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN8JASystem10HardStream8TControlC4Ev\t\t0\t\t\t\ncalcCurVolume\t_ZN8JASystem10HardStream8TControl13calcCurVolumeEv\t\t0\t\t\t\nclearListOne\t_ZN8JASystem10HardStream8TControl12clearListOneEv\t\t7\t\t\t\nextendFilename\t_ZN8JASystem10HardStream8TControl14extendFilenameEPcS2_\t\t0\t41,41\t\t\nfileOpen\t_ZN8JASystem10HardStream8TControl8fileOpenEtP11DVDFileInfo\t\t7\t26,175\t\t2: JASystem.HardStream.TControl.startFirst, JASystem.HardStream.TControl.startSecond\ngetCurVol\t_ZN8JASystem10HardStream8TControl9getCurVolEv\t\t12\t\t\t\ngetIntroNum\t_ZN8JASystem10HardStream8TControl11getIntroNumEv\t\t26\t\t\t\ngetLastAddr\t_ZN8JASystem10HardStream8TControl11getLastAddrEv\t\t18\t\t\t\ngetLoopNum\t_ZN8JASystem10HardStream8TControl10getLoopNumEv\t\t26\t\t\t\nmsecToFrames\t_ZN8JASystem10HardStream8TControl12msecToFramesEj\t\t18\t18\t\t\nresetFader\t_ZN8JASystem10HardStream8TControl10resetFaderEv\t\t0\t\t\t\nsetLastAddr\t_ZN8JASystem10HardStream8TControl11setLastAddrEP11DVDFileInfo\t\t0\t175\t\t2: JASystem.HardStream.TControl.startFirst, JASystem.HardStream.TControl.startSecond\nsetMasterVol\t_ZN8JASystem10HardStream8TControl12setMasterVolEf\t\t0\t5\t\t\nstartFirst\t_ZN8JASystem10HardStream8TControl10startFirstEtP11DVDFileInfoPj\t\t7\t26,175,154\t\t\nstartSecond\t_ZN8JASystem10HardStream8TControl11startSecondEtP11DVDFileInfoPj\t\t7\t26,175,154\t\t\nvolFloatToU8\t_ZN8JASystem10HardStream8TControl12volFloatToU8Ef\t\t12\t5\t\t1: JASystem.HardStream.TControl.getCurVol")]
 public unsafe partial class TControl : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.JASystem.HardStream.TControl>
 {
     private static readonly ClassLayout L_ = new("JASystem::HardStream::TControl", "N8JASystem10HardStream8TControlE", 88, "unk0 s32 0\nmList * 8\nmPlayArea u16 10\nmRestart u8 12\nmState u8 13\nunkC f32 14\nunk10 f32 18\nunk14 u32 1C\nunk18 u32 20\nunk1C u32 24\nunk20 f32 28\nunk24 f32 2C\nunk28 f32 30\nunk2C f32 34\nunk30 f32 38\nunk34 f32 3C\nunk38 u32 40\nunk3C u32 44\nunk40 u32 48\nunk44 u32[2] 4C\nunk4C u8 54", "_ZN8JASystem10HardStream8TControlC4Ev\n_ZN8JASystem10HardStream8TControl12setMasterVolEf\n_ZN8JASystem10HardStream8TControl11getIntroNumEv\n_ZN8JASystem10HardStream8TControl10getLoopNumEv\n_ZN8JASystem10HardStream8TControl8fileOpenEtP11DVDFileInfo\n_ZN8JASystem10HardStream8TControl12clearListOneEv\n_ZN8JASystem10HardStream8TControl11setLastAddrEP11DVDFileInfo\n_ZN8JASystem10HardStream8TControl11getLastAddrEv\n_ZN8JASystem10HardStream8TControl10startFirstEtP11DVDFileInfoPj\n_ZN8JASystem10HardStream8TControl11startSecondEtP11DVDFileInfoPj\n_ZN8JASystem10HardStream8TControl10resetFaderEv\n_ZN8JASystem10HardStream8TControl9getCurVolEv\n_ZN8JASystem10HardStream8TControl13calcCurVolumeEv\n_ZN8JASystem10HardStream8TControl14extendFilenameEPcS2_\n_ZN8JASystem10HardStream8TControl12msecToFramesEj\n_ZN8JASystem10HardStream8TControl12volFloatToU8Ef", "");
@@ -92,6 +93,7 @@ public unsafe partial class TControl : global::SunNet.Engine.GameClass, IGameCla
     public byte volFloatToU8(float a1) { { return ((delegate* unmanaged<nint, float, byte>)L_.Function(15))(Check(), a1); } }
 }
 /// <summary>JASystem::HardStream::THardStreamFile, 1 bytes.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN8JASystem10HardStream15THardStreamFileC4Ev\t\t0\t\tJASystem.HardStream.TPlayPair.TPlayPair\t\nsetNameVol\t_ZN8JASystem10HardStream15THardStreamFile10setNameVolEPKcf\t\t0\t1,5\t\t")]
 public unsafe partial class THardStreamFile : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.JASystem.HardStream.THardStreamFile>
 {
     private static readonly ClassLayout L_ = new("JASystem::HardStream::THardStreamFile", "N8JASystem10HardStream15THardStreamFileE", 1, "", "_ZN8JASystem10HardStream15THardStreamFileC4Ev\n_ZN8JASystem10HardStream15THardStreamFile10setNameVolEPKcf", "");
@@ -106,6 +108,7 @@ public unsafe partial class THardStreamFile : global::SunNet.Engine.GameClass, I
     public void setNameVol(CString a1, float a2) { { ((delegate* unmanaged<nint, nint, float, void>)L_.Function(1))(Check(), a1.Address, a2); } }
 }
 /// <summary>JASystem::HardStream::TPlayList, 24 bytes.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN8JASystem10HardStream9TPlayListC4Ev\t\t0\t\t\t")]
 public unsafe partial class TPlayList : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.JASystem.HardStream.TPlayList>
 {
     private static readonly ClassLayout L_ = new("JASystem::HardStream::TPlayList", "N8JASystem10HardStream9TPlayListE", 24, "mPair * 0\nmNextList * 8\nunk8 u32 10", "_ZN8JASystem10HardStream9TPlayListC4Ev", "");
@@ -124,6 +127,7 @@ public unsafe partial class TPlayList : global::SunNet.Engine.GameClass, IGameCl
     public uint unk8 { get => *(uint*)Field(L_.Offset(2)); set => *(uint*)Field(L_.Offset(2)) = value; }
 }
 /// <summary>JASystem::HardStream::TPlayPair, 8 bytes.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN8JASystem10HardStream9TPlayPairC4Ev\t\t0\t\tJASystem.HardStream.THardStreamFile.THardStreamFile\t\ngetRegisted\t_ZN8JASystem10HardStream9TPlayPair11getRegistedEv\t\t3\t\t\t")]
 public unsafe partial class TPlayPair : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.JASystem.HardStream.TPlayPair>
 {
     private static readonly ClassLayout L_ = new("JASystem::HardStream::TPlayPair", "N8JASystem10HardStream9TPlayPairE", 8, "unk0 u16 0\nunk2 u16 2\nmIntroNum u16 4\nmLoopNum u16 6", "_ZN8JASystem10HardStream9TPlayPairC4Ev\n_ZN8JASystem10HardStream9TPlayPair11getRegistedEv", "");
@@ -146,6 +150,7 @@ public unsafe partial class TPlayPair : global::SunNet.Engine.GameClass, IGameCl
     public bool getRegisted() { { return ((delegate* unmanaged<nint, byte>)L_.Function(1))(Check()) != 0; } }
 }
 /// <summary>The functions of the game that no class has.</summary>
+[global::SunNet.Engine.GameFunctions("SMS_main\t_ZN8JASystem10HardStream8SMS_mainEv\ts\t0\t\t\t\ncheckPlaying\t_ZN8JASystem10HardStream12checkPlayingEv\ts\t3\t\t\t\ngetFreeList\t_ZN8JASystem10HardStream11getFreeListEv\ts\t1075\t\t\t\ninit\t_ZN8JASystem10HardStream4initEv\ts\t0\t\t\t\nmoveVolume\t_ZN8JASystem10HardStream10moveVolumeEfj\ts\t0\t5,18\t\t\nplayBgm\t_ZN8JASystem10HardStream7playBgmEj\ts\t0\t18\t\t\nregistBgmPair\t_ZN8JASystem10HardStream13registBgmPairEjj\ts\t0\t18,18\t\t\nsetBgmPair\t_ZN8JASystem10HardStream10setBgmPairEjtt\ts\t0\t18,26,26\t\t\nsetFile\t_ZN8JASystem10HardStream7setFileEjPKcf\ts\t0\t18,1,5\t\t\nsetMasterVol\t_ZN8JASystem10HardStream12setMasterVolEf\ts\t0\t5\t\t\nsetMaxBgmPairs\t_ZN8JASystem10HardStream14setMaxBgmPairsEj\ts\t0\t18\t\t\nsetMaxFilenames\t_ZN8JASystem10HardStream15setMaxFilenamesEj\ts\t0\t18\t\t\nsetRootDir\t_ZN8JASystem10HardStream10setRootDirEPKc\ts\t0\t1\t\t\nstopBgm\t_ZN8JASystem10HardStream7stopBgmEj\ts\t0\t18\t\t\nunregistBgmAll\t_ZN8JASystem10HardStream14unregistBgmAllEv\ts\t7\t\t\t1: JASystem.HardStream.TControl.calcCurVolume\nunregistBgmPair\t_ZN8JASystem10HardStream15unregistBgmPairEj\ts\t0\t18\t\t")]
 public static unsafe class JASystemHardStreamFunctions
 {
     private static readonly ClassLayout L_ = new("", "", 0, "", "_ZN8JASystem10HardStream8SMS_mainEv\n_ZN8JASystem10HardStream12checkPlayingEv\n_ZN8JASystem10HardStream11getFreeListEv\n_ZN8JASystem10HardStream4initEv\n_ZN8JASystem10HardStream10moveVolumeEfj\n_ZN8JASystem10HardStream7playBgmEj\n_ZN8JASystem10HardStream13registBgmPairEjj\n_ZN8JASystem10HardStream10setBgmPairEjtt\n_ZN8JASystem10HardStream7setFileEjPKcf\n_ZN8JASystem10HardStream12setMasterVolEf\n_ZN8JASystem10HardStream14setMaxBgmPairsEj\n_ZN8JASystem10HardStream15setMaxFilenamesEj\n_ZN8JASystem10HardStream10setRootDirEPKc\n_ZN8JASystem10HardStream7stopBgmEj\n_ZN8JASystem10HardStream14unregistBgmAllEv\n_ZN8JASystem10HardStream15unregistBgmPairEj", "");

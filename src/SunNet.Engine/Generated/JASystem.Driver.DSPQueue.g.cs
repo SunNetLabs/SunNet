@@ -8,6 +8,7 @@ using System.Runtime.InteropServices;
 namespace SunNet.Engine.JASystem.Driver.DSPQueue;
 
 /// <summary>The functions of the game that no class has.</summary>
+[global::SunNet.Engine.GameFunctions("checkQueue\t_ZN8JASystem6Driver8DSPQueue10checkQueueEv\ts\t0\t\t\t\ndeQueue\t_ZN8JASystem6Driver8DSPQueue7deQueueEh\ts\t0\t12\t\t\ndeleteQueue\t_ZN8JASystem6Driver8DSPQueue11deleteQueueEPNS_8TChannelE\ts\t7\t190\t\t\nenQueue\t_ZN8JASystem6Driver8DSPQueue7enQueueEPNS_8TChannelE\ts\t7\t190\t\t\ninit\t_ZN8JASystem6Driver8DSPQueue4initEj\ts\t0\t18\t\t")]
 public static unsafe class JASystemDriverDSPQueueFunctions
 {
     private static readonly ClassLayout L_ = new("", "", 0, "", "_ZN8JASystem6Driver8DSPQueue10checkQueueEv\n_ZN8JASystem6Driver8DSPQueue7deQueueEh\n_ZN8JASystem6Driver8DSPQueue11deleteQueueEPNS_8TChannelE\n_ZN8JASystem6Driver8DSPQueue7enQueueEPNS_8TChannelE\n_ZN8JASystem6Driver8DSPQueue4initEj", "");

@@ -250,6 +250,7 @@ public unsafe partial class ResTLUT : global::SunNet.Engine.GameClass, IGameClas
     public ushort numColors { get => *(ushort*)Field(L_.Offset(2)); set => *(ushort*)Field(L_.Offset(2)) = value; }
 }
 /// <summary>RumbleBase, 12 bytes.</summary>
+[global::SunNet.Engine.GameFunctions("init\t_ZN10RumbleBase4initEv\t\t0\t\t\t3: RumbleMgr.init, RumbleMgr.reset, RumbleMgr.update\nstop\t_ZN10RumbleBase4stopEv\t\t0\t\t\t4: RumbleMgr.changePause, RumbleMgr.reset, RumbleMgr.startPause\nupdate\t_ZN10RumbleBase6updateEfb\t\t0\t5,3\t\t")]
 public unsafe partial class RumbleBase : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.RumbleBase>
 {
     private static readonly ClassLayout L_ = new("RumbleBase", "10RumbleBase", 12, "mPower f32 0\nmAccumulator f32 4\nmChan s32 8", "_ZN10RumbleBase4initEv\n_ZN10RumbleBase4stopEv\n_ZN10RumbleBase6updateEfb", "");
@@ -274,6 +275,7 @@ public unsafe partial class RumbleBase : global::SunNet.Engine.GameClass, IGameC
     public void update(float a1, bool a2) { { ((delegate* unmanaged<nint, float, byte, void>)L_.Function(2))(Check(), a1, (byte)(a2 ? 1 : 0)); } }
 }
 /// <summary>RumbleChannelDataMgr, 8 bytes.</summary>
+[global::SunNet.Engine.GameFunctions("getChannelDataTbl\t_ZN20RumbleChannelDataMgr17getChannelDataTblEi\t\t336\t7\t\t13: RumbleChannelMgr.start, RumbleChannelMgr.start, RumbleControllerMgr.start\ninit\t_ZN20RumbleChannelDataMgr4initEv\t\t0\t\t\t1: RumbleMgr.init")]
 public unsafe partial class RumbleChannelDataMgr : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.RumbleChannelDataMgr>
 {
     private static readonly ClassLayout L_ = new("RumbleChannelDataMgr", "20RumbleChannelDataMgr", 8, "mChannelDataTbl * 0", "_ZN20RumbleChannelDataMgr4initEv\n_ZN20RumbleChannelDataMgr17getChannelDataTblEi", "");
@@ -310,6 +312,7 @@ public unsafe partial class RumbleChannelDataTbl : global::SunNet.Engine.GameCla
     public float* mPowerData { get => *(float**)Field(L_.Offset(2)); set => *(float**)Field(L_.Offset(2)) = value; }
 }
 /// <summary>RumbleChannelMgr, 48 bytes.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN16RumbleChannelMgrC4Ev\t\t0\t\t\t2: RumbleControllerMgr.RumbleControllerMgr, RumbleMgr.RumbleMgr\ninit\t_ZN16RumbleChannelMgr4initEP20RumbleChannelDataMgr\t\t0\t337\t\t2: RumbleControllerMgr.init, RumbleMgr.init\nrepeat\t_ZN16RumbleChannelMgr6repeatEv\t\t0\t\t\t1: RumbleChannelMgr.update\nreset\t_ZN16RumbleChannelMgr5resetEv\t\t0\t\t\t6: RumbleChannelMgr.update, RumbleControllerMgr.reset, RumbleControllerMgr.stop\nstart\t_ZN16RumbleChannelMgr5startEiiPf\t\t0\t7,7,8\t\t4: RumbleControllerMgr.start, RumbleMgr.start, RumbleMgr.start\nstart\t_ZN16RumbleChannelMgr5startEiiP3Vec\t\t0\t7,7,4\t\t7: RumbleControllerMgr.start, RumbleMgr.start, RumbleMgr.start\nupdate\t_ZN16RumbleChannelMgr6updateEv\t\t5\t\t\t")]
 public unsafe partial class RumbleChannelMgr : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.RumbleChannelMgr>
 {
     private static readonly ClassLayout L_ = new("RumbleChannelMgr", "16RumbleChannelMgr", 48, "mElapsedTime f32 0\nmPower f32 4\nmChannelDataIdx s32 8\nmRepeatCount s32 C\nmMultiplierF * 10\nmWorldPos * 18\nmChannelDataTbl * 20\nmChannelDataMgr * 28", "_ZN16RumbleChannelMgrC4Ev\n_ZN16RumbleChannelMgr4initEP20RumbleChannelDataMgr\n_ZN16RumbleChannelMgr5resetEv\n_ZN16RumbleChannelMgr6repeatEv\n_ZN16RumbleChannelMgr5startEiiPf\n_ZN16RumbleChannelMgr5startEiiP3Vec\n_ZN16RumbleChannelMgr6updateEv", "");
@@ -350,6 +353,7 @@ public unsafe partial class RumbleChannelMgr : global::SunNet.Engine.GameClass, 
     public float update() { { return ((delegate* unmanaged<nint, float>)L_.Function(6))(Check()); } }
 }
 /// <summary>RumbleControllerMgr, 32 bytes.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN19RumbleControllerMgrC4Ev\t\t0\t\t\t1: RumbleMgr.RumbleMgr\nchannelMgrIsAllFree\t_ZN19RumbleControllerMgr19channelMgrIsAllFreeEv\t\t3\t\t\t1: RumbleMgr.update\ninit\t_ZN19RumbleControllerMgr4initEv\t\t0\t\t\t1: RumbleMgr.init\nreset\t_ZN19RumbleControllerMgr5resetEv\t\t0\t\t\t1: RumbleMgr.reset\nstart\t_ZN19RumbleControllerMgr5startEiiPf\t\t0\t7,7,8\t\t3: RumbleMgr.start, RumbleMgr.start, RumbleMgr.start\nstart\t_ZN19RumbleControllerMgr5startEiiP3Vec\t\t0\t7,7,4\t\t6: RumbleMgr.start, RumbleMgr.start, RumbleMgr.start\nstop\t_ZN19RumbleControllerMgr4stopEv\t\t0\t\t\t1: RumbleMgr.stop\nstop\t_ZN19RumbleControllerMgr4stopEi\t\t0\t7\t\t\nupdate\t_ZN19RumbleControllerMgr6updateEv\t\t5\t\t\t\nupdateMotorCount\t_ZN19RumbleControllerMgr16updateMotorCountEv\t\t0\t\t\t")]
 public unsafe partial class RumbleControllerMgr : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.RumbleControllerMgr>
 {
     private static readonly ClassLayout L_ = new("RumbleControllerMgr", "19RumbleControllerMgr", 32, "mPower f32 0\nmChannelMgrTbl * 8\nmChannelDataMgr * 10\nmMotorCounter u32 18\nmMotorTimer u16 1C\nunk12 s8 1E", "_ZN19RumbleControllerMgrC4Ev\n_ZN19RumbleControllerMgr4initEv\n_ZN19RumbleControllerMgr5resetEv\n_ZN19RumbleControllerMgr5startEiiPf\n_ZN19RumbleControllerMgr5startEiiP3Vec\n_ZN19RumbleControllerMgr4stopEv\n_ZN19RumbleControllerMgr4stopEi\n_ZN19RumbleControllerMgr19channelMgrIsAllFreeEv\n_ZN19RumbleControllerMgr16updateMotorCountEv\n_ZN19RumbleControllerMgr6updateEv", "");
@@ -392,6 +396,7 @@ public unsafe partial class RumbleControllerMgr : global::SunNet.Engine.GameClas
     public float update() { { return ((delegate* unmanaged<nint, float>)L_.Function(9))(Check()); } }
 }
 /// <summary>RumbleMgr, 88 bytes.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN9RumbleMgrC4Ebbbb\t\t0\t3,3,3,3\t\t\nchangeMode\t_ZN9RumbleMgr10changeModeEv\t\t0\t\t\t\nchangePause\t_ZN9RumbleMgr11changePauseEv\t\t0\t\t\t\nfinishPause\t_ZN9RumbleMgr11finishPauseEv\t\t0\t\t\t1: RumbleMgr.changePause\ninit\t_ZN9RumbleMgr4initEv\t\t0\t\t\t\nreset\t_ZN9RumbleMgr5resetEv\t\t0\t\t\t\nsetActive\t_ZN9RumbleMgr9setActiveEb\t\t0\t3\t\t\nstart\t_ZN9RumbleMgr5startEiPf\t\t0\t7,8\t\t\nstart\t_ZN9RumbleMgr5startEiP3Vec\t\t0\t7,4\t\t\nstart\t_ZN9RumbleMgr5startEiPA4_f\t\t0\t7,16\t\t\nstart\t_ZN9RumbleMgr5startEiiPf\t\t0\t7,7,8\t\t1: RumbleMgr.start\nstart\t_ZN9RumbleMgr5startEiiP3Vec\t\t0\t7,7,4\t\t1: RumbleMgr.start\nstart\t_ZN9RumbleMgr5startEiiPA4_f\t\t0\t7,7,16\t\t1: RumbleMgr.start\nstart\t_ZN9RumbleMgr5startEiiiPf\t\t0\t7,7,7,8\t\t2: RumbleMgr.start, RumbleMgr.start\nstart\t_ZN9RumbleMgr5startEiiiP3Vec\t\t0\t7,7,7,4\t\t5: RumbleMgr.start, RumbleMgr.start, RumbleMgr.start\nstart\t_ZN9RumbleMgr5startEiiiPA4_f\t\t0\t7,7,7,16\t\t2: RumbleMgr.start, RumbleMgr.start\nstartPause\t_ZN9RumbleMgr10startPauseEv\t\t0\t\t\t1: RumbleMgr.changePause\nstop\t_ZN9RumbleMgr4stopEv\t\t0\t\t\t\nstop\t_ZN9RumbleMgr4stopEi\t\t0\t7\t\t\nstop\t_ZN9RumbleMgr4stopEii\t\t0\t7,7\t\t1: RumbleMgr.stop\nupdate\t_ZN9RumbleMgr6updateEv\t\t0\t\t\t")]
 public unsafe partial class RumbleMgr : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.RumbleMgr>
 {
     private static readonly ClassLayout L_ = new("RumbleMgr", "9RumbleMgr", 88, "mPower f32 0\nmTimer f32 4\nmActive bool 8\nmPaused bool 9\nmStopHard bool A\nmRumbleBaseTbl *[4] 10\nmControllerMgrTbl *[4] 30\nmChannelDataMgr * 50", "_ZN9RumbleMgrC4Ebbbb\n_ZN9RumbleMgr16mMotorCountLimitE\n_ZN9RumbleMgr17mMotorTimerPeriodE\n_ZN9RumbleMgr15mPowerThresholdE\n_ZN9RumbleMgr4initEv\n_ZN9RumbleMgr5resetEv\n_ZN9RumbleMgr5startEiPf\n_ZN9RumbleMgr5startEiP3Vec\n_ZN9RumbleMgr5startEiPA4_f\n_ZN9RumbleMgr5startEiiPf\n_ZN9RumbleMgr5startEiiP3Vec\n_ZN9RumbleMgr5startEiiPA4_f\n_ZN9RumbleMgr5startEiiiPf\n_ZN9RumbleMgr5startEiiiP3Vec\n_ZN9RumbleMgr5startEiiiPA4_f\n_ZN9RumbleMgr4stopEv\n_ZN9RumbleMgr4stopEi\n_ZN9RumbleMgr4stopEii\n_ZN9RumbleMgr6updateEv\n_ZN9RumbleMgr9setActiveEb\n_ZN9RumbleMgr10startPauseEv\n_ZN9RumbleMgr11finishPauseEv\n_ZN9RumbleMgr11changePauseEv\n_ZN9RumbleMgr10changeModeEv", "");
@@ -466,6 +471,7 @@ public unsafe partial class RumbleMgr : global::SunNet.Engine.GameClass, IGameCl
     public void changeMode() { { ((delegate* unmanaged<nint, void>)L_.Function(23))(Check()); } }
 }
 /// <summary>RumbleType, 1 bytes.</summary>
+[global::SunNet.Engine.GameFunctions("getIndex\t_ZN10RumbleType8getIndexEPc\ts\t7\t41\t\t\ngetName\t_ZN10RumbleType7getNameEi\ts\t1\t7\t\t")]
 public unsafe partial class RumbleType : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.RumbleType>
 {
     private static readonly ClassLayout L_ = new("RumbleType", "10RumbleType", 1, "", "_ZN10RumbleType8getIndexEPc\n_ZN10RumbleType7getNameEi", "");

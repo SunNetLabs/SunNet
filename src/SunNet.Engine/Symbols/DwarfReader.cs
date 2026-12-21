@@ -49,7 +49,7 @@ internal sealed unsafe class DwarfReader
     private static bool IsClass(DieTag tag) => tag is DieTag.ClassType or DieTag.StructureType or DieTag.UnionType;
 
     /// <summary>The game's own source files, and not the port's: they come from the decompilation, patched or not.</summary>
-    private static bool IsGame(string? file) =>
+    public static bool IsGame(string? file) =>
         file?.Replace('\\', '/') is { } path && (path.Contains("patched/", StringComparison.Ordinal) || path.Contains("/decomp/", StringComparison.Ordinal));
 
     private void ReadUnit()

@@ -8,6 +8,7 @@ using System.Runtime.InteropServices;
 namespace SunNet.Engine;
 
 /// <summary>TQuestionManager, 56 bytes. It derives from JDrama::TViewObj.</summary>
+[global::SunNet.Engine.GameFunctions("draw\t_ZNK16TQuestionManager4drawEv\t\t0\t\t\t\nload\t_ZN16TQuestionManager4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nmakeDL\t_ZNK16TQuestionManager6makeDLEPN6JDrama9TGraphicsE\t\t0\t19\t\t\nperform\t_ZN16TQuestionManager7performEjPN6JDrama9TGraphicsE\t\t0\t18,19\t\t\nrequest\t_ZN16TQuestionManager7requestEN9JGeometry5TVec3IfEEf\t\t3\t13,5\t\t")]
 public unsafe partial class TQuestionManager : global::SunNet.Engine.JDrama.TViewObj, IGameClass<global::SunNet.Engine.TQuestionManager>
 {
     private static readonly ClassLayout L_ = new("TQuestionManager", "16TQuestionManager", 56, "unk10 u16 14\nunk12 u16 16\nunk14 f32 18\nunk18 * 20\nunk1C * 28\nunk20 * 30", "_ZN16TQuestionManager7requestEN9JGeometry5TVec3IfEEf\n_ZNK16TQuestionManager6makeDLEPN6JDrama9TGraphicsE\n_ZNK16TQuestionManager4drawEv", "");

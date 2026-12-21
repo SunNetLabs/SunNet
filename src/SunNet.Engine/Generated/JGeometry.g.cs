@@ -116,6 +116,7 @@ public unsafe partial class TMatrix33_SMatrix33R_f32 : global::SunNet.Engine.JGe
     public TMatrix33_SMatrix33R_f32() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>JGeometry::TMatrix34&lt;JGeometry::SMatrix34C&lt;float&gt; &gt;, 48 bytes. It derives from JGeometry::SMatrix34C&lt;float&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("concat\t_ZN9JGeometry9TMatrix34INS_10SMatrix34CIfEEE6concatERKS2_S5_\t\t0\t230,230\t\t3: JDrama.TPolarCamera.perform, JDrama.TSmJ3DAct.perform, TBathWaterMeshRenderer.prerender")]
 public unsafe partial class TMatrix34_SMatrix34C_f32 : global::SunNet.Engine.JGeometry.SMatrix34C_f32, IGameClass<global::SunNet.Engine.JGeometry.TMatrix34_SMatrix34C_f32>
 {
     private static readonly ClassLayout L_ = new("JGeometry::TMatrix34<JGeometry::SMatrix34C<float> >", "N9JGeometry9TMatrix34INS_10SMatrix34CIfEEEE", 48, "", "_ZN9JGeometry9TMatrix34INS_10SMatrix34CIfEEE6concatERKS2_S5_", "");

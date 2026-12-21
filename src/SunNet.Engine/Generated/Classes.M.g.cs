@@ -8,6 +8,7 @@ using System.Runtime.InteropServices;
 namespace SunNet.Engine;
 
 /// <summary>M3UModel, 64 bytes.</summary>
+[global::SunNet.Engine.GameFunctions("changeAnmTexPattern\t_ZN8M3UModel19changeAnmTexPatternEih\t\t0\t7,12\t\t\nchangeMtxCalcAnmTransform\t_ZN8M3UModel25changeMtxCalcAnmTransformEih\t\t0\t7,12\t\t\nentryIn\t_ZN8M3UModel7entryInEv\t\t0\t\t\t1: M3UModel.perform\nentryInTexPatternAnm\t_ZN8M3UModel20entryInTexPatternAnmEv\t\t0\t\t\t1: M3UModel.entryIn\nentryOut\t_ZN8M3UModel8entryOutEv\t\t0\t\t\t1: M3UModel.perform\nentryOutTexPatternAnm\t_ZN8M3UModel21entryOutTexPatternAnmEv\t\t0\t\t\t2: M3UModel.entryOut, M3UModel.perform\nperform\t_ZN8M3UModel7performEjPN6JDrama9TGraphicsE\t\t0\t18,19\t\t\nsetMtxCalc\t_ZN8M3UModel10setMtxCalcERK17M3UMtxCalcSetInfo\t\t0\t326\t\t\nupdateIn\t_ZN8M3UModel8updateInEv\t\t0\t\t\t1: M3UModel.perform\nupdateInMotion\t_ZN8M3UModel14updateInMotionEv\t\t0\t\t\t\nupdateInTexPatternAnm\t_ZN8M3UModel21updateInTexPatternAnmEv\t\t0\t\t\t\nupdateOut\t_ZN8M3UModel9updateOutEv\t\t0\t\t\t1: M3UModel.perform")]
 public unsafe partial class M3UModel : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.M3UModel>
 {
     private static readonly ClassLayout L_ = new("M3UModel", "8M3UModel", 64, "unk4 * 8\nunk8 * 10\nunkC * 18\nunk10 u16 20\nunk14 * 28\nunk18 u32 30\nunk1C * 38", "_ZN8M3UModel7performEjPN6JDrama9TGraphicsE\n_ZN8M3UModel21entryOutTexPatternAnmEv\n_ZN8M3UModel20entryInTexPatternAnmEv\n_ZN8M3UModel21updateInTexPatternAnmEv\n_ZN8M3UModel14updateInMotionEv", "_ZN8M3UModel25changeMtxCalcAnmTransformEih\n_ZN8M3UModel19changeAnmTexPatternEih\n_ZN8M3UModel10setMtxCalcERK17M3UMtxCalcSetInfo\n_ZN8M3UModel8updateInEv\n_ZN8M3UModel9updateOutEv\n_ZN8M3UModel7entryInEv\n_ZN8M3UModel8entryOutEv");
@@ -82,6 +83,7 @@ public unsafe partial class M3UModel : global::SunNet.Engine.GameClass, IGameCla
     }
 }
 /// <summary>M3UModelCommon, 48 bytes.</summary>
+[global::SunNet.Engine.GameFunctions("getMtxCalc\t_ZN14M3UModelCommon10getMtxCalcERK17M3UMtxCalcSetInfo\t\t327\t326\t\t")]
 public unsafe partial class M3UModelCommon : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.M3UModelCommon>
 {
     private static readonly ClassLayout L_ = new("M3UModelCommon", "14M3UModelCommon", 48, "unk4 * 8\nunk8 * 10\nunkC * 18\nunk10 * 20\nunk14 * 28", "", "_ZN14M3UModelCommon10getMtxCalcERK17M3UMtxCalcSetInfo");
@@ -108,6 +110,7 @@ public unsafe partial class M3UModelCommon : global::SunNet.Engine.GameClass, IG
     [UnmanagedCallersOnly] private static nint getMtxCalc_477(nint self_, nint a1) { try { return To(Called<global::SunNet.Engine.M3UModelCommon>(self_).getMtxCalc(At<global::SunNet.Engine.M3UMtxCalcSetInfo>(a1))); } catch (Exception e_) { Failed(self_, "getMtxCalc", e_); return default; } }
 }
 /// <summary>M3UModelCommonMario, 56 bytes. It derives from M3UModelCommon.</summary>
+[global::SunNet.Engine.GameFunctions("getMtxCalc\t_ZN19M3UModelCommonMario10getMtxCalcERK17M3UMtxCalcSetInfo\t\t327\t326\t\t")]
 public unsafe partial class M3UModelCommonMario : global::SunNet.Engine.M3UModelCommon, IGameClass<global::SunNet.Engine.M3UModelCommonMario>
 {
     private static readonly ClassLayout L_ = new("M3UModelCommonMario", "19M3UModelCommonMario", 56, "unk18 * 30", "", "");
@@ -122,6 +125,7 @@ public unsafe partial class M3UModelCommonMario : global::SunNet.Engine.M3UModel
     public global::SunNet.Engine.M3UMtxCalcSIAnmBlendQuat unk18 { get => At<global::SunNet.Engine.M3UMtxCalcSIAnmBlendQuat>(*(nint*)Field(L_.Offset(0))); set => *(nint*)Field(L_.Offset(0)) = To(value); }
 }
 /// <summary>M3UModelMario, 160 bytes. It derives from M3UModel.</summary>
+[global::SunNet.Engine.GameFunctions("changeMtxCalcSIAnmBQAnmTransform\t_ZN13M3UModelMario32changeMtxCalcSIAnmBQAnmTransformEiit\t\t0\t7,7,26\t\t\nupdateIn\t_ZN13M3UModelMario8updateInEv\t\t0\t\t\t\nupdateInMotion\t_ZN13M3UModelMario14updateInMotionEv\t\t0\t\t\t\nupdateOut\t_ZN13M3UModelMario9updateOutEv\t\t0\t\t\t")]
 public unsafe partial class M3UModelMario : global::SunNet.Engine.M3UModel, IGameClass<global::SunNet.Engine.M3UModelMario>
 {
     private static readonly ClassLayout L_ = new("M3UModelMario", "13M3UModelMario", 160, "unk20 * 40\nunk24 * 48\nunk28 J3DMtxCalcSoftimage 50", "_ZN13M3UModelMario14updateInMotionEv\n_ZN13M3UModelMario32changeMtxCalcSIAnmBQAnmTransformEiit", "");
@@ -144,6 +148,7 @@ public unsafe partial class M3UModelMario : global::SunNet.Engine.M3UModel, IGam
     public void changeMtxCalcSIAnmBQAnmTransform(int a1, int a2, ushort a3) { { ((delegate* unmanaged<nint, int, int, ushort, void>)L_.Function(1))(Check(), a1, a2, a3); } }
 }
 /// <summary>M3UMtxCalcSIAnmBlendQuat, 112 bytes. It derives from J3DMtxCalcSoftimage.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN24M3UMtxCalcSIAnmBlendQuatC4Eb\t\t0\t3\t\t\ncalc\t_ZN24M3UMtxCalcSIAnmBlendQuat4calcEt\t\t0\t26\t\t\ncalcTransform\t_ZN24M3UMtxCalcSIAnmBlendQuat13calcTransformEtRK16J3DTransformInfo\t\t0\t26,68\t\t1: M3UMtxCalcSIAnmBlendQuat.calc\ninit\t_ZN24M3UMtxCalcSIAnmBlendQuat4initERK3VecRA3_A4_Kf\t\t0\t2,135\t\t")]
 public unsafe partial class M3UMtxCalcSIAnmBlendQuat : global::SunNet.Engine.J3DMtxCalcSoftimage, IGameClass<global::SunNet.Engine.M3UMtxCalcSIAnmBlendQuat>
 {
     private static readonly ClassLayout L_ = new("M3UMtxCalcSIAnmBlendQuat", "24M3UMtxCalcSIAnmBlendQuat", 112, "mMotionBlendRatio f32 50\nmNewAnm * 58\nmOldAnm * 60\nmBehaveAsBasic bool 68\nunk60 f32 6C", "_ZN24M3UMtxCalcSIAnmBlendQuatC4Eb", "");
@@ -188,6 +193,7 @@ public unsafe partial class M3UMtxCalcSetInfo : global::SunNet.Engine.GameClass,
     public byte mFrameCalcIdx { get => *(byte*)Field(L_.Offset(4)); set => *(byte*)Field(L_.Offset(4)) = value; }
 }
 /// <summary>MActor, 128 bytes.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN6MActorC4EP13MActorAnmData\t\t0\t328\t\t\ncalc\t_ZN6MActor4calcEv\t\t0\t\t\t\ncalcAnm\t_ZN6MActor7calcAnmEv\t\t0\t\t\t1: MActor.perform\ncheckAnmFileExist\t_ZN6MActor17checkAnmFileExistEPKci\t\t3\t1,7\t\t\ncheckBckPass\t_ZN6MActor12checkBckPassEf\t\t7\t5\t\t\ncheckCurAnm\t_ZN6MActor11checkCurAnmEPKci\t\t7\t1,7\t\t\ncheckCurAnmFromIndex\t_ZN6MActor20checkCurAnmFromIndexEii\t\t7\t7,7\t\t\ncheckCurBckFromIndex\t_ZN6MActor20checkCurBckFromIndexEi\t\t7\t7\t\t\ncurAnmEndsNext\t_ZN6MActor14curAnmEndsNextEiPc\t\t7\t7,41\t\t\ncurSubAnmEndsNext\t_ZN6MActor17curSubAnmEndsNextEi\t\t7\t7\t\t\ndumpReport\t_ZN6MActor10dumpReportEv\t\t0\t\t\t\nentry\t_ZN6MActor5entryEv\t\t0\t\t\t1: MActor.perform\nentryIn\t_ZN6MActor7entryInEv\t\t0\t\t\t\nentryOut\t_ZN6MActor8entryOutEv\t\t0\t\t\t\nframeUpdate\t_ZN6MActor11frameUpdateEv\t\t0\t\t\t\ngetCurAnmIdx\t_ZNK6MActor12getCurAnmIdxEi\t\t7\t7\t\t\ngetCurAnmName\t_ZNK6MActor13getCurAnmNameEi\t\t1\t7\t\t\ngetFrameCtrl\t_ZN6MActor12getFrameCtrlEi\t\t329\t7\t\t1: MActor.isCurAnmAlreadyEnd\ninitDL\t_ZN6MActor6initDLEv\t\t0\t\t\t1: MActor.setModel\ninitDLByIndex\t_ZN6MActor13initDLByIndexEt\t\t0\t26\t\t\nisCurAnmAlreadyEnd\t_ZN6MActor18isCurAnmAlreadyEndEi\t\t3\t7\t\t\nloadSetDeformData\t_ZN6MActor17loadSetDeformDataEPKc\t\t0\t1\t\t\nmatAnmFrameUpdate\t_ZN6MActor17matAnmFrameUpdateEv\t\t0\t\t\t\noffMakeDL\t_ZN6MActor9offMakeDLEv\t\t0\t\t\t\nonMakeDL\t_ZN6MActor8onMakeDLEv\t\t0\t\t\t1: MActor.setModel\nperform\t_ZN6MActor7performEjPN6JDrama9TGraphicsE\t\t0\t18,19\t\t\nresetDL\t_ZN6MActor7resetDLEv\t\t0\t\t\t11: MActor.setAnimation, MActor.setBlk, MActor.setBlkFromIndex\nsetAnimation\t_ZN6MActor12setAnimationEPKci\t\t0\t1,7\t\t\nsetBck\t_ZN6MActor6setBckEPKc\t\t0\t1\t\t\nsetBckFromIndex\t_ZN6MActor15setBckFromIndexEi\t\t0\t7\t\t\nsetBlk\t_ZN6MActor6setBlkEPKc\t\t0\t1\t\t\nsetBlkFromIndex\t_ZN6MActor15setBlkFromIndexEi\t\t0\t7\t\t\nsetBpk\t_ZN6MActor6setBpkEPKc\t\t0\t1\t\t\nsetBpkFromIndex\t_ZN6MActor15setBpkFromIndexEi\t\t0\t7\t\t\nsetBrk\t_ZN6MActor6setBrkEPKc\t\t0\t1\t\t\nsetBrkFromIndex\t_ZN6MActor15setBrkFromIndexEi\t\t0\t7\t\t\nsetBtk\t_ZN6MActor6setBtkEPKc\t\t0\t1\t\t\nsetBtkFromIndex\t_ZN6MActor15setBtkFromIndexEi\t\t0\t7\t\t\nsetBtp\t_ZN6MActor6setBtpEPKc\t\t0\t1\t\t\nsetBtpFromIndex\t_ZN6MActor15setBtpFromIndexEi\t\t0\t7\t\t\nsetFrameRate\t_ZN6MActor12setFrameRateEfi\t\t0\t5,7\t\t\nsetJointCallback\t_ZN6MActor16setJointCallbackEiPFiP7J3DNodeiE\t\t0\t7,53\t\t\nsetLightData\t_ZN6MActor12setLightDataEPK12TBGCheckDataRKN9JGeometry5TVec3IfEE\t\t0\t330,2\t\t\nsetLightID\t_ZN6MActor10setLightIDEs\t\t0\t6\t\t1: MActor.setLightData\nsetLightType\t_ZN6MActor12setLightTypeEi\t\t0\t7\t\t\nsetMActorAnmData\t_ZN6MActor16setMActorAnmDataEP13MActorAnmData\t\t0\t328\t\t\nsetModel\t_ZN6MActor8setModelEP8J3DModelj\t\t0\t75,18\t\t\nsetSubBck\t_ZN6MActor9setSubBckEPKcS1_\t\t0\t1,1\t\t\nsetSubBckFromIndex\t_ZN6MActor18setSubBckFromIndexEii\t\t0\t7,7\t\t\nunlockDLIfNeed\t_ZN6MActor14unlockDLIfNeedEv\t\t0\t\t\t\nupdate\t_ZN6MActor6updateEv\t\t0\t\t\t\nupdateIn\t_ZN6MActor8updateInEv\t\t0\t\t\t\nupdateInSubBck\t_ZN6MActor14updateInSubBckEv\t\t0\t\t\t1: MActor.updateIn\nupdateMatAnm\t_ZN6MActor12updateMatAnmEv\t\t0\t\t\t\nupdateOut\t_ZN6MActor9updateOutEv\t\t0\t\t\t\nupdateOutSubBck\t_ZN6MActor15updateOutSubBckEv\t\t0\t\t\t1: MActor.updateOut\nviewCalc\t_ZN6MActor8viewCalcEv\t\t0\t\t\t1: MActor.perform")]
 public unsafe partial class MActor : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.MActor>
 {
     private static readonly ClassLayout L_ = new("MActor", "6MActor", 128, "mAnmData * 0\nmModel * 8\nunk8 * 10\nmAnmBck * 18\nunk10 * 20\nmAnmBpk * 28\nmAnmBtp * 30\nmAnmBtk * 38\nmAnmBrk * 40\nmAnmBlk * 48\nmAnmByType * 50\nunk2C * 58\nunk30 * 60\nmMaterialNum s32 68\nmMakeDl bool 6C\nunk39 bool 6D\nmLightId s32 70\nunk40 bool 74\nunk44 u32 78", "_ZN6MActorC4EP13MActorAnmData\n_ZN6MActor16setMActorAnmDataEP13MActorAnmData\n_ZN6MActor8setModelEP8J3DModelj\n_ZN6MActor18isCurAnmAlreadyEndEi\n_ZN6MActor14curAnmEndsNextEiPc\n_ZN6MActor17curSubAnmEndsNextEi\n_ZN6MActor12setAnimationEPKci\n_ZN6MActor6initDLEv\n_ZN6MActor7resetDLEv\n_ZN6MActor13initDLByIndexEt\n_ZN6MActor14unlockDLIfNeedEv\n_ZN6MActor8onMakeDLEv\n_ZN6MActor9offMakeDLEv\n_ZNK6MActor13getCurAnmNameEi\n_ZN6MActor16setJointCallbackEiPFiP7J3DNodeiE\n_ZN6MActor14updateInSubBckEv\n_ZN6MActor15updateOutSubBckEv\n_ZN6MActor7calcAnmEv\n_ZN6MActor4calcEv\n_ZN6MActor8viewCalcEv\n_ZN6MActor17loadSetDeformDataEPKc\n_ZN6MActor10setLightIDEs\n_ZN6MActor12setLightDataEPK12TBGCheckDataRKN9JGeometry5TVec3IfEE\n_ZN6MActor12setLightTypeEi\n_ZN6MActor6updateEv\n_ZN6MActor5entryEv\n_ZN6MActor11frameUpdateEv\n_ZN6MActor17matAnmFrameUpdateEv\n_ZN6MActor7performEjPN6JDrama9TGraphicsE\n_ZN6MActor11checkCurAnmEPKci\n_ZN6MActor20checkCurAnmFromIndexEii\n_ZN6MActor17checkAnmFileExistEPKci\n_ZN6MActor12getFrameCtrlEi\n_ZN6MActor12checkBckPassEf\n_ZNK6MActor12getCurAnmIdxEi\n_ZN6MActor12setFrameRateEfi\n_ZN6MActor6setBckEPKc\n_ZN6MActor15setBckFromIndexEi\n_ZN6MActor18setSubBckFromIndexEii\n_ZN6MActor20checkCurBckFromIndexEi\n_ZN6MActor9setSubBckEPKcS1_\n_ZN6MActor6setBpkEPKc\n_ZN6MActor15setBpkFromIndexEi\n_ZN6MActor6setBtpEPKc\n_ZN6MActor15setBtpFromIndexEi\n_ZN6MActor6setBtkEPKc\n_ZN6MActor15setBtkFromIndexEi\n_ZN6MActor6setBlkEPKc\n_ZN6MActor15setBlkFromIndexEi\n_ZN6MActor6setBrkEPKc\n_ZN6MActor15setBrkFromIndexEi\n_ZN6MActor8updateInEv\n_ZN6MActor9updateOutEv\n_ZN6MActor7entryInEv\n_ZN6MActor8entryOutEv\n_ZN6MActor12updateMatAnmEv\n_ZN6MActor10dumpReportEv", "");
@@ -350,6 +356,7 @@ public unsafe partial class MActor : global::SunNet.Engine.GameClass, IGameClass
     public void dumpReport() { { ((delegate* unmanaged<nint, void>)L_.Function(56))(Check()); } }
 }
 /// <summary>MActorAnmBase, 56 bytes.</summary>
+[global::SunNet.Engine.GameFunctions("checkUseMaterialID\t_ZN13MActorAnmBase18checkUseMaterialIDEPt\t\t0\t42\tMActorAnmBase.checkUseMaterialIDInit\t\ncheckUseMaterialIDInit\t_ZN13MActorAnmBase22checkUseMaterialIDInitEPt\t\t0\t42\tMActorAnmBase.checkUseMaterialID\t\nsetModel\t_ZN13MActorAnmBase8setModelEP8J3DModel\t\t0\t75\t\t1: MActor.setModel\nupdateIn\t_ZN13MActorAnmBase8updateInEv\t\t0\t\t\t\nupdateOut\t_ZN13MActorAnmBase9updateOutEv\t\t0\t\t\t")]
 public unsafe partial class MActorAnmBase : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.MActorAnmBase>
 {
     private static readonly ClassLayout L_ = new("MActorAnmBase", "13MActorAnmBase", 56, "unk0 s32 8\nunk4 J3DFrameCtrl 10\nunk18 * 28\nunk1C * 30", "", "_ZN13MActorAnmBase8setModelEP8J3DModel\n_ZN13MActorAnmBase8updateInEv\n_ZN13MActorAnmBase9updateOutEv\n_ZN13MActorAnmBase22checkUseMaterialIDInitEPt\n_ZN13MActorAnmBase18checkUseMaterialIDEPt\n_ZN13MActorAnmBase15setAnmFromIndexEiPt\n_ZN13MActorAnmBase6setAnmEPKcPt\n_ZN13MActorAnmBase12verifySuffixEPKc");
@@ -395,6 +402,7 @@ public unsafe partial class MActorAnmBase : global::SunNet.Engine.GameClass, IGa
     [UnmanagedCallersOnly] private static nint verifySuffix_485(nint self_, nint a1) { try { return Called<global::SunNet.Engine.MActorAnmBase>(self_).verifySuffix(new CString(a1)).Address; } catch (Exception e_) { Failed(self_, "verifySuffix", e_); return default; } }
 }
 /// <summary>MActorAnmBck, 104 bytes. It derives from MActorAnmEach&lt;J3DAnmTransformKey&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("changeMtxCalcType\t_ZN12MActorAnmBck17changeMtxCalcTypeEh\t\t0\t12\t\t\ngetMotionBlendRatio\t_ZNK12MActorAnmBck19getMotionBlendRatioEv\t\t5\t\t\t\ngetOldMotionBlendAnmPtr\t_ZNK12MActorAnmBck23getOldMotionBlendAnmPtrEv\t\t331\t\t\t\ngetOldMotionBlendFrame\t_ZNK12MActorAnmBck22getOldMotionBlendFrameEv\t\t5\t\t\t\ninitNormalMotionBlend\t_ZN12MActorAnmBck21initNormalMotionBlendEv\t\t0\t\t\t\ninitSimpleMotionBlend\t_ZN12MActorAnmBck21initSimpleMotionBlendEi\t\t0\t7\t\t\nsetAnmFromIndex\t_ZN12MActorAnmBck15setAnmFromIndexEiPt\t\t0\t7,42\t\t\nsetModel\t_ZN12MActorAnmBck8setModelEP8J3DModel\t\t0\t75\t\t\nsetMotionBlendRatio\t_ZN12MActorAnmBck19setMotionBlendRatioEf\t\t0\t5\t\t\nsetOldMotionBlendAnmPtr\t_ZN12MActorAnmBck23setOldMotionBlendAnmPtrEP15J3DAnmTransform\t\t0\t331\t\t\nupdateIn\t_ZN12MActorAnmBck8updateInEv\t\t0\t\t\t\nupdateOut\t_ZN12MActorAnmBck9updateOutEv\t\t0\t\t\t\nverifySuffix\t_ZN12MActorAnmBck12verifySuffixEPKc\t\t1\t1\t\t")]
 public unsafe partial class MActorAnmBck : global::SunNet.Engine.MActorAnmEach_J3DAnmTransformKey, IGameClass<global::SunNet.Engine.MActorAnmBck>
 {
     private static readonly ClassLayout L_ = new("MActorAnmBck", "12MActorAnmBck", 104, "unk28 u16 40\nunk2A u8 42\nunk2C * 48\nunk30 * 50\nunk34 * 58\nunk38 * 60", "_ZNK12MActorAnmBck22getOldMotionBlendFrameEv\n_ZN12MActorAnmBck23setOldMotionBlendAnmPtrEP15J3DAnmTransform\n_ZNK12MActorAnmBck23getOldMotionBlendAnmPtrEv\n_ZN12MActorAnmBck19setMotionBlendRatioEf\n_ZNK12MActorAnmBck19getMotionBlendRatioEv\n_ZN12MActorAnmBck21initNormalMotionBlendEv\n_ZN12MActorAnmBck21initSimpleMotionBlendEi\n_ZN12MActorAnmBck17changeMtxCalcTypeEh", "");
@@ -435,6 +443,7 @@ public unsafe partial class MActorAnmBck : global::SunNet.Engine.MActorAnmEach_J
     public void changeMtxCalcType(byte a1) { { ((delegate* unmanaged<nint, byte, void>)L_.Function(7))(Check(), a1); } }
 }
 /// <summary>MActorAnmBlk, 72 bytes. It derives from MActorAnmEach&lt;J3DAnmClusterKey&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("setAnmFromIndex\t_ZN12MActorAnmBlk15setAnmFromIndexEiPt\t\t0\t7,42\t\t1: MActorAnmEach<J3DAnmClusterKey>.setAnm\nupdateIn\t_ZN12MActorAnmBlk8updateInEv\t\t0\t\t\t\nupdateOut\t_ZN12MActorAnmBlk9updateOutEv\t\t0\t\t\t\nverifySuffix\t_ZN12MActorAnmBlk12verifySuffixEPKc\t\t1\t1\t\t")]
 public unsafe partial class MActorAnmBlk : global::SunNet.Engine.MActorAnmEach_J3DAnmClusterKey, IGameClass<global::SunNet.Engine.MActorAnmBlk>
 {
     private static readonly ClassLayout L_ = new("MActorAnmBlk", "12MActorAnmBlk", 72, "unk28 * 40", "", "");
@@ -449,6 +458,7 @@ public unsafe partial class MActorAnmBlk : global::SunNet.Engine.MActorAnmEach_J
     public global::SunNet.Engine.J3DDeformData unk28 { get => At<global::SunNet.Engine.J3DDeformData>(*(nint*)Field(L_.Offset(0))); set => *(nint*)Field(L_.Offset(0)) = To(value); }
 }
 /// <summary>MActorAnmBpk, 72 bytes. It derives from MActorAnmMatEach&lt;J3DAnmColorKey&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("checkUseMaterialID\t_ZN12MActorAnmBpk18checkUseMaterialIDEPt\t\t0\t42\t\t\ncheckUseMaterialIDInit\t_ZN12MActorAnmBpk22checkUseMaterialIDInitEPt\t\t0\t42\t\t\nsetMatColorAnmKeyPtr\t_ZN12MActorAnmBpk20setMatColorAnmKeyPtrEv\t\t0\t\t\t\nupdateIn\t_ZN12MActorAnmBpk8updateInEv\t\t0\t\t\t\nupdateOut\t_ZN12MActorAnmBpk9updateOutEv\t\t0\t\t\t\nverifySuffix\t_ZN12MActorAnmBpk12verifySuffixEPKc\t\t1\t1\t\t")]
 public unsafe partial class MActorAnmBpk : global::SunNet.Engine.MActorAnmMatEach_J3DAnmColorKey, IGameClass<global::SunNet.Engine.MActorAnmBpk>
 {
     private static readonly ClassLayout L_ = new("MActorAnmBpk", "12MActorAnmBpk", 72, "unk28 * 40", "_ZN12MActorAnmBpk20setMatColorAnmKeyPtrEv", "");
@@ -465,6 +475,7 @@ public unsafe partial class MActorAnmBpk : global::SunNet.Engine.MActorAnmMatEac
     public void setMatColorAnmKeyPtr() { { ((delegate* unmanaged<nint, void>)L_.Function(0))(Check()); } }
 }
 /// <summary>MActorAnmBrk, 80 bytes. It derives from MActorAnmMatEach&lt;J3DAnmTevRegKey&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("checkUseMaterialID\t_ZN12MActorAnmBrk18checkUseMaterialIDEPt\t\t0\t42\tMActorAnmBrk.checkUseMaterialIDInit\t\ncheckUseMaterialIDInit\t_ZN12MActorAnmBrk22checkUseMaterialIDInitEPt\t\t0\t42\tMActorAnmBrk.checkUseMaterialID\t2: MActorAnmEach<J3DAnmTevRegKey>.setAnm, MActorAnmMatEach<J3DAnmTevRegKey>.setAnmFromIndex\nsetTevColorAnmKeyPtr\t_ZN12MActorAnmBrk20setTevColorAnmKeyPtrEv\t\t0\t\t\t\nsetTevKColorAnmKeyPtr\t_ZN12MActorAnmBrk21setTevKColorAnmKeyPtrEv\t\t0\t\t\t\nupdateIn\t_ZN12MActorAnmBrk8updateInEv\t\t0\t\t\t\nupdateOut\t_ZN12MActorAnmBrk9updateOutEv\t\t0\t\t\t\nverifySuffix\t_ZN12MActorAnmBrk12verifySuffixEPKc\t\t1\t1\t\t")]
 public unsafe partial class MActorAnmBrk : global::SunNet.Engine.MActorAnmMatEach_J3DAnmTevRegKey, IGameClass<global::SunNet.Engine.MActorAnmBrk>
 {
     private static readonly ClassLayout L_ = new("MActorAnmBrk", "12MActorAnmBrk", 80, "unk28 * 40\nunk2C * 48", "_ZN12MActorAnmBrk21setTevKColorAnmKeyPtrEv\n_ZN12MActorAnmBrk20setTevColorAnmKeyPtrEv", "");
@@ -485,6 +496,7 @@ public unsafe partial class MActorAnmBrk : global::SunNet.Engine.MActorAnmMatEac
     public void setTevColorAnmKeyPtr() { { ((delegate* unmanaged<nint, void>)L_.Function(1))(Check()); } }
 }
 /// <summary>MActorAnmBtk, 72 bytes. It derives from MActorAnmMatEach&lt;J3DAnmTextureSRTKey&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("checkUseMaterialID\t_ZN12MActorAnmBtk18checkUseMaterialIDEPt\t\t0\t42\t\t\ncheckUseMaterialIDInit\t_ZN12MActorAnmBtk22checkUseMaterialIDInitEPt\t\t0\t42\t\t\nsetTexMtxAnmKeyPtr\t_ZN12MActorAnmBtk18setTexMtxAnmKeyPtrEv\t\t0\t\t\t\nupdateIn\t_ZN12MActorAnmBtk8updateInEv\t\t0\t\t\t\nupdateOut\t_ZN12MActorAnmBtk9updateOutEv\t\t0\t\t\t\nverifySuffix\t_ZN12MActorAnmBtk12verifySuffixEPKc\t\t1\t1\t\t")]
 public unsafe partial class MActorAnmBtk : global::SunNet.Engine.MActorAnmMatEach_J3DAnmTextureSRTKey, IGameClass<global::SunNet.Engine.MActorAnmBtk>
 {
     private static readonly ClassLayout L_ = new("MActorAnmBtk", "12MActorAnmBtk", 72, "unk28 * 40", "_ZN12MActorAnmBtk18setTexMtxAnmKeyPtrEv", "");
@@ -501,6 +513,7 @@ public unsafe partial class MActorAnmBtk : global::SunNet.Engine.MActorAnmMatEac
     public void setTexMtxAnmKeyPtr() { { ((delegate* unmanaged<nint, void>)L_.Function(0))(Check()); } }
 }
 /// <summary>MActorAnmBtp, 72 bytes. It derives from MActorAnmMatEach&lt;J3DAnmTexPattern&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("checkUseMaterialID\t_ZN12MActorAnmBtp18checkUseMaterialIDEPt\t\t0\t42\t\t\ncheckUseMaterialIDInit\t_ZN12MActorAnmBtp22checkUseMaterialIDInitEPt\t\t0\t42\t\t\nsetTexNoAnmFullPtr\t_ZN12MActorAnmBtp18setTexNoAnmFullPtrEv\t\t0\t\t\t\nupdateIn\t_ZN12MActorAnmBtp8updateInEv\t\t0\t\t\t\nupdateOut\t_ZN12MActorAnmBtp9updateOutEv\t\t0\t\t\t\nverifySuffix\t_ZN12MActorAnmBtp12verifySuffixEPKc\t\t1\t1\t\t")]
 public unsafe partial class MActorAnmBtp : global::SunNet.Engine.MActorAnmMatEach_J3DAnmTexPattern, IGameClass<global::SunNet.Engine.MActorAnmBtp>
 {
     private static readonly ClassLayout L_ = new("MActorAnmBtp", "12MActorAnmBtp", 72, "unk28 * 40", "_ZN12MActorAnmBtp18setTexNoAnmFullPtrEv", "");
@@ -517,6 +530,7 @@ public unsafe partial class MActorAnmBtp : global::SunNet.Engine.MActorAnmMatEac
     public void setTexNoAnmFullPtr() { { ((delegate* unmanaged<nint, void>)L_.Function(0))(Check()); } }
 }
 /// <summary>MActorAnmData, 120 bytes.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN13MActorAnmDataC4Ev\t\t0\t\t\t\naddFileNum\t_ZN13MActorAnmData10addFileNumEPKc\t\t0\t1\t\t\naddFileTable\t_ZN13MActorAnmData12addFileTableEPKc\t\t0\t1\t\t\naddIncidentalAnm\t_ZN13MActorAnmData16addIncidentalAnmEPKci\t\t0\t1,7\t\t\ncreateSampleModelData\t_ZN13MActorAnmData21createSampleModelDataEP12J3DModelData\t\t0\t51\t\t\ngetSimpleName\t_ZN13MActorAnmData13getSimpleNameEPKc\t\t41\t1\t\t\ninit\t_ZN13MActorAnmData4initEPKcPS1_\t\t0\t1,29\t\t\npartsNameToIdx\t_ZN13MActorAnmData14partsNameToIdxEPKc\t\t18\t1\t\t")]
 public unsafe partial class MActorAnmData : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.MActorAnmData>
 {
     private static readonly ClassLayout L_ = new("MActorAnmData", "13MActorAnmData", 120, "unk0 s32 0\nmBckNum s32 4\nmBlkNum s32 8\nmBpkNum s32 C\nmBtpNum s32 10\nmBtkNum s32 14\nmBrkNum s32 18\nunk1C JGadget::TList<MActorSubAnmInfo,_JGadget::TAllocator<MActorSubAnmInfo>_> 20\nmBckAnms * 38\nmBpkAnms * 40\nmBtpAnms * 48\nmBtkAnms * 50\nmBrkAnms * 58\nmBlkAnms * 60\nunk44 u32 68\nunk48 * 70", "_ZN13MActorAnmDataC4Ev\n_ZN13MActorAnmData21createSampleModelDataEP12J3DModelData\n_ZN13MActorAnmData12addFileTableEPKc\n_ZN13MActorAnmData13getSimpleNameEPKc\n_ZN13MActorAnmData10addFileNumEPKc\n_ZN13MActorAnmData4initEPKcPS1_\n_ZN13MActorAnmData16addIncidentalAnmEPKci\n_ZN13MActorAnmData14partsNameToIdxEPKc", "");
@@ -575,6 +589,7 @@ public unsafe partial class MActorAnmData : global::SunNet.Engine.GameClass, IGa
     public uint partsNameToIdx(CString a1) { { return ((delegate* unmanaged<nint, nint, uint>)L_.Function(7))(Check(), a1.Address); } }
 }
 /// <summary>MActorAnmDataBase, 32 bytes.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN17MActorAnmDataBaseC4Ei\t\t0\t7\t\t1: MActorAnmData.init\ncheckLower\t_ZN17MActorAnmDataBase10checkLowerEPKc\t\t0\t1\t\t\nsortByFileNameRaw\t_ZN17MActorAnmDataBase17sortByFileNameRawEPPv\t\t0\t29\t\t1: MActorAnmData.init")]
 public unsafe partial class MActorAnmDataBase : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.MActorAnmDataBase>
 {
     private static readonly ClassLayout L_ = new("MActorAnmDataBase", "17MActorAnmDataBase", 32, "mAnmNum s32 0\nmAnmKeyCodes * 8\nmAnmNames * 10\nmAnimations * 18", "_ZN17MActorAnmDataBaseC4Ei\n_ZN17MActorAnmDataBase17sortByFileNameRawEPPv\n_ZN17MActorAnmDataBase10checkLowerEPKc", "");
@@ -671,6 +686,7 @@ public unsafe partial class MActorAnmDataEach_J3DAnmTransformKey : global::SunNe
     public MActorAnmDataEach_J3DAnmTransformKey() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>MActorAnmEach&lt;J3DAnmClusterKey&gt;, 64 bytes. It derives from MActorAnmBase.</summary>
+[global::SunNet.Engine.GameFunctions("setAnm\t_ZN13MActorAnmEachI16J3DAnmClusterKeyE6setAnmEPKcPt\t\t0\t1,42\t\t1: MActor.setBlk")]
 public unsafe partial class MActorAnmEach_J3DAnmClusterKey : global::SunNet.Engine.MActorAnmBase, IGameClass<global::SunNet.Engine.MActorAnmEach_J3DAnmClusterKey>
 {
     private static readonly ClassLayout L_ = new("MActorAnmEach<J3DAnmClusterKey>", "13MActorAnmEachI16J3DAnmClusterKeyE", 64, "unk24 * 38", "", "");
@@ -685,6 +701,7 @@ public unsafe partial class MActorAnmEach_J3DAnmClusterKey : global::SunNet.Engi
     public global::SunNet.Engine.J3DAnmClusterKey unk24 { get => At<global::SunNet.Engine.J3DAnmClusterKey>(*(nint*)Field(L_.Offset(0))); set => *(nint*)Field(L_.Offset(0)) = To(value); }
 }
 /// <summary>MActorAnmEach&lt;J3DAnmColorKey&gt;, 64 bytes. It derives from MActorAnmBase.</summary>
+[global::SunNet.Engine.GameFunctions("setAnm\t_ZN13MActorAnmEachI14J3DAnmColorKeyE6setAnmEPKcPt\t\t0\t1,42\t\t1: MActor.setBpk")]
 public unsafe partial class MActorAnmEach_J3DAnmColorKey : global::SunNet.Engine.MActorAnmBase, IGameClass<global::SunNet.Engine.MActorAnmEach_J3DAnmColorKey>
 {
     private static readonly ClassLayout L_ = new("MActorAnmEach<J3DAnmColorKey>", "13MActorAnmEachI14J3DAnmColorKeyE", 64, "unk24 * 38", "", "");
@@ -699,6 +716,7 @@ public unsafe partial class MActorAnmEach_J3DAnmColorKey : global::SunNet.Engine
     public global::SunNet.Engine.J3DAnmColorKey unk24 { get => At<global::SunNet.Engine.J3DAnmColorKey>(*(nint*)Field(L_.Offset(0))); set => *(nint*)Field(L_.Offset(0)) = To(value); }
 }
 /// <summary>MActorAnmEach&lt;J3DAnmTevRegKey&gt;, 64 bytes. It derives from MActorAnmBase.</summary>
+[global::SunNet.Engine.GameFunctions("setAnm\t_ZN13MActorAnmEachI15J3DAnmTevRegKeyE6setAnmEPKcPt\t\t0\t1,42\t\t1: MActor.setBrk")]
 public unsafe partial class MActorAnmEach_J3DAnmTevRegKey : global::SunNet.Engine.MActorAnmBase, IGameClass<global::SunNet.Engine.MActorAnmEach_J3DAnmTevRegKey>
 {
     private static readonly ClassLayout L_ = new("MActorAnmEach<J3DAnmTevRegKey>", "13MActorAnmEachI15J3DAnmTevRegKeyE", 64, "unk24 * 38", "", "");
@@ -713,6 +731,7 @@ public unsafe partial class MActorAnmEach_J3DAnmTevRegKey : global::SunNet.Engin
     public global::SunNet.Engine.J3DAnmTevRegKey unk24 { get => At<global::SunNet.Engine.J3DAnmTevRegKey>(*(nint*)Field(L_.Offset(0))); set => *(nint*)Field(L_.Offset(0)) = To(value); }
 }
 /// <summary>MActorAnmEach&lt;J3DAnmTexPattern&gt;, 64 bytes. It derives from MActorAnmBase.</summary>
+[global::SunNet.Engine.GameFunctions("setAnm\t_ZN13MActorAnmEachI16J3DAnmTexPatternE6setAnmEPKcPt\t\t0\t1,42\t\t1: MActor.setBtp")]
 public unsafe partial class MActorAnmEach_J3DAnmTexPattern : global::SunNet.Engine.MActorAnmBase, IGameClass<global::SunNet.Engine.MActorAnmEach_J3DAnmTexPattern>
 {
     private static readonly ClassLayout L_ = new("MActorAnmEach<J3DAnmTexPattern>", "13MActorAnmEachI16J3DAnmTexPatternE", 64, "unk24 * 38", "", "");
@@ -727,6 +746,7 @@ public unsafe partial class MActorAnmEach_J3DAnmTexPattern : global::SunNet.Engi
     public global::SunNet.Engine.J3DAnmTexPattern unk24 { get => At<global::SunNet.Engine.J3DAnmTexPattern>(*(nint*)Field(L_.Offset(0))); set => *(nint*)Field(L_.Offset(0)) = To(value); }
 }
 /// <summary>MActorAnmEach&lt;J3DAnmTextureSRTKey&gt;, 64 bytes. It derives from MActorAnmBase.</summary>
+[global::SunNet.Engine.GameFunctions("setAnm\t_ZN13MActorAnmEachI19J3DAnmTextureSRTKeyE6setAnmEPKcPt\t\t0\t1,42\t\t1: MActor.setBtk")]
 public unsafe partial class MActorAnmEach_J3DAnmTextureSRTKey : global::SunNet.Engine.MActorAnmBase, IGameClass<global::SunNet.Engine.MActorAnmEach_J3DAnmTextureSRTKey>
 {
     private static readonly ClassLayout L_ = new("MActorAnmEach<J3DAnmTextureSRTKey>", "13MActorAnmEachI19J3DAnmTextureSRTKeyE", 64, "unk24 * 38", "", "");
@@ -741,6 +761,7 @@ public unsafe partial class MActorAnmEach_J3DAnmTextureSRTKey : global::SunNet.E
     public global::SunNet.Engine.J3DAnmTextureSRTKey unk24 { get => At<global::SunNet.Engine.J3DAnmTextureSRTKey>(*(nint*)Field(L_.Offset(0))); set => *(nint*)Field(L_.Offset(0)) = To(value); }
 }
 /// <summary>MActorAnmEach&lt;J3DAnmTransformKey&gt;, 64 bytes. It derives from MActorAnmBase.</summary>
+[global::SunNet.Engine.GameFunctions("setAnm\t_ZN13MActorAnmEachI18J3DAnmTransformKeyE6setAnmEPKcPt\t\t0\t1,42\t\t2: MActor.setBck, MActor.setSubBck")]
 public unsafe partial class MActorAnmEach_J3DAnmTransformKey : global::SunNet.Engine.MActorAnmBase, IGameClass<global::SunNet.Engine.MActorAnmEach_J3DAnmTransformKey>
 {
     private static readonly ClassLayout L_ = new("MActorAnmEach<J3DAnmTransformKey>", "13MActorAnmEachI18J3DAnmTransformKeyE", 64, "unk24 * 38", "", "");
@@ -755,6 +776,7 @@ public unsafe partial class MActorAnmEach_J3DAnmTransformKey : global::SunNet.En
     public global::SunNet.Engine.J3DAnmTransformKey unk24 { get => At<global::SunNet.Engine.J3DAnmTransformKey>(*(nint*)Field(L_.Offset(0))); set => *(nint*)Field(L_.Offset(0)) = To(value); }
 }
 /// <summary>MActorAnmMatEach&lt;J3DAnmColorKey&gt;, 64 bytes. It derives from MActorAnmEach&lt;J3DAnmColorKey&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("setAnmFromIndex\t_ZN16MActorAnmMatEachI14J3DAnmColorKeyE15setAnmFromIndexEiPt\t\t0\t7,42\t\t3: MActor.setBpk, MActor.setBpkFromIndex, MActorAnmEach<J3DAnmColorKey>.setAnm")]
 public unsafe partial class MActorAnmMatEach_J3DAnmColorKey : global::SunNet.Engine.MActorAnmEach_J3DAnmColorKey, IGameClass<global::SunNet.Engine.MActorAnmMatEach_J3DAnmColorKey>
 {
     private static readonly ClassLayout L_ = new("MActorAnmMatEach<J3DAnmColorKey>", "16MActorAnmMatEachI14J3DAnmColorKeyE", 64, "", "", "");
@@ -767,6 +789,7 @@ public unsafe partial class MActorAnmMatEach_J3DAnmColorKey : global::SunNet.Eng
     public MActorAnmMatEach_J3DAnmColorKey() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>MActorAnmMatEach&lt;J3DAnmTevRegKey&gt;, 64 bytes. It derives from MActorAnmEach&lt;J3DAnmTevRegKey&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("setAnmFromIndex\t_ZN16MActorAnmMatEachI15J3DAnmTevRegKeyE15setAnmFromIndexEiPt\t\t0\t7,42\t\t3: MActor.setBrk, MActor.setBrkFromIndex, MActorAnmEach<J3DAnmTevRegKey>.setAnm")]
 public unsafe partial class MActorAnmMatEach_J3DAnmTevRegKey : global::SunNet.Engine.MActorAnmEach_J3DAnmTevRegKey, IGameClass<global::SunNet.Engine.MActorAnmMatEach_J3DAnmTevRegKey>
 {
     private static readonly ClassLayout L_ = new("MActorAnmMatEach<J3DAnmTevRegKey>", "16MActorAnmMatEachI15J3DAnmTevRegKeyE", 64, "", "", "");
@@ -779,6 +802,7 @@ public unsafe partial class MActorAnmMatEach_J3DAnmTevRegKey : global::SunNet.En
     public MActorAnmMatEach_J3DAnmTevRegKey() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>MActorAnmMatEach&lt;J3DAnmTexPattern&gt;, 64 bytes. It derives from MActorAnmEach&lt;J3DAnmTexPattern&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("setAnmFromIndex\t_ZN16MActorAnmMatEachI16J3DAnmTexPatternE15setAnmFromIndexEiPt\t\t0\t7,42\t\t3: MActor.setBtp, MActor.setBtpFromIndex, MActorAnmEach<J3DAnmTexPattern>.setAnm")]
 public unsafe partial class MActorAnmMatEach_J3DAnmTexPattern : global::SunNet.Engine.MActorAnmEach_J3DAnmTexPattern, IGameClass<global::SunNet.Engine.MActorAnmMatEach_J3DAnmTexPattern>
 {
     private static readonly ClassLayout L_ = new("MActorAnmMatEach<J3DAnmTexPattern>", "16MActorAnmMatEachI16J3DAnmTexPatternE", 64, "", "", "");
@@ -791,6 +815,7 @@ public unsafe partial class MActorAnmMatEach_J3DAnmTexPattern : global::SunNet.E
     public MActorAnmMatEach_J3DAnmTexPattern() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>MActorAnmMatEach&lt;J3DAnmTextureSRTKey&gt;, 64 bytes. It derives from MActorAnmEach&lt;J3DAnmTextureSRTKey&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("setAnmFromIndex\t_ZN16MActorAnmMatEachI19J3DAnmTextureSRTKeyE15setAnmFromIndexEiPt\t\t0\t7,42\t\t3: MActor.setBtk, MActor.setBtkFromIndex, MActorAnmEach<J3DAnmTextureSRTKey>.setAnm")]
 public unsafe partial class MActorAnmMatEach_J3DAnmTextureSRTKey : global::SunNet.Engine.MActorAnmEach_J3DAnmTextureSRTKey, IGameClass<global::SunNet.Engine.MActorAnmMatEach_J3DAnmTextureSRTKey>
 {
     private static readonly ClassLayout L_ = new("MActorAnmMatEach<J3DAnmTextureSRTKey>", "16MActorAnmMatEachI19J3DAnmTextureSRTKeyE", 64, "", "", "");
@@ -819,6 +844,7 @@ public unsafe partial class MActorSubAnmInfo : global::SunNet.Engine.GameClass, 
     public CString unk4 { get => *(CString*)Field(L_.Offset(1)); set => *(CString*)Field(L_.Offset(1)) = value; }
 }
 /// <summary>MAnmSound, 264 bytes. It derives from JAIAnimeSound.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN9MAnmSoundC4EP6MSound\t\t0\t332\t\t\nanimeLoop\t_ZN9MAnmSound9animeLoopEP3Vecffjh\t\t0\t4,5,5,18,12\t\t\ninitAnmSound\t_ZN9MAnmSound12initAnmSoundEPvjf\t\t0\t53,18,5\t\t\nsetSpeedModifySound\t_ZN9MAnmSound19setSpeedModifySoundEP8JAISoundP22JAIAnimeFrameSoundDataf\t\t0\t159,160,5\t\t\nstartAnimSound\t_ZN9MAnmSound14startAnimSoundEPvjPP8JAISoundP8JAIActorh\t\t0\t53,18,29,158,12\t\t")]
 public unsafe partial class MAnmSound : global::SunNet.Engine.JAIAnimeSound, IGameClass<global::SunNet.Engine.MAnmSound>
 {
     private static readonly ClassLayout L_ = new("MAnmSound", "9MAnmSound", 264, "", "_ZN9MAnmSoundC4EP6MSound\n_ZN9MAnmSound9animeLoopEP3Vecffjh\n_ZN9MAnmSound12initAnmSoundEPvjf", "");
@@ -835,6 +861,7 @@ public unsafe partial class MAnmSound : global::SunNet.Engine.JAIAnimeSound, IGa
     public void initAnmSound(nint a1, uint a2, float a3) { { ((delegate* unmanaged<nint, nint, uint, float, void>)L_.Function(2))(Check(), a1, a2, a3); } }
 }
 /// <summary>MAnmSoundMario, 264 bytes. It derives from MAnmSound.</summary>
+[global::SunNet.Engine.GameFunctions("startAnimSound\t_ZN14MAnmSoundMario14startAnimSoundEPvjPP8JAISoundP8JAIActorh\t\t0\t53,18,29,158,12\t\t")]
 public unsafe partial class MAnmSoundMario : global::SunNet.Engine.MAnmSound, IGameClass<global::SunNet.Engine.MAnmSoundMario>
 {
     private static readonly ClassLayout L_ = new("MAnmSoundMario", "14MAnmSoundMario", 264, "", "", "");
@@ -847,6 +874,7 @@ public unsafe partial class MAnmSoundMario : global::SunNet.Engine.MAnmSound, IG
     public MAnmSoundMario() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>MAnmSoundNPC, 272 bytes. It derives from MAnmSound.</summary>
+[global::SunNet.Engine.GameFunctions("startAnimSound\t_ZN12MAnmSoundNPC14startAnimSoundEPvjPP8JAISoundP8JAIActorh\t\t0\t53,18,29,158,12\t\t")]
 public unsafe partial class MAnmSoundNPC : global::SunNet.Engine.MAnmSound, IGameClass<global::SunNet.Engine.MAnmSoundNPC>
 {
     private static readonly ClassLayout L_ = new("MAnmSoundNPC", "12MAnmSoundNPC", 272, "unk98 u8 108", "", "");
@@ -861,6 +889,7 @@ public unsafe partial class MAnmSoundNPC : global::SunNet.Engine.MAnmSound, IGam
     public byte unk98 { get => *(byte*)Field(L_.Offset(0)); set => *(byte*)Field(L_.Offset(0)) = value; }
 }
 /// <summary>MSBgm, 48 bytes. It derives from JALListVirtualNode&lt;MSBgm, unsigned int&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("checkPlaying\t_ZN5MSBgm12checkPlayingEj\ts\t3\t18\t\t\ngetHandle\t_ZN5MSBgm9getHandleEh\ts\t159\t12\t\t\ngetJASTrack\t_ZN5MSBgm11getJASTrackEP8JAISoundh\ts\t169\t159,12\t\t1: MSBgm.setStageBgmYoshiPercussion\ngetSceneNo\t_ZN5MSBgm10getSceneNoEj\ts\t333\t18\t\t1: MSBgm.startBGM\ninit\t_ZN5MSBgm4initEv\ts\t0\t\t\t\nsetDolby\t_ZN5MSBgm8setDolbyEhfjh\ts\t0\t12,5,18,12\t\t\nsetPan\t_ZN5MSBgm6setPanEhfjh\ts\t0\t12,5,18,12\t\t\nsetPause\t_ZN5MSBgm8setPauseEhb\ts\t0\t12,3\t\t\nsetSeqTRACKsMute\t_ZN5MSBgm16setSeqTRACKsMuteEhbt\ts\t0\t12,3,26\t\t\nsetSeqTRACKsMuteH\t_ZN5MSBgm17setSeqTRACKsMuteHEP8JAISoundbt\ts\t0\t159,3,26\t\t\nsetSeqTrackMute\t_ZN5MSBgm15setSeqTrackMuteEhhb\ts\t0\t12,12,3\t\t\nsetSeqTrackVolume\t_ZN5MSBgm17setSeqTrackVolumeEhhfj\ts\t0\t12,12,5,18\t\t\nsetStageBgmYoshiPercussion\t_ZN5MSBgm26setStageBgmYoshiPercussionEb\ts\t0\t3\t\t\nsetTrackVolume\t_ZN5MSBgm14setTrackVolumeEhfjh\ts\t0\t12,5,18,12\t\t\nsetVolume\t_ZN5MSBgm9setVolumeEjfjh\ts\t0\t18,5,18,12\t\t\nstartBGM\t_ZN5MSBgm8startBGMEj\ts\t159\t18\t\t\nstopBGM\t_ZN5MSBgm7stopBGMEjj\ts\t0\t18,18\t\t1: MSBgm.stopTrackBGM\nstopTrackBGM\t_ZN5MSBgm12stopTrackBGMEhj\ts\t0\t12,18\t\t1: MSBgm.stopBGM\nstopTrackBGMs\t_ZN5MSBgm13stopTrackBGMsEhj\ts\t0\t12,18\t\t1: MSBgm.startBGM")]
 public unsafe partial class MSBgm : global::SunNet.Engine.JALListVirtualNode_MSBgm_u32, IGameClass<global::SunNet.Engine.MSBgm>
 {
     private static readonly ClassLayout L_ = new("MSBgm", "5MSBgm", 48, "unk14 * 28", "_ZN5MSBgm12smBgmInTrackE\n_ZN5MSBgm12smMainVolumeE\n_ZN5MSBgm4initEv\n_ZN5MSBgm8startBGMEj\n_ZN5MSBgm7stopBGMEjj\n_ZN5MSBgm12stopTrackBGMEhj\n_ZN5MSBgm13stopTrackBGMsEhj\n_ZN5MSBgm9setVolumeEjfjh\n_ZN5MSBgm14setTrackVolumeEhfjh\n_ZN5MSBgm17setSeqTrackVolumeEhhfj\n_ZN5MSBgm6setPanEhfjh\n_ZN5MSBgm8setDolbyEhfjh\n_ZN5MSBgm8setPauseEhb\n_ZN5MSBgm15setSeqTrackMuteEhhb\n_ZN5MSBgm16setSeqTRACKsMuteEhbt\n_ZN5MSBgm17setSeqTRACKsMuteHEP8JAISoundbt\n_ZN5MSBgm26setStageBgmYoshiPercussionEb\n_ZN5MSBgm12checkPlayingEj\n_ZN5MSBgm10getSceneNoEj\n_ZN5MSBgm9getHandleEh\n_ZN5MSBgm11getJASTrackEP8JAISoundh", "");
@@ -917,6 +946,7 @@ public unsafe partial class MSBgm : global::SunNet.Engine.JALListVirtualNode_MSB
     public static global::SunNet.Engine.JASystem.TTrack getJASTrack(global::SunNet.Engine.JAISound a1, byte a2) { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.JASystem.TTrack>(((delegate* unmanaged<nint, byte, nint>)L_.Function(20))(GameClass.To(a1), a2)); } }
 }
 /// <summary>MSBgmXFade, 4 bytes.</summary>
+[global::SunNet.Engine.GameFunctions("getTiming\t_ZN10MSBgmXFade9getTimingEfPj\t\t12\t5,154\t\t1: MSBgmXFade.xFadeBgm\ngetTimingForce\t_ZN10MSBgmXFade14getTimingForceEf\t\t12\t5\t\t1: MSBgmXFade.xFadeBgmForce\nxFadeBgm\t_ZN10MSBgmXFade8xFadeBgmEf\t\t0\t5\t\t\nxFadeBgmForce\t_ZN10MSBgmXFade13xFadeBgmForceEf\t\t0\t5\t\t")]
 public unsafe partial class MSBgmXFade : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.MSBgmXFade>
 {
     private static readonly ClassLayout L_ = new("MSBgmXFade", "10MSBgmXFade", 4, "unk0 f32 0", "_ZN10MSBgmXFade8xFadeBgmEf\n_ZN10MSBgmXFade13xFadeBgmForceEf\n_ZN10MSBgmXFade14getTimingForceEf\n_ZN10MSBgmXFade9getTimingEfPj", "");
@@ -939,6 +969,7 @@ public unsafe partial class MSBgmXFade : global::SunNet.Engine.GameClass, IGameC
     public byte getTiming(float a1, uint* a2) { { return ((delegate* unmanaged<nint, float, nint, byte>)L_.Function(3))(Check(), a1, (nint)a2); } }
 }
 /// <summary>MSD, 1 bytes.</summary>
+[global::SunNet.Engine.GameFunctions("get\t_ZN3MSD3getEv\ts\t334\t\t\t")]
 public unsafe partial class MSD : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.MSD>
 {
     private static readonly ClassLayout L_ = new("MSD", "3MSD", 1, "", "_ZN3MSD3getEv", "");
@@ -953,6 +984,7 @@ public unsafe partial class MSD : global::SunNet.Engine.GameClass, IGameClass<gl
     public static global::SunNet.Engine.MSD get() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.MSD>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>MSHandle, 112 bytes. It derives from JAISound.</summary>
+[global::SunNet.Engine.GameFunctions("MSACos\t_ZN8MSHandle6MSACosEf\ts\t5\t5\t\t2: MSHandle.calcDolby, MSHandle.calcPan\ncalcDolby\t_ZN8MSHandle9calcDolbyERK3Vecf\ts\t5\t2,5\t\t\ncalcPan\t_ZN8MSHandle7calcPanERK3Vecff\ts\t5\t2,5,5\t\t\ncalcVolume\t_ZN8MSHandle10calcVolumeEfffhh\ts\t5\t5,5,5,12,12\t\t1: MSHandle.setDistanceVolumeCommon\nsetDistanceVolumeCommon\t_ZN8MSHandle23setDistanceVolumeCommonEfh\t\t5\t5,12\t\t\nsetSeDistanceDolby\t_ZN8MSHandle18setSeDistanceDolbyEh\t\t0\t12\t\t1: MSHandle.setSeDistanceParameters\nsetSeDistancePan\t_ZN8MSHandle16setSeDistancePanEh\t\t0\t12\t\t\nsetSeDistanceParameters\t_ZN8MSHandle23setSeDistanceParametersEv\t\t0\t\t\t\nsetSeDistancePitch\t_ZN8MSHandle18setSeDistancePitchEh\t\t0\t12\t\t\nsetSeDistanceVolume\t_ZN8MSHandle19setSeDistanceVolumeEh\t\t0\t12\t\t")]
 public unsafe partial class MSHandle : global::SunNet.Engine.JAISound, IGameClass<global::SunNet.Engine.MSHandle>
 {
     private static readonly ClassLayout L_ = new("MSHandle", "8MSHandle", 112, "", "_ZN8MSHandle9cDol_0RadE\n_ZN8MSHandle12cDol_FullRadE\n_ZN8MSHandle12cDol_HalfRadE\n_ZN8MSHandle21cMS_DistanceMax_SenceE\n_ZN8MSHandle12cPan_CAdjustE\n_ZN8MSHandle11cPan_CShiftE\n_ZN8MSHandle17cPan_HiSence_DistE\n_ZN8MSHandle11cPan_MaxAmpE\n_ZN8MSHandle9smACosPrmE\n_ZN8MSHandle12smSeCategoryE\n_ZN8MSHandle10calcVolumeEfffhh\n_ZN8MSHandle7calcPanERK3Vecff\n_ZN8MSHandle9calcDolbyERK3Vecf\n_ZN8MSHandle6MSACosEf", "");
@@ -993,6 +1025,7 @@ public unsafe partial class MSHandle : global::SunNet.Engine.JAISound, IGameClas
     public static float MSACos(float a1) { GameClass.CheckThread();  { return ((delegate* unmanaged<float, float>)L_.Function(13))(a1); } }
 }
 /// <summary>MSModBgm, 8 bytes.</summary>
+[global::SunNet.Engine.GameFunctions("changeTempo\t_ZN8MSModBgm11changeTempoEhh\t\t0\t12,12\t\t\nloop\t_ZN8MSModBgm4loopEv\t\t0\t\t\t\nmodBgm\t_ZN8MSModBgm6modBgmEhh\t\t159\t12,12\t\t")]
 public unsafe partial class MSModBgm : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.MSModBgm>
 {
     private static readonly ClassLayout L_ = new("MSModBgm", "8MSModBgm", 8, "unk0 bool 0\nunk4 u32 4", "_ZN8MSModBgm6modBgmEhh\n_ZN8MSModBgm11changeTempoEhh\n_ZN8MSModBgm4loopEv", "");
@@ -1015,6 +1048,7 @@ public unsafe partial class MSModBgm : global::SunNet.Engine.GameClass, IGameCla
     public void loop() { { ((delegate* unmanaged<nint, void>)L_.Function(2))(Check()); } }
 }
 /// <summary>MSPrint, 1 bytes.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN7MSPrintC4Ev\t\t0\t\tMSPrintBase.MSPrintBase, MSPrintEntry.MSPrintEntry, MSPrintCat.MSPrintCat\t\nprint\t_ZN7MSPrint5printEv\t\t0\t\t\t")]
 public unsafe partial class MSPrint : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.MSPrint>
 {
     private static readonly ClassLayout L_ = new("MSPrint", "7MSPrint", 1, "", "_ZN7MSPrintC4Ev\n_ZN7MSPrint5printEv", "");
@@ -1029,6 +1063,7 @@ public unsafe partial class MSPrint : global::SunNet.Engine.GameClass, IGameClas
     public void print() { { ((delegate* unmanaged<nint, void>)L_.Function(1))(Check()); } }
 }
 /// <summary>MSPrintBase, 1 bytes.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN11MSPrintBaseC4Ev\t\t0\t\tMSPrint.MSPrint, MSPrintEntry.MSPrintEntry, MSPrintCat.MSPrintCat\t\n.ctor\t_ZN11MSPrintBaseC4Ehhhhh\t\t0\t12,12,12,12,12\t\t")]
 public unsafe partial class MSPrintBase : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.MSPrintBase>
 {
     private static readonly ClassLayout L_ = new("MSPrintBase", "11MSPrintBase", 1, "", "_ZN11MSPrintBaseC4Ev\n_ZN11MSPrintBaseC4Ehhhhh", "");
@@ -1043,6 +1078,7 @@ public unsafe partial class MSPrintBase : global::SunNet.Engine.GameClass, IGame
     public MSPrintBase(byte a1, byte a2, byte a3, byte a4, byte a5) : base(default(GamePointer)) { { { ((delegate* unmanaged<nint, byte, byte, byte, byte, byte, void>)L_.Function(1))(Allocate(), a1, a2, a3, a4, a5); } } Made(); }
 }
 /// <summary>MSPrintCat, 1 bytes.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN10MSPrintCatC4Ev\t\t0\t\tMSPrintBase.MSPrintBase, MSPrint.MSPrint, MSPrintEntry.MSPrintEntry\t\nprint\t_ZN10MSPrintCat5printEv\t\t0\t\t\t")]
 public unsafe partial class MSPrintCat : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.MSPrintCat>
 {
     private static readonly ClassLayout L_ = new("MSPrintCat", "10MSPrintCat", 1, "", "_ZN10MSPrintCatC4Ev\n_ZN10MSPrintCat5printEv", "");
@@ -1057,6 +1093,7 @@ public unsafe partial class MSPrintCat : global::SunNet.Engine.GameClass, IGameC
     public void print() { { ((delegate* unmanaged<nint, void>)L_.Function(1))(Check()); } }
 }
 /// <summary>MSPrintEntry, 1 bytes.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN12MSPrintEntryC4Ev\t\t0\t\tMSPrintBase.MSPrintBase, MSPrint.MSPrint, MSPrintCat.MSPrintCat\t\nprint\t_ZN12MSPrintEntry5printEv\t\t0\t\t\t")]
 public unsafe partial class MSPrintEntry : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.MSPrintEntry>
 {
     private static readonly ClassLayout L_ = new("MSPrintEntry", "12MSPrintEntry", 1, "", "_ZN12MSPrintEntryC4Ev\n_ZN12MSPrintEntry5printEv", "");
@@ -1071,6 +1108,7 @@ public unsafe partial class MSPrintEntry : global::SunNet.Engine.GameClass, IGam
     public void print() { { ((delegate* unmanaged<nint, void>)L_.Function(1))(Check()); } }
 }
 /// <summary>MSSTageSimpleEnvironment, 16 bytes. It derives from MSStage.</summary>
+[global::SunNet.Engine.GameFunctions("proc\t_ZN24MSSTageSimpleEnvironment4procEv\t\t0\t\t\t")]
 public unsafe partial class MSSTageSimpleEnvironment : global::SunNet.Engine.MSStage, IGameClass<global::SunNet.Engine.MSSTageSimpleEnvironment>
 {
     private static readonly ClassLayout L_ = new("MSSTageSimpleEnvironment", "24MSSTageSimpleEnvironment", 16, "unk4 u32 8", "", "");
@@ -1085,6 +1123,7 @@ public unsafe partial class MSSTageSimpleEnvironment : global::SunNet.Engine.MSS
     public uint unk4 { get => *(uint*)Field(L_.Offset(0)); set => *(uint*)Field(L_.Offset(0)) = value; }
 }
 /// <summary>MSSTageSimpleEnvironmentMonte, 16 bytes. It derives from MSStage.</summary>
+[global::SunNet.Engine.GameFunctions("proc\t_ZN29MSSTageSimpleEnvironmentMonte4procEv\t\t0\t\t\t")]
 public unsafe partial class MSSTageSimpleEnvironmentMonte : global::SunNet.Engine.MSStage, IGameClass<global::SunNet.Engine.MSSTageSimpleEnvironmentMonte>
 {
     private static readonly ClassLayout L_ = new("MSSTageSimpleEnvironmentMonte", "29MSSTageSimpleEnvironmentMonte", 16, "unk4 u32 8", "", "");
@@ -1099,6 +1138,7 @@ public unsafe partial class MSSTageSimpleEnvironmentMonte : global::SunNet.Engin
     public uint unk4 { get => *(uint*)Field(L_.Offset(0)); set => *(uint*)Field(L_.Offset(0)) = value; }
 }
 /// <summary>MSSceneSE, 2168 bytes.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN9MSSceneSEC4Ej\t\t0\t18\t\t\ncalcPosPanLR\t_ZN9MSSceneSE12calcPosPanLREP3Vecf\t\t0\t4,5\t\t\ncalcPosPanSR\t_ZN9MSSceneSE12calcPosPanSREP3Vecf\t\t0\t4,5\t\t\ncalcPosVolume\t_ZN9MSSceneSE13calcPosVolumeEP3VecPfh\t\t0\t4,8,12\t\t\nframeLoop\t_ZN9MSSceneSE9frameLoopEjP3Vech\t\t0\t18,4,12\t\t\nsortMaxTrans\t_ZN9MSSceneSE12sortMaxTransEP3Vechh\t\t0\t4,12,12\t\t")]
 public unsafe partial class MSSceneSE : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.MSSceneSE>
 {
     private static readonly ClassLayout L_ = new("MSSceneSE", "9MSSceneSE", 2168, "mUseRandPlay u8 0\nmTrans *[256] 8\nmAvgTrans Vec[3] 808\nmMaxTrans *[3][3] 830", "_ZN9MSSceneSEC4Ej\n_ZN9MSSceneSE9frameLoopEjP3Vech\n_ZN9MSSceneSE12sortMaxTransEP3Vechh\n_ZN9MSSceneSE12calcPosPanSREP3Vecf\n_ZN9MSSceneSE12calcPosPanLREP3Vecf\n_ZN9MSSceneSE13calcPosVolumeEP3VecPfh", "");
@@ -1129,6 +1169,7 @@ public unsafe partial class MSSceneSE : global::SunNet.Engine.GameClass, IGameCl
     public void calcPosVolume(Vector3* a1, float* a2, byte a3) { { ((delegate* unmanaged<nint, nint, nint, byte, void>)L_.Function(5))(Check(), (nint)a1, (nint)a2, a3); } }
 }
 /// <summary>MSSeCallBack, 1 bytes.</summary>
+[global::SunNet.Engine.GameFunctions("setParameterSeqSync\t_ZN12MSSeCallBack19setParameterSeqSyncEPN8JASystem6TTrackEt\ts\t26\t169,26\t\t\nsetWaterCameraFir\t_ZN12MSSeCallBack17setWaterCameraFirEb\ts\t0\t3\t\t1: MSound.MSound\nsetWaterFilter\t_ZN12MSSeCallBack14setWaterFilterEt\ts\t0\t26\t\t")]
 public unsafe partial class MSSeCallBack : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.MSSeCallBack>
 {
     private static readonly ClassLayout L_ = new("MSSeCallBack", "12MSSeCallBack", 1, "", "_ZN12MSSeCallBack13smWaterFilterE\n_ZN12MSSeCallBack19setParameterSeqSyncEPN8JASystem6TTrackEt\n_ZN12MSSeCallBack14setWaterFilterEt\n_ZN12MSSeCallBack17setWaterCameraFirEb", "");
@@ -1149,6 +1190,7 @@ public unsafe partial class MSSeCallBack : global::SunNet.Engine.GameClass, IGam
     public static void setWaterCameraFir(bool a1) { GameClass.CheckThread();  { ((delegate* unmanaged<byte, void>)L_.Function(3))((byte)(a1 ? 1 : 0)); } }
 }
 /// <summary>MSSetSound, 232 bytes. It derives from MSSetSoundTL&lt;MSSetSound&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("init\t_ZN10MSSetSound4initEv\ts\t0\t\t\t\nstartSoundSet\t_ZN10MSSetSound13startSoundSetEjPK3Vecjfjjh\ts\t3\t18,4,18,5,18,18,12\t\t")]
 public unsafe partial class MSSetSound : global::SunNet.Engine.MSSetSoundTL_MSSetSound, IGameClass<global::SunNet.Engine.MSSetSound>
 {
     private static readonly ClassLayout L_ = new("MSSetSound", "10MSSetSound", 232, "", "_ZN10MSSetSound10smSetSoundE\n_ZN10MSSetSound4initEv\n_ZN10MSSetSound13startSoundSetEjPK3Vecjfjjh", "");
@@ -1167,6 +1209,7 @@ public unsafe partial class MSSetSound : global::SunNet.Engine.MSSetSoundTL_MSSe
     public static bool startSoundSet(uint a1, Vector3* a2, uint a3, float a4, uint a5, uint a6, byte a7) { GameClass.CheckThread();  { return ((delegate* unmanaged<uint, nint, uint, float, uint, uint, byte, byte>)L_.Function(2))(a1, (nint)a2, a3, a4, a5, a6, a7) != 0; } }
 }
 /// <summary>MSSetSoundGrp, 256 bytes. It derives from MSSetSoundTL&lt;MSSetSoundGrp&gt;, JALListGrp&lt;MSSetSoundGrp, unsigned int, MSSetSoundMember&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("startSoundSetGrp\t_ZN13MSSetSoundGrp16startSoundSetGrpEjPK3Vecjfjjh\ts\t3\t18,4,18,5,18,18,12\t\t")]
 public unsafe partial class MSSetSoundGrp : global::SunNet.Engine.MSSetSoundTL_MSSetSoundGrp, IGameClass<global::SunNet.Engine.MSSetSoundGrp>
 {
     private static readonly ClassLayout L_ = new("MSSetSoundGrp", "13MSSetSoundGrp", 256, "", "_ZN13MSSetSoundGrp16startSoundSetGrpEjPK3Vecjfjjh", "");
@@ -1197,6 +1240,7 @@ public unsafe partial class MSSetSoundMember : global::SunNet.Engine.JALLinkD_MS
     public float unk18 { get => *(float*)Field(L_.Offset(0)); set => *(float*)Field(L_.Offset(0)) = value; }
 }
 /// <summary>MSSetSoundTL&lt;MSSetSound&gt;, 232 bytes. It derives from JALListHioNode&lt;MSSetSound, unsigned int&gt;, JALListFrameLoop&lt;MSSetSound&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("frameLoopDyna\t_ZN12MSSetSoundTLI10MSSetSoundE13frameLoopDynaEv\t\t0\t\t\t1: MSound.mainLoop")]
 public unsafe partial class MSSetSoundTL_MSSetSound : global::SunNet.Engine.JALListFrameLoop_MSSetSound, IGameClass<global::SunNet.Engine.MSSetSoundTL_MSSetSound>
 {
     private static readonly ClassLayout L_ = new("MSSetSoundTL<MSSetSound>", "12MSSetSoundTLI10MSSetSoundE", 232, "unk1C JADPrm<unsigned_char> 2C\nunk1D JADPrm<unsigned_char> 2D\nunk1E JADPrm<unsigned_char> 2E\nunk1F JADPrm<unsigned_char> 2F\nunk20 JADPrm<float> 30\nunk24 JADPrm<unsigned_char> 34\nunk28 JADPrm<float> 38\nunk2C JADPrm<float> 3C\nunk30 JADPrm<float> 40\nunk34 JADPrm<float> 44\nunk38 JADPrm<float> 48\nunk3C JADPrm<int> 4C\nunk40 JADPrm<float> 50\nunk44 JADPrm<int> 54\nunk48 JADPrm<float> 58\nunk4C JADPrm<float> 5C\nunk50 JADPrm<float> 60\nunk54 u32 64\nunk58 u8 68\nunk59 u8 69\nunk5A u8 6A\nunk5C *[5] 70\nunk70 Vec[5] 98\nunkAC Vec D4\nunkB8 u8 E0\nunkB9 bool E1", "", "");
@@ -1263,6 +1307,7 @@ public unsafe partial class MSSetSoundTL_MSSetSound : global::SunNet.Engine.JALL
     public global::SunNet.Engine.JALListHioNode_MSSetSound_u32 AsJALListHioNode_MSSetSound_u32 => At<global::SunNet.Engine.JALListHioNode_MSSetSound_u32>(Check() + L_.BaseOffset("JALListHioNode<MSSetSound, unsigned int>", 8));
 }
 /// <summary>MSSetSoundTL&lt;MSSetSoundGrp&gt;, 232 bytes. It derives from JALListHioNode&lt;MSSetSoundGrp, unsigned int&gt;, JALListFrameLoop&lt;MSSetSoundGrp&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("frameLoopDyna\t_ZN12MSSetSoundTLI13MSSetSoundGrpE13frameLoopDynaEv\t\t0\t\t\t1: MSound.mainLoop")]
 public unsafe partial class MSSetSoundTL_MSSetSoundGrp : global::SunNet.Engine.JALListFrameLoop_MSSetSoundGrp, IGameClass<global::SunNet.Engine.MSSetSoundTL_MSSetSoundGrp>
 {
     private static readonly ClassLayout L_ = new("MSSetSoundTL<MSSetSoundGrp>", "12MSSetSoundTLI13MSSetSoundGrpE", 232, "unk1C JADPrm<unsigned_char> 2C\nunk1D JADPrm<unsigned_char> 2D\nunk1E JADPrm<unsigned_char> 2E\nunk1F JADPrm<unsigned_char> 2F\nunk20 JADPrm<float> 30\nunk24 JADPrm<unsigned_char> 34\nunk28 JADPrm<float> 38\nunk2C JADPrm<float> 3C\nunk30 JADPrm<float> 40\nunk34 JADPrm<float> 44\nunk38 JADPrm<float> 48\nunk3C JADPrm<int> 4C\nunk40 JADPrm<float> 50\nunk44 JADPrm<int> 54\nunk48 JADPrm<float> 58\nunk4C JADPrm<float> 5C\nunk50 JADPrm<float> 60\nunk54 u32 64\nunk58 u8 68\nunk59 u8 69\nunk5A u8 6A\nunk5C *[5] 70\nunk70 Vec[5] 98\nunkAC Vec D4\nunkB8 u8 E0\nunkB9 bool E1", "", "");
@@ -1329,6 +1374,7 @@ public unsafe partial class MSSetSoundTL_MSSetSoundGrp : global::SunNet.Engine.J
     public global::SunNet.Engine.JALListHioNode_MSSetSoundGrp_u32 AsJALListHioNode_MSSetSoundGrp_u32 => At<global::SunNet.Engine.JALListHioNode_MSSetSoundGrp_u32>(Check() + L_.BaseOffset("JALListHioNode<MSSetSoundGrp, unsigned int>", 8));
 }
 /// <summary>MSStage, 8 bytes.</summary>
+[global::SunNet.Engine.GameFunctions("init\t_ZN7MSStage4initEhh\ts\t335\t12,12\t\t\nsetPosPtr\t_ZN7MSStage9setPosPtrEP3Vec\t\t0\t4\t\t\nstageLoop\t_ZN7MSStage9stageLoopEv\t\t0\t\t\t")]
 public unsafe partial class MSStage : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.MSStage>
 {
     private static readonly ClassLayout L_ = new("MSStage", "7MSStage", 8, "", "_ZN7MSStage9smMSStageE\n_ZN7MSStage4initEhh", "_ZN7MSStage9setPosPtrEP3Vec\n_ZN7MSStage9stageLoopEv\n_ZN7MSStage4procEv");
@@ -1355,6 +1401,7 @@ public unsafe partial class MSStage : global::SunNet.Engine.GameClass, IGameClas
     public static global::SunNet.Engine.MSStage init(byte a1, byte a2) { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.MSStage>(((delegate* unmanaged<byte, byte, nint>)L_.Function(1))(a1, a2)); } }
 }
 /// <summary>MSStageCubeFade, 24 bytes. It derives from MSStage.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN15MSStageCubeFadeC4Ev\t\t0\t\t\t3: MSStage.init, MSStageCubeFadeDouble.MSStageCubeFadeDouble, MSStageCubeFadeMonte.MSStageCubeFadeMonte\ncalcParamRatioInCube\t_ZN15MSStageCubeFade20calcParamRatioInCubeEi\t\t5\t7\t\t\nproc\t_ZN15MSStageCubeFade4procEv\t\t0\t\t\t\nsetBgmVolumeForce\t_ZN15MSStageCubeFade17setBgmVolumeForceEv\t\t0\t\t\t")]
 public unsafe partial class MSStageCubeFade : global::SunNet.Engine.MSStage, IGameClass<global::SunNet.Engine.MSStageCubeFade>
 {
     private static readonly ClassLayout L_ = new("MSStageCubeFade", "15MSStageCubeFade", 24, "unk4 s32 8\nunk8 s32 C\nunkC f32 10", "_ZN15MSStageCubeFadeC4Ev\n_ZN15MSStageCubeFade10smInstanceE\n_ZN15MSStageCubeFade20calcParamRatioInCubeEi\n_ZN15MSStageCubeFade17setBgmVolumeForceEv", "");
@@ -1379,6 +1426,7 @@ public unsafe partial class MSStageCubeFade : global::SunNet.Engine.MSStage, IGa
     public void setBgmVolumeForce() { { ((delegate* unmanaged<nint, void>)L_.Function(3))(Check()); } }
 }
 /// <summary>MSStageCubeFadeDouble, 24 bytes. It derives from MSStageCubeFade.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN21MSStageCubeFadeDoubleC4Ev\t\t0\t\t\t1: MSStage.init\nproc\t_ZN21MSStageCubeFadeDouble4procEv\t\t0\t\t\t")]
 public unsafe partial class MSStageCubeFadeDouble : global::SunNet.Engine.MSStageCubeFade, IGameClass<global::SunNet.Engine.MSStageCubeFadeDouble>
 {
     private static readonly ClassLayout L_ = new("MSStageCubeFadeDouble", "21MSStageCubeFadeDouble", 24, "unk10 u8[2] 14", "_ZN21MSStageCubeFadeDoubleC4Ev\n_ZN21MSStageCubeFadeDouble10smInstanceE", "");
@@ -1395,6 +1443,7 @@ public unsafe partial class MSStageCubeFadeDouble : global::SunNet.Engine.MSStag
     public static global::SunNet.Engine.MSStageCubeFadeDouble smInstance { get => GameClass.At<global::SunNet.Engine.MSStageCubeFadeDouble>(*(nint*)GameClass.StaticField(L_.Function(1))); set => *(nint*)GameClass.StaticField(L_.Function(1)) = GameClass.To(value); }
 }
 /// <summary>MSStageCubeFadeMonte, 32 bytes. It derives from MSStageCubeFade.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN20MSStageCubeFadeMonteC4Ev\t\t0\t\t\t1: MSStage.init\nproc\t_ZN20MSStageCubeFadeMonte4procEv\t\t0\t\t\t")]
 public unsafe partial class MSStageCubeFadeMonte : global::SunNet.Engine.MSStageCubeFade, IGameClass<global::SunNet.Engine.MSStageCubeFadeMonte>
 {
     private static readonly ClassLayout L_ = new("MSStageCubeFadeMonte", "20MSStageCubeFadeMonte", 32, "unk10 s32 14\nunk14 s32 18", "_ZN20MSStageCubeFadeMonteC4Ev", "");
@@ -1411,6 +1460,7 @@ public unsafe partial class MSStageCubeFadeMonte : global::SunNet.Engine.MSStage
     public int unk14 { get => *(int*)Field(L_.Offset(1)); set => *(int*)Field(L_.Offset(1)) = value; }
 }
 /// <summary>MSStageCubeSwitch, 24 bytes. It derives from MSStageCubeFade.</summary>
+[global::SunNet.Engine.GameFunctions("proc\t_ZN17MSStageCubeSwitch4procEv\t\t0\t\t\t\ntoBossBgm\t_ZN17MSStageCubeSwitch9toBossBgmEv\t\t0\t\t\t\ntoStageBgm\t_ZN17MSStageCubeSwitch10toStageBgmEv\t\t0\t\t\t1: MSStageCubeSwitch.proc")]
 public unsafe partial class MSStageCubeSwitch : global::SunNet.Engine.MSStageCubeFade, IGameClass<global::SunNet.Engine.MSStageCubeSwitch>
 {
     private static readonly ClassLayout L_ = new("MSStageCubeSwitch", "17MSStageCubeSwitch", 24, "unk10 u8 14\nunk11 u8 15", "_ZN17MSStageCubeSwitch10toStageBgmEv\n_ZN17MSStageCubeSwitch9toBossBgmEv", "");
@@ -1431,6 +1481,7 @@ public unsafe partial class MSStageCubeSwitch : global::SunNet.Engine.MSStageCub
     public void toBossBgm() { { ((delegate* unmanaged<nint, void>)L_.Function(1))(Check()); } }
 }
 /// <summary>MSStageDistFade, 40 bytes. It derives from MSStage.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN15MSStageDistFadeC4EPK3Vecffjb\t\t0\t4,5,5,18,3\t\t2: MSStage.init, MSStageDistFadeMonte.MSStageDistFadeMonte\nproc\t_ZN15MSStageDistFade4procEv\t\t0\t\t\t")]
 public unsafe partial class MSStageDistFade : global::SunNet.Engine.MSStage, IGameClass<global::SunNet.Engine.MSStageDistFade>
 {
     private static readonly ClassLayout L_ = new("MSStageDistFade", "15MSStageDistFade", 40, "unk4 u32 8\nunk8 f32 C\nunkC f32 10\nunk10 * 18\nunk14 u32 20\nunk18 u8 24", "_ZN15MSStageDistFadeC4EPK3Vecffjb", "");
@@ -1455,6 +1506,7 @@ public unsafe partial class MSStageDistFade : global::SunNet.Engine.MSStage, IGa
     public byte unk18 { get => *(byte*)Field(L_.Offset(5)); set => *(byte*)Field(L_.Offset(5)) = value; }
 }
 /// <summary>MSStageDistFadeMonte, 48 bytes. It derives from MSStageDistFade.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN20MSStageDistFadeMonteC4EPK3Vecffjb\t\t0\t4,5,5,18,3\t\t1: MSStage.init\nproc\t_ZN20MSStageDistFadeMonte4procEv\t\t0\t\t\t")]
 public unsafe partial class MSStageDistFadeMonte : global::SunNet.Engine.MSStageDistFade, IGameClass<global::SunNet.Engine.MSStageDistFadeMonte>
 {
     private static readonly ClassLayout L_ = new("MSStageDistFadeMonte", "20MSStageDistFadeMonte", 48, "unk1C s32 28\nunk20 s32 2C", "_ZN20MSStageDistFadeMonteC4EPK3Vecffjb", "");
@@ -1471,6 +1523,7 @@ public unsafe partial class MSStageDistFadeMonte : global::SunNet.Engine.MSStage
     public int unk20 { get => *(int*)Field(L_.Offset(1)); set => *(int*)Field(L_.Offset(1)) = value; }
 }
 /// <summary>MSStageProc, 1 bytes.</summary>
+[global::SunNet.Engine.GameFunctions("setBgmPosition\t_ZN11MSStageProc14setBgmPositionERK3Vecfbjj\ts\t0\t2,5,3,18,18\t\t")]
 public unsafe partial class MSStageProc : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.MSStageProc>
 {
     private static readonly ClassLayout L_ = new("MSStageProc", "11MSStageProc", 1, "", "_ZN11MSStageProc14setBgmPositionERK3Vecfbjj", "");
@@ -1485,6 +1538,7 @@ public unsafe partial class MSStageProc : global::SunNet.Engine.GameClass, IGame
     public static void setBgmPosition(Vector3 a1, float a2, bool a3, uint a4, uint a5) { GameClass.CheckThread();  { ((delegate* unmanaged<nint, float, byte, uint, uint, void>)L_.Function(0))((nint)(&a1), a2, (byte)(a3 ? 1 : 0), a4, a5); } }
 }
 /// <summary>MSound, 360 bytes. It derives from JAIBasic, JAIGlobalParameter.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN6MSoundC4EP7JKRHeapS1_jPhS2_j\t\t0\t179,179,18,41,41,18\t\t\ncameraLooksAtMario\t_ZN6MSound18cameraLooksAtMarioEv\t\t3\t\t\t\ncheckMarioVoicePlaying\t_ZN6MSound22checkMarioVoicePlayingEh\t\t159\t12\t\t\ncheckSeqOnMemory\t_ZN6MSound16checkSeqOnMemoryEj\t\t3\t18\t\t\ncheckWaveOnAram\t_ZN6MSound15checkWaveOnAramE13MS_SCENE_WAVE\t\t3\t333\t\t\ncleanUpAramWave\t_ZN6MSound15cleanUpAramWaveEh\t\t0\t12\t\t\ndemoModeIn\t_ZN6MSound10demoModeInEtb\t\t0\t26,3\t\t\ndemoModeOut\t_ZN6MSound11demoModeOutEb\t\t0\t3\t\t\nenterStage\t_ZN6MSound10enterStageE13MS_SCENE_WAVEhh\t\t0\t333,12,12\t\t\nexitStage\t_ZN6MSound9exitStageEv\t\t0\t\t\t\nfadeOutAllSound\t_ZN6MSound15fadeOutAllSoundEj\t\t0\t18\t\t\ngateCheck\t_ZN6MSound9gateCheckEj\t\t3\t18\t\t10: MSound.pauseOff, MSound.pauseOn, MSound.playTimer\ngetBstPitch\t_ZN6MSound11getBstPitchEj\t\t18\t18\t\t\ngetBstSwitch\t_ZN6MSound12getBstSwitchEj\ts\t18\t18\t\t1: MSound.getSwitch\ngetDistFromCamera\t_ZN6MSound17getDistFromCameraEP3Vec\t\t5\t4\t\t\ngetDistPowFromCamera\t_ZN6MSound20getDistPowFromCameraERK3Vec\t\t5\t2\t\t\ngetMSound\t_ZN6MSound9getMSoundEv\ts\t332\t\t\t\ngetMapInfoGround\t_ZN6MSound16getMapInfoGroundEj\t\t18\t18\t\t\ngetMarioVoiceID\t_ZN6MSound15getMarioVoiceIDEh\t\t18\t12\t\t1: MSound.startMarioVoice\ngetSwitch\t_ZN6MSound9getSwitchEjjj\ts\t18\t18,18,18\t\t\ngetWallSound\t_ZN6MSound12getWallSoundEjf\t\t18\t18,5\t\t\ninitSound\t_ZN6MSound9initSoundEv\t\t0\t\t\t\nloadGroupWave\t_ZN6MSound13loadGroupWaveEii\t\t0\t7,7\t\t\nloadWave\t_ZN6MSound8loadWaveE13MS_SCENE_WAVE\t\t0\t333\t\t1: MSound.enterStage\nmainLoop\t_ZN6MSound8mainLoopEv\t\t0\t\t\t\nmakeSound\t_ZN6MSound9makeSoundEj\t\t159\t18\t\t\npauseOff\t_ZN6MSound8pauseOffEh\t\t0\t12\t\t\npauseOn\t_ZN6MSound7pauseOnEb\t\t0\t3\t\t\nplayTimer\t_ZN6MSound9playTimerEj\t\t0\t18\t\t\nrequestShineAppearFanfare\t_ZN6MSound25requestShineAppearFanfareEv\t\t0\t\t\t\nresetAudioAll\t_ZN6MSound13resetAudioAllEt\t\t3\t26\t\t\nsetCameraInfo\t_ZN6MSound13setCameraInfoEP3VecS1_PA4_fj\t\t0\t4,4,16,18\t\t\nsetCategoryAllVolume\t_ZN6MSound20setCategoryAllVolumeEhfjh\t\t0\t12,5,18,12\t\t1: MSound.fadeOutAllSound\nsetCategoryVOLs\t_ZN6MSound15setCategoryVOLsEtf\t\t0\t26,5\t\t1: MSound.talkModeIn\nsetCategoryVOLsDefault\t_ZN6MSound22setCategoryVOLsDefaultEt\t\t0\t26\t\t\nsetPlayerInfo\t_ZN6MSound13setPlayerInfoEP3VecS1_PA4_fb\t\t0\t4,4,16,3\t\t\nsetRegisterTrackCallback\t_ZN6MSound24setRegisterTrackCallbackEv\t\t0\t\t\t\nsetSeExtParameter\t_ZN6MSound17setSeExtParameterEP8JAISound\t\t0\t159\t\t\nstartBeeSe\t_ZN6MSound10startBeeSeEP3Vecj\t\t0\t4,18\t\t\nstartMarioVoice\t_ZN6MSound15startMarioVoiceEjsh\t\t18\t18,6,12\t\t\nstartSoundActorSpecial\t_ZN6MSound22startSoundActorSpecialEjPK3VecffjPP8JAISoundjh\t\t0\t18,4,5,5,18,29,18,12\t\t\nstartSoundSet\t_ZN6MSound13startSoundSetEjPK3Vecjfjjh\t\t0\t18,4,18,5,18,18,12\t\t\nstartSoundSetGrp\t_ZN6MSound16startSoundSetGrpEjPK3Vecjfjjh\t\t0\t18,4,18,5,18,18,12\t\t\nstopAllSeInCategory\t_ZN6MSound19stopAllSeInCategoryEhj\t\t0\t12,18\t\t\nstopAllSound\t_ZN6MSound12stopAllSoundEv\t\t0\t\t\t\nstopMarioVoice\t_ZN6MSound14stopMarioVoiceEjh\t\t0\t18,12\t\t\ntalkModeIn\t_ZN6MSound10talkModeInEb\t\t0\t3\t\t\ntalkModeOut\t_ZN6MSound11talkModeOutEv\t\t0\t\t\t")]
 public unsafe partial class MSound : global::SunNet.Engine.JAIBasic, IGameClass<global::SunNet.Engine.MSound>
 {
     private static readonly ClassLayout L_ = new("MSound", "6MSound", 360, "unk94 u32 F8\nmWaterFirEnabled bool FC\nmTimerSyncValue u16 FE\nunk98 * 100\nunk9C * 108\nunkA0 u32 110\nunkA4 u32 114\nmSeGateMask u8 118\nunkAC JAICamera[2] 120\nunkC4 * 150\nunkC8 u8[5] 158\nunkCD u8 15D\nunkCE u8 15E\nunkCF u8 15F\nunkD0 u8 160\nunkD1 u8 161", "_ZN6MSoundC4EP7JKRHeapS1_jPhS2_j\n_ZN6MSound9getMSoundEv\n_ZN6MSound9initSoundEv\n_ZN6MSound8mainLoopEv\n_ZN6MSound9exitStageEv\n_ZN6MSound10enterStageE13MS_SCENE_WAVEhh\n_ZN6MSound8loadWaveE13MS_SCENE_WAVE\n_ZN6MSound15cleanUpAramWaveEh\n_ZN6MSound15checkWaveOnAramE13MS_SCENE_WAVE\n_ZN6MSound16checkSeqOnMemoryEj\n_ZN6MSound12stopAllSoundEv\n_ZN6MSound15fadeOutAllSoundEj\n_ZN6MSound19stopAllSeInCategoryEhj\n_ZN6MSound20setCategoryAllVolumeEhfjh\n_ZN6MSound15setCategoryVOLsEtf\n_ZN6MSound22setCategoryVOLsDefaultEt\n_ZN6MSound7pauseOnEb\n_ZN6MSound8pauseOffEh\n_ZN6MSound10talkModeInEb\n_ZN6MSound11talkModeOutEv\n_ZN6MSound10demoModeInEtb\n_ZN6MSound11demoModeOutEb\n_ZN6MSound13setPlayerInfoEP3VecS1_PA4_fb\n_ZN6MSound13setCameraInfoEP3VecS1_PA4_fj\n_ZN6MSound17getDistFromCameraEP3Vec\n_ZN6MSound20getDistPowFromCameraERK3Vec\n_ZN6MSound18cameraLooksAtMarioEv\n_ZN6MSound13startSoundSetEjPK3Vecjfjjh\n_ZN6MSound16startSoundSetGrpEjPK3Vecjfjjh\n_ZN6MSound22startSoundActorSpecialEjPK3VecffjPP8JAISoundjh\n_ZN6MSound10startBeeSeEP3Vecj\n_ZN6MSound15startMarioVoiceEjsh\n_ZN6MSound14stopMarioVoiceEjh\n_ZN6MSound15getMarioVoiceIDEh\n_ZN6MSound22checkMarioVoicePlayingEh\n_ZN6MSound9playTimerEj\n_ZN6MSound25requestShineAppearFanfareEv\n_ZN6MSound12getWallSoundEjf\n_ZN6MSound11getBstPitchEj\n_ZN6MSound12getBstSwitchEj\n_ZN6MSound9getSwitchEjjj\n_ZN6MSound9gateCheckEj\n_ZN6MSound13resetAudioAllEt", "");

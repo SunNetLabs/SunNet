@@ -27,6 +27,7 @@ public static unsafe class JALCalcGlobals
     public static float cPlusPSlope { get => *(float*)GameClass.StaticField(L_.Function(1)); set => *(float*)GameClass.StaticField(L_.Function(1)) = value; }
 }
 /// <summary>The functions of the game that no class has.</summary>
+[global::SunNet.Engine.GameFunctions("getDist\t_ZN7JALCalc7getDistEP3VecS1_\ts\t5\t4,4\t\t\ngetDistPow\t_ZN7JALCalc10getDistPowEP3VecS1_\ts\t5\t4,4\t\t\ngetParamByExp\t_ZN7JALCalc13getParamByExpEffffffNS_9CurveSignE\ts\t5\t5,5,5,5,5,5,1069\t\t\ngetParamByExp_0_1\t_ZN7JALCalc17getParamByExp_0_1EffffNS_9CurveSignE\ts\t5\t5,5,5,5,1069\t\t\ngetRandom\t_ZN7JALCalc9getRandomEfff\ts\t5\t5,5,5\t\t\ngetRandom_0_1\t_ZN7JALCalc13getRandom_0_1Ev\ts\t5\t\t\t\ngetRandom_Sign\t_ZN7JALCalc14getRandom_SignEv\ts\t7\t\t\t\ngetRint\t_ZN7JALCalc7getRintEf\ts\t5\t5\t\t\nlinearTransform\t_ZN7JALCalc15linearTransformEfffffb\ts\t5\t5,5,5,5,5,3\t\t1: JALCalc.getParamByExp\npow2\t_ZN7JALCalc4pow2Ef\ts\t5\t5\t\t")]
 public static unsafe class JALCalcFunctions
 {
     private static readonly ClassLayout L_ = new("", "", 0, "", "_ZN7JALCalc7getDistEP3VecS1_\n_ZN7JALCalc10getDistPowEP3VecS1_\n_ZN7JALCalc13getParamByExpEffffffNS_9CurveSignE\n_ZN7JALCalc17getParamByExp_0_1EffffNS_9CurveSignE\n_ZN7JALCalc9getRandomEfff\n_ZN7JALCalc13getRandom_0_1Ev\n_ZN7JALCalc14getRandom_SignEv\n_ZN7JALCalc7getRintEf\n_ZN7JALCalc15linearTransformEfffffb\n_ZN7JALCalc4pow2Ef", "");

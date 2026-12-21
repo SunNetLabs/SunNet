@@ -8,6 +8,7 @@ using System.Runtime.InteropServices;
 namespace SunNet.Engine;
 
 /// <summary>TIceBlock, 416 bytes. It derives from TMapObjBase.</summary>
+[global::SunNet.Engine.GameFunctions("calc\t_ZN9TIceBlock4calcEv\t\t0\t\t\t\ncontrol\t_ZN9TIceBlock7controlEv\t\t0\t\t\t\ngetSDLModelFlag\t_ZNK9TIceBlock15getSDLModelFlagEv\t\t18\t\t\t\ninitMapObj\t_ZN9TIceBlock10initMapObjEv\t\t0\t\t\t\ntouchWater\t_ZN9TIceBlock10touchWaterEP9THitActor\t\t18\t218\t\t")]
 public unsafe partial class TIceBlock : global::SunNet.Engine.TMapObjBase, IGameClass<global::SunNet.Engine.TIceBlock>
 {
     private static readonly ClassLayout L_ = new("TIceBlock", "9TIceBlock", 416, "", "_ZN9TIceBlock14mAutoMeltScaleE\n_ZN9TIceBlock14mMeltSpeedAutoE\n_ZN9TIceBlock15mMeltSpeedWaterE", "");
@@ -26,6 +27,7 @@ public unsafe partial class TIceBlock : global::SunNet.Engine.TMapObjBase, IGame
     public static float mMeltSpeedWater { get => *(float*)GameClass.StaticField(L_.Function(2)); set => *(float*)GameClass.StaticField(L_.Function(2)) = value; }
 }
 /// <summary>TIdxGroupObj, 56 bytes. It derives from JDrama::TViewObjPtrListT&lt;THitActor, JDrama::TViewObj&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("loadSuper\t_ZN12TIdxGroupObj9loadSuperER20JSUMemoryInputStream\t\t0\t200\t\t")]
 public unsafe partial class TIdxGroupObj : global::SunNet.Engine.JDrama.TViewObjPtrListT_THitActor_TViewObj, IGameClass<global::SunNet.Engine.TIdxGroupObj>
 {
     private static readonly ClassLayout L_ = new("TIdxGroupObj", "12TIdxGroupObj", 56, "unk20 u32 30", "", "");
@@ -40,6 +42,7 @@ public unsafe partial class TIdxGroupObj : global::SunNet.Engine.JDrama.TViewObj
     public uint unk20 { get => *(uint*)Field(L_.Offset(0)); set => *(uint*)Field(L_.Offset(0)) = value; }
 }
 /// <summary>TIgaiga, 640 bytes. It derives from TRollEnemy.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN7TIgaigaC4EPKc\t\t0\t1\t\t1: TIgaigaManager.createEnemyInstance\nbehaveToWater\t_ZN7TIgaiga13behaveToWaterEP9THitActor\t\t0\t218\t\t\nbound\t_ZN7TIgaiga5boundEv\t\t0\t\t\t\nboundSE\t_ZN7TIgaiga7boundSEEv\t\t0\t\t\t\ncalcRootMatrix\t_ZN7TIgaiga14calcRootMatrixEv\t\t0\t\t\t\ngetBasNameTable\t_ZNK7TIgaiga15getBasNameTableEv\t\t29\t\t\t\ninit\t_ZN7TIgaiga4initEP12TLiveManager\t\t0\t342\t\t\nisHitValid\t_ZN7TIgaiga10isHitValidEj\t\t3\t18\t\t\nisReachedToGoalXZ\t_ZN7TIgaiga17isReachedToGoalXZEv\t\t3\t\t\t\nisRolling\t_ZN7TIgaiga9isRollingEv\t\t3\t\t\t\nkill\t_ZN7TIgaiga4killEv\t\t0\t\t\t3: TIgaiga.moveObject, TRollEnemy.isCollidMove, TRollEnemy.walkBehavior\nmoveObject\t_ZN7TIgaiga10moveObjectEv\t\t0\t\t\t\nperform\t_ZN7TIgaiga7performEjPN6JDrama9TGraphicsE\t\t0\t18,19\t\t\nreset\t_ZN7TIgaiga5resetEv\t\t0\t\t\t\nrollMove\t_ZN7TIgaiga8rollMoveEv\t\t0\t\t\t\nrollSE\t_ZN7TIgaiga6rollSEEv\t\t0\t\t\t1: TRollEnemy.walkBehavior\nsetDeadAnm\t_ZN7TIgaiga10setDeadAnmEv\t\t0\t\t\t\nsetMActorAndKeeper\t_ZN7TIgaiga18setMActorAndKeeperEv\t\t0\t\t\t\nsetMeltAnm\t_ZN7TIgaiga10setMeltAnmEv\t\t0\t\t\t\nsetWalkAnm\t_ZN7TIgaiga10setWalkAnmEv\t\t0\t\t\t1: TNerveIgaigaRollOnGraph.execute\nshoot\t_ZN7TIgaiga5shootERN9JGeometry5TVec3IfEE\t\t0\t268\t\t\nwalkBehavior\t_ZN7TIgaiga12walkBehaviorEif\t\t0\t7,5\t\t\nwaterExplosion\t_ZN7TIgaiga14waterExplosionEv\t\t0\t\t\t")]
 public unsafe partial class TIgaiga : global::SunNet.Engine.TRollEnemy, IGameClass<global::SunNet.Engine.TIgaiga>
 {
     private static readonly ClassLayout L_ = new("TIgaiga", "7TIgaiga", 640, "unk1B4 s32 244\nunk1B8 s32 248\nunk1BC u8 24C\nunk1C0 JGeometry::TVec3<float> 250\nunk1CC f32 25C\nunk1D0 u32 260\nunk1D4 u8[4] 264\nmShootVelocity JGeometry::TVec3<float> 268\nunk1E4 f32 274\nunk1E8 s32 278", "_ZN7TIgaigaC4EPKc\n_ZN7TIgaiga14mReachNodeDistE\n_ZN7TIgaiga11mTrembleAccE\n_ZN7TIgaiga11mTrembleBrkE\n_ZN7TIgaiga11mTremblePowE\n_ZN7TIgaiga5shootERN9JGeometry5TVec3IfEE\n_ZN7TIgaiga8rollMoveEv\n_ZN7TIgaiga14waterExplosionEv", "");
@@ -86,6 +89,7 @@ public unsafe partial class TIgaiga : global::SunNet.Engine.TRollEnemy, IGameCla
     public void waterExplosion() { { ((delegate* unmanaged<nint, void>)L_.Function(7))(Check()); } }
 }
 /// <summary>TIgaigaManager, 176 bytes. It derives from TSmallEnemyManager.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN14TIgaigaManagerC4EPKc\t\t0\t1\t\t\ncreateEnemyInstance\t_ZN14TIgaigaManager19createEnemyInstanceEv\t\t345\t\t\t\ncreateModelData\t_ZN14TIgaigaManager15createModelDataEv\t\t0\t\t\t\ninitSetEnemies\t_ZN14TIgaigaManager14initSetEnemiesEv\t\t0\t\t\t\nload\t_ZN14TIgaigaManager4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nperform\t_ZN14TIgaigaManager7performEjPN6JDrama9TGraphicsE\t\t0\t18,19\t\t\nrequestPolluteModel\t_ZN14TIgaigaManager19requestPolluteModelERN9JGeometry5TVec3IfEES3_\t\t0\t268,268\t\t")]
 public unsafe partial class TIgaigaManager : global::SunNet.Engine.TSmallEnemyManager, IGameClass<global::SunNet.Engine.TIgaigaManager>
 {
     private static readonly ClassLayout L_ = new("TIgaigaManager", "14TIgaigaManager", 176, "unk60 * 98\nunk64 u32 A0\nunk68 * A8", "_ZN14TIgaigaManagerC4EPKc\n_ZN14TIgaigaManager19requestPolluteModelERN9JGeometry5TVec3IfEES3_", "");
@@ -106,6 +110,7 @@ public unsafe partial class TIgaigaManager : global::SunNet.Engine.TSmallEnemyMa
     public void requestPolluteModel(ref Vector3 a1, ref Vector3 a2) { fixed (Vector3* a1_ = &a1) fixed (Vector3* a2_ = &a2) { ((delegate* unmanaged<nint, nint, nint, void>)L_.Function(1))(Check(), (nint)a1_, (nint)a2_); } }
 }
 /// <summary>TIgaigaPolluteModel, 112 bytes. It derives from TEnemyPolluteModel.</summary>
+[global::SunNet.Engine.GameFunctions("setAnm\t_ZN19TIgaigaPolluteModel6setAnmEv\t\t0\t\t\t")]
 public unsafe partial class TIgaigaPolluteModel : global::SunNet.Engine.TEnemyPolluteModel, IGameClass<global::SunNet.Engine.TIgaigaPolluteModel>
 {
     private static readonly ClassLayout L_ = new("TIgaigaPolluteModel", "19TIgaigaPolluteModel", 112, "", "", "");
@@ -118,6 +123,7 @@ public unsafe partial class TIgaigaPolluteModel : global::SunNet.Engine.TEnemyPo
     public TIgaigaPolluteModel() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>TIgaigaPolluteModelManager, 40 bytes. It derives from TEnemyPolluteModelManager.</summary>
+[global::SunNet.Engine.GameFunctions("init\t_ZN26TIgaigaPolluteModelManager4initEP10TLiveActor\t\t0\t15\t\t")]
 public unsafe partial class TIgaigaPolluteModelManager : global::SunNet.Engine.TEnemyPolluteModelManager, IGameClass<global::SunNet.Engine.TIgaigaPolluteModelManager>
 {
     private static readonly ClassLayout L_ = new("TIgaigaPolluteModelManager", "26TIgaigaPolluteModelManager", 40, "", "", "");
@@ -130,6 +136,7 @@ public unsafe partial class TIgaigaPolluteModelManager : global::SunNet.Engine.T
     public TIgaigaPolluteModelManager() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>TIndirectLightWithDBSet, 56 bytes. It derives from TLightWithDBSet.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN23TIndirectLightWithDBSetC4Ev\t\t0\t\t\t1: TLightWithDBSetManager.TLightWithDBSetManager\nmakeDrawBuffer\t_ZN23TIndirectLightWithDBSet14makeDrawBufferEv\t\t0\t\t\t")]
 public unsafe partial class TIndirectLightWithDBSet : global::SunNet.Engine.TLightWithDBSet, IGameClass<global::SunNet.Engine.TIndirectLightWithDBSet>
 {
     private static readonly ClassLayout L_ = new("TIndirectLightWithDBSet", "23TIndirectLightWithDBSet", 56, "", "_ZN23TIndirectLightWithDBSetC4Ev", "");
@@ -142,6 +149,7 @@ public unsafe partial class TIndirectLightWithDBSet : global::SunNet.Engine.TLig
     public TIndirectLightWithDBSet() : base(default(GamePointer)) { { { ((delegate* unmanaged<nint, void>)L_.Function(0))(Allocate()); } } Made(); }
 }
 /// <summary>TItem, 456 bytes. It derives from TMapObjGeneral.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN5TItemC4EPKc\t\t0\t1\t\t5: TCoin.TCoin, TCoinBlue.TCoinBlue, TCoinEmpty.TCoinEmpty\nappear\t_ZN5TItem6appearEv\t\t0\t\t\t4: TCoin.appearWithoutSound, TItem.taken, TShine.appearSimple\nappeared\t_ZN5TItem8appearedEv\t\t0\t\t\t\nappearing\t_ZN5TItem9appearingEv\t\t0\t\t\t\ncalc\t_ZN5TItem4calcEv\t\t0\t\t\t\ncalcRootMatrix\t_ZN5TItem14calcRootMatrixEv\t\t0\t\t\t1: TItem.calc\ninitMapObj\t_ZN5TItem10initMapObjEv\t\t0\t\t\t3: TCoin.initMapObj, TItemNozzle.initMapObj, TShine.initMapObj\nkillByTimer\t_ZN5TItem11killByTimerEi\t\t0\t7\t\t\nload\t_ZN5TItem4loadER20JSUMemoryInputStream\t\t0\t200\t\t2: TCoinBlue.load, TFlowerCoin.load\nperform\t_ZN5TItem7performEjPN6JDrama9TGraphicsE\t\t0\t18,19\t\t\nreceiveMessage\t_ZN5TItem14receiveMessageEP9THitActorj\t\t7\t218,18\t\t1: TItemNozzle.receiveMessage\ntaken\t_ZN5TItem5takenEP9THitActor\t\t0\t218\t\t\ntouchPlayer\t_ZN5TItem11touchPlayerEP9THitActor\t\t0\t218\t\t")]
 public unsafe partial class TItem : global::SunNet.Engine.TMapObjGeneral, IGameClass<global::SunNet.Engine.TItem>
 {
     private static readonly ClassLayout L_ = new("TItem", "5TItem", 456, "mContainer * 1B8\nunk14C u32 1C0\nunk150 u32 1C4", "_ZN5TItemC4EPKc\n_ZN5TItem19mAppearedScaleSpeedE", "_ZN5TItem11killByTimerEi\n_ZN5TItem5takenEP9THitActor");
@@ -169,6 +177,7 @@ public unsafe partial class TItem : global::SunNet.Engine.TMapObjGeneral, IGameC
     [UnmanagedCallersOnly] private static void taken_564(nint self_, nint a1) { try { Called<global::SunNet.Engine.TItem>(self_).taken(At<global::SunNet.Engine.THitActor>(a1)); } catch (Exception e_) { Failed(self_, "taken", e_); } }
 }
 /// <summary>TItemManager, 160 bytes. It derives from TMapObjBaseManager.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN12TItemManagerC4EPKc\t\t0\t1\t\t\nhasMapCollision\t_ZNK12TItemManager15hasMapCollisionEv\t\t7\t\t\t\nload\t_ZN12TItemManager4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nloadAfter\t_ZN12TItemManager9loadAfterEv\t\t0\t\t\t\nmakeShineAppearWithDemo\t_ZN12TItemManager23makeShineAppearWithDemoEPKcS1_fff\t\t443\t1,1,5,5,5\t\t\nmakeShineAppearWithDemoOffset\t_ZN12TItemManager29makeShineAppearWithDemoOffsetEPKcS1_fff\t\t443\t1,1,5,5,5\t\t\nmakeShineAppearWithTime\t_ZN12TItemManager23makeShineAppearWithTimeEPKcifffiii\t\t443\t1,7,5,5,5,7,7,7\t\t\nmakeShineAppearWithTimeOffset\t_ZN12TItemManager29makeShineAppearWithTimeOffsetEPKcifffiii\t\t443\t1,7,5,5,5,7,7,7\t\t\nnewAndRegisterCoin\t_ZN12TItemManager18newAndRegisterCoinEj\ts\t444\t18\t\t\nnewAndRegisterCoinReal\t_ZN12TItemManager22newAndRegisterCoinRealEv\t\t444\t\t\t\nperform\t_ZN12TItemManager7performEjPN6JDrama9TGraphicsE\t\t0\t18,19\t\t\nresetNozzleBoxesModel\t_ZN12TItemManager21resetNozzleBoxesModelEi\t\t0\t7\t\t")]
 public unsafe partial class TItemManager : global::SunNet.Engine.TMapObjBaseManager, IGameClass<global::SunNet.Engine.TItemManager>
 {
     private static readonly ClassLayout L_ = new("TItemManager", "12TItemManager", 160, "unk40 JGeometry::TMatrix34<JGeometry::SMatrix34C<float>_> 60\nunk70 f32 90\nunk74 f32 94\nunk78 * 98", "_ZN12TItemManagerC4EPKc\n_ZN12TItemManager22newAndRegisterCoinRealEv\n_ZN12TItemManager18newAndRegisterCoinEj\n_ZN12TItemManager29makeShineAppearWithDemoOffsetEPKcS1_fff\n_ZN12TItemManager23makeShineAppearWithDemoEPKcS1_fff\n_ZN12TItemManager29makeShineAppearWithTimeOffsetEPKcifffiii\n_ZN12TItemManager23makeShineAppearWithTimeEPKcifffiii\n_ZN12TItemManager21resetNozzleBoxesModelEi", "");
@@ -203,6 +212,7 @@ public unsafe partial class TItemManager : global::SunNet.Engine.TMapObjBaseMana
     public void resetNozzleBoxesModel(int a1) { { ((delegate* unmanaged<nint, int, void>)L_.Function(7))(Check(), a1); } }
 }
 /// <summary>TItemNozzle, 456 bytes. It derives from TItem.</summary>
+[global::SunNet.Engine.GameFunctions("appearing\t_ZN11TItemNozzle9appearingEv\t\t0\t\t\t\ncalcRootMatrix\t_ZN11TItemNozzle14calcRootMatrixEv\t\t0\t\t\t\ncontrol\t_ZN11TItemNozzle7controlEv\t\t0\t\t\t\ninitMapObj\t_ZN11TItemNozzle10initMapObjEv\t\t0\t\t\t\nload\t_ZN11TItemNozzle4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nput\t_ZN11TItemNozzle3putEv\t\t0\t\t\t\nreceiveMessage\t_ZN11TItemNozzle14receiveMessageEP9THitActorj\t\t7\t218,18\t\t\ntouchPlayer\t_ZN11TItemNozzle11touchPlayerEP9THitActor\t\t0\t218\t\t")]
 public unsafe partial class TItemNozzle : global::SunNet.Engine.TItem, IGameClass<global::SunNet.Engine.TItemNozzle>
 {
     private static readonly ClassLayout L_ = new("TItemNozzle", "11TItemNozzle", 456, "", "", "");
@@ -215,6 +225,7 @@ public unsafe partial class TItemNozzle : global::SunNet.Engine.TItem, IGameClas
     public TItemNozzle() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>TItemSlotDrum, 544 bytes. It derives from TSlotDrum.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN13TItemSlotDrumC4EPKc\t\t0\t1\t\t\ncalcRootMatrix\t_ZN13TItemSlotDrum14calcRootMatrixEv\t\t0\t\t\t\ngenerateItem\t_ZN13TItemSlotDrum12generateItemEv\t\t0\t\t\t\ngetDrumResult\t_ZN13TItemSlotDrum13getDrumResultEi\t\t7\t7\t\t1: TItemSlotDrum.getSlotResult\ngetForcastResult\t_ZN13TItemSlotDrum16getForcastResultEi\t\t7\t7\t\t\ngetResultFromAng\t_ZN13TItemSlotDrum16getResultFromAngEf\t\t7\t5\t\t3: TItemSlotDrum.getDrumResult, TItemSlotDrum.getForcastResult, TItemSlotDrum.getSlotResult\ngetSlotResult\t_ZN13TItemSlotDrum13getSlotResultEv\t\t7\t\t\t\nloadAfter\t_ZN13TItemSlotDrum9loadAfterEv\t\t0\t\t\t\nmoveObject\t_ZN13TItemSlotDrum10moveObjectEv\t\t0\t\t\t\ntouchWater\t_ZN13TItemSlotDrum10touchWaterEP9THitActor\t\t18\t218\t\t")]
 public unsafe partial class TItemSlotDrum : global::SunNet.Engine.TSlotDrum, IGameClass<global::SunNet.Engine.TItemSlotDrum>
 {
     private static readonly ClassLayout L_ = new("TItemSlotDrum", "13TItemSlotDrum", 544, "unk198 s32 208\nunk19C bool[3] 20C\nunk19F bool[3] 20F\nunk1A2 bool 212\nunk1A4 s32 214\nunk1A8 f32 218", "_ZN13TItemSlotDrumC4EPKc\n_ZN13TItemSlotDrum16getResultFromAngEf\n_ZN13TItemSlotDrum16getForcastResultEi\n_ZN13TItemSlotDrum13getDrumResultEi\n_ZN13TItemSlotDrum13getSlotResultEv\n_ZN13TItemSlotDrum12generateItemEv", "");

@@ -14,6 +14,10 @@ internal struct Die
     public unsafe byte* Symbol;
     public long Type;
     public long Specification;
+
+    /// <summary>The function this is a copy of.</summary>
+    public long Origin;
+    public bool HasCode;
     public int Size;
     public int Encoding;
     public int Location;

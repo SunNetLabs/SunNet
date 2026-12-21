@@ -18,6 +18,7 @@ public enum DSPBUF_EVENTS : uint
     DSPBUF_EVENTS_UNK2 = 2,
 }
 /// <summary>The functions of the game that no class has.</summary>
+[global::SunNet.Engine.GameFunctions("finishDSPFrame\t_ZN8JASystem6DSPBuf14finishDSPFrameEv\ts\t0\t\t\t1: JASystem.DSPBuf.process\nmixDSP\t_ZN8JASystem6DSPBuf6mixDSPEi\ts\t9\t7\t\t\nprocess\t_ZN8JASystem6DSPBuf7processENS0_13DSPBUF_EVENTSE\ts\t9\t1073\t\t\nupdateDSP\t_ZN8JASystem6DSPBuf9updateDSPEv\ts\t0\t\t\t1: JASystem.DSPBuf.process")]
 public static unsafe class JASystemDSPBufFunctions
 {
     private static readonly ClassLayout L_ = new("", "", 0, "", "_ZN8JASystem6DSPBuf14finishDSPFrameEv\n_ZN8JASystem6DSPBuf6mixDSPEi\n_ZN8JASystem6DSPBuf7processENS0_13DSPBUF_EVENTSE\n_ZN8JASystem6DSPBuf9updateDSPEv", "");

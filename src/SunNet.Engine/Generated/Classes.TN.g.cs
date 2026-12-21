@@ -8,6 +8,7 @@ using System.Runtime.InteropServices;
 namespace SunNet.Engine;
 
 /// <summary>TNPCManager, 168 bytes. It derives from TEnemyManager.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN11TNPCManagerC4EPKc\t\t0\t1\t\t\nchangeTextureToPollution_\t_ZN11TNPCManager25changeTextureToPollution_EP12J3DModelData\t\t0\t51\t\t1: TNPCManager.makePartsModelData_\nclipEnemies\t_ZN11TNPCManager11clipEnemiesEPN6JDrama9TGraphicsE\t\t0\t19\t\t\ngetBmt_\t_ZN11TNPCManager7getBmt_Eb\t\t123\t3\t\t\ngetPartsSDLModelData\t_ZNK11TNPCManager20getPartsSDLModelDataEPKc\t\t338\t1\t\t\nload\t_ZN11TNPCManager4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nmakeCommonPartsModelDataKeeper_\t_ZN11TNPCManager31makeCommonPartsModelDataKeeper_EjPKcPP16TModelDataKeeper\t\t0\t18,1,29\t\t4: TMareMBaseManager.TMareMBaseManager, TMareWBaseManager.TMareWBaseManager, TMonteMBaseManager.TMonteMBaseManager\nmakeOriginalPartsModelDataKeeper_\t_ZN11TNPCManager33makeOriginalPartsModelDataKeeper_Ejj\t\t0\t18,18\t\t14: TKinojiiManager.load, TKinopioManager.load, TMareMAManager.load\nmakePartsModelData_\t_ZN11TNPCManager19makePartsModelData_EjjP16TModelDataKeeper\t\t0\t18,18,500\t\t\nperform\t_ZN11TNPCManager7performEjPN6JDrama9TGraphicsE\t\t0\t18,19\t\t")]
 public unsafe partial class TNPCManager : global::SunNet.Engine.TEnemyManager, IGameClass<global::SunNet.Engine.TNPCManager>
 {
     private static readonly ClassLayout L_ = new("TNPCManager", "11TNPCManager", 168, "unk54 f32 88\nunk58 * 90\nunk5C * 98\nunk60 * A0", "_ZN11TNPCManagerC4EPKc\n_ZN11TNPCManager19makePartsModelData_EjjP16TModelDataKeeper\n_ZN11TNPCManager31makeCommonPartsModelDataKeeper_EjPKcPP16TModelDataKeeper\n_ZN11TNPCManager33makeOriginalPartsModelDataKeeper_Ejj\n_ZN11TNPCManager25changeTextureToPollution_EP12J3DModelData\n_ZNK11TNPCManager20getPartsSDLModelDataEPKc", "_ZN11TNPCManager7getBmt_Eb");
@@ -42,6 +43,7 @@ public unsafe partial class TNPCManager : global::SunNet.Engine.TEnemyManager, I
     public global::SunNet.Engine.SDLModelData getPartsSDLModelData(CString a1) { { return At<global::SunNet.Engine.SDLModelData>(((delegate* unmanaged<nint, nint, nint>)L_.Function(5))(Check(), a1.Address)); } }
 }
 /// <summary>TNameIndParCallback, 16 bytes. It derives from JPACallBackBase2&lt;JPABaseEmitter*, JPABaseParticle*&gt;.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN19TNameIndParCallbackC4EP9TNameKuri\t\t0\t501\t\t3: TDiffusionNameKuriManager.createEnemyInstance, TNameKuri.TNameKuri, TNameKuriManager.createEnemyInstance\ndraw\t_ZN19TNameIndParCallback4drawEP14JPABaseEmitterP15JPABaseParticle\t\t0\t270,266\t\t\nexecute\t_ZN19TNameIndParCallback7executeEP14JPABaseEmitterP15JPABaseParticle\t\t0\t270,266\t\t")]
 public unsafe partial class TNameIndParCallback : global::SunNet.Engine.JPACallBackBase2_JPABaseEmitterPtr_JPABaseParticlePtr, IGameClass<global::SunNet.Engine.TNameIndParCallback>
 {
     private static readonly ClassLayout L_ = new("TNameIndParCallback", "19TNameIndParCallback", 16, "mOwner * 8", "_ZN19TNameIndParCallbackC4EP9TNameKuri", "");
@@ -56,6 +58,7 @@ public unsafe partial class TNameIndParCallback : global::SunNet.Engine.JPACallB
     public global::SunNet.Engine.TNameKuri mOwner { get => At<global::SunNet.Engine.TNameKuri>(*(nint*)Field(L_.Offset(0))); set => *(nint*)Field(L_.Offset(0)) = To(value); }
 }
 /// <summary>TNameKuri, 624 bytes. It derives from TWalkerEnemy.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN9TNameKuriC4EPKc\t\t0\t1\t\t2: TDiffusionNameKuriManager.createEnemyInstance, TNameKuriManager.createEnemyInstance\nattackToMario\t_ZN9TNameKuri13attackToMarioEv\t\t0\t\t\t\nbehaveToFindMario\t_ZN9TNameKuri17behaveToFindMarioEv\t\t0\t\t\t\nbehaveToWater\t_ZN9TNameKuri13behaveToWaterEP9THitActor\t\t0\t218\t\t\ncalcRootMatrix\t_ZN9TNameKuri14calcRootMatrixEv\t\t0\t\t\t\ncanJumpAttack\t_ZNK9TNameKuri13canJumpAttackEv\t\t3\t\t\t\nendHitWaterJump\t_ZN9TNameKuri15endHitWaterJumpEv\t\t0\t\t\t\ngetBasNameTable\t_ZNK9TNameKuri15getBasNameTableEv\t\t29\t\t\t\ngetGravityY\t_ZNK9TNameKuri11getGravityYEv\t\t5\t\t\t1: TNerveNameKuriJumpAttack.execute\ninit\t_ZN9TNameKuri4initEP12TLiveManager\t\t0\t342\t\t\nisAttackJump\t_ZNK9TNameKuri12isAttackJumpEv\t\t3\t\t\t1: TNameIndParCallback.execute\nisCollidMove\t_ZN9TNameKuri12isCollidMoveEP9THitActor\t\t3\t218\t\t\nisHitValid\t_ZN9TNameKuri10isHitValidEj\t\t3\t18\t\t\nisHitWaterJump\t_ZNK9TNameKuri14isHitWaterJumpEv\t\t3\t\t\t\nmoveObject\t_ZN9TNameKuri10moveObjectEv\t\t0\t\t\t\nperform\t_ZN9TNameKuri7performEjPN6JDrama9TGraphicsE\t\t0\t18,19\t\t\nreset\t_ZN9TNameKuri5resetEv\t\t0\t\t\t\nsetAfterDeadEffect\t_ZN9TNameKuri18setAfterDeadEffectEv\t\t0\t\t\t\nsetBckAnm\t_ZN9TNameKuri9setBckAnmEi\t\t0\t7\t\t8: TNameKuri.setDeadAnm, TNameKuri.setGenerateAnm, TNameKuri.setMeltAnm\nsetBehavior\t_ZN9TNameKuri11setBehaviorEv\t\t0\t\t\t\nsetDeadAnm\t_ZN9TNameKuri10setDeadAnmEv\t\t0\t\t\t\nsetGenerateAnm\t_ZN9TNameKuri14setGenerateAnmEv\t\t0\t\t\t\nsetMActorAndKeeper\t_ZN9TNameKuri18setMActorAndKeeperEv\t\t0\t\t\t\nsetMeltAnm\t_ZN9TNameKuri10setMeltAnmEv\t\t0\t\t\t\nsetWaitAnm\t_ZN9TNameKuri10setWaitAnmEv\t\t0\t\t\t\nsetWalkAnm\t_ZN9TNameKuri10setWalkAnmEv\t\t0\t\t\t")]
 public unsafe partial class TNameKuri : global::SunNet.Engine.TWalkerEnemy, IGameClass<global::SunNet.Engine.TNameKuri>
 {
     private static readonly ClassLayout L_ = new("TNameKuri", "9TNameKuri", 624, "unk194 s32 220\nunk198 u8 224\nunk19C TNameIndParCallback 228\nunk1A4 * 238\nunk1A8 bool 240\nunk1AC f32 244\nunk1B0 f32 248\nunk1B4 f32 24C\nunk1B8 f32 250\nunk1BC _GXColorS10 254\nunk1C4 _GXColorS10 25C\nunk1CC * 268", "_ZN9TNameKuriC4EPKc\n_ZNK9TNameKuri12isAttackJumpEv\n_ZNK9TNameKuri14isHitWaterJumpEv\n_ZNK9TNameKuri13canJumpAttackEv", "");
@@ -98,6 +101,7 @@ public unsafe partial class TNameKuri : global::SunNet.Engine.TWalkerEnemy, IGam
     public bool canJumpAttack() { { return ((delegate* unmanaged<nint, byte>)L_.Function(3))(Check()) != 0; } }
 }
 /// <summary>TNameKuriLauncher, 480 bytes. It derives from TLauncher.</summary>
+[global::SunNet.Engine.GameFunctions("stateLaunch\t_ZN17TNameKuriLauncher11stateLaunchEv\t\t0\t\t\t")]
 public unsafe partial class TNameKuriLauncher : global::SunNet.Engine.TLauncher, IGameClass<global::SunNet.Engine.TNameKuriLauncher>
 {
     private static readonly ClassLayout L_ = new("TNameKuriLauncher", "17TNameKuriLauncher", 480, "", "", "");
@@ -122,6 +126,7 @@ public unsafe partial class TNameKuriLauncherManager : global::SunNet.Engine.TLa
     public TNameKuriLauncherManager() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>TNameKuriManager, 152 bytes. It derives from TSmallEnemyManager.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN16TNameKuriManagerC4EPKc\t\t0\t1\t\t\ncreateEnemyInstance\t_ZN16TNameKuriManager19createEnemyInstanceEv\t\t390\t\t\t\ncreateModelData\t_ZN16TNameKuriManager15createModelDataEv\t\t0\t\t\t\ninitSetEnemies\t_ZN16TNameKuriManager14initSetEnemiesEv\t\t0\t\t\t\nload\t_ZN16TNameKuriManager4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nloadAfter\t_ZN16TNameKuriManager9loadAfterEv\t\t0\t\t\t\nperform\t_ZN16TNameKuriManager7performEjPN6JDrama9TGraphicsE\t\t0\t18,19\t\t")]
 public unsafe partial class TNameKuriManager : global::SunNet.Engine.TSmallEnemyManager, IGameClass<global::SunNet.Engine.TNameKuriManager>
 {
     private static readonly ClassLayout L_ = new("TNameKuriManager", "16TNameKuriManager", 152, "unk60 s32 94", "_ZN16TNameKuriManagerC4EPKc\n_ZN16TNameKuriManager15mExplosionSpeedE\n_ZN16TNameKuriManager18mStopMinScaleFrameE", "");
@@ -140,6 +145,7 @@ public unsafe partial class TNameKuriManager : global::SunNet.Engine.TSmallEnemy
     public static int mStopMinScaleFrame { get => *(int*)GameClass.StaticField(L_.Function(2)); set => *(int*)GameClass.StaticField(L_.Function(2)) = value; }
 }
 /// <summary>TNameKuriSaveLoadParams, 2080 bytes. It derives from TWalkerEnemyParams.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN23TNameKuriSaveLoadParamsC4EPKc\t\t0\t1\t\t")]
 public unsafe partial class TNameKuriSaveLoadParams : global::SunNet.Engine.TWalkerEnemyParams, IGameClass<global::SunNet.Engine.TNameKuriSaveLoadParams>
 {
     private static readonly ClassLayout L_ = new("TNameKuriSaveLoadParams", "23TNameKuriSaveLoadParams", 2080, "mSLAliveTime TParamRT<int> 640\nmSLLandHeight TParamRT<float> 668\nmSLJumpAttackGravity TParamRT<float> 690\nmSLJumpAttackSp TParamRT<float> 6B8\nmSLJumpAttackTurnSp TParamRT<float> 6E0\nmSLJumpPrepareFrame TParamRT<int> 708\nmSLJumpMaxFrame TParamRT<float> 730\nmSLJumpMaxAngle TParamRT<float> 758\nmSLJumpMaxScale TParamRT<float> 780\nmSLColorChangeRate TParamRT<int> 7A8\nmSLJumpAttackRadius TParamRT<float> 7D0\nmSLJumpAttackAngle TParamRT<float> 7F8", "_ZN23TNameKuriSaveLoadParamsC4EPKc", "");
@@ -176,6 +182,7 @@ public unsafe partial class TNameKuriSaveLoadParams : global::SunNet.Engine.TWal
     public global::SunNet.Engine.TParamRT_f32 mSLJumpAttackAngle => At<global::SunNet.Engine.TParamRT_f32>((nint)Field(L_.Offset(11)));
 }
 /// <summary>TNameRefAryT&lt;TCameraMapTool, JDrama::TNameRef&gt;, 72 bytes. It derives from JDrama::TNameRef, JGadget::TVector&lt;TCameraMapTool, JGadget::TAllocator&lt;TCameraMapTool&gt; &gt;.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN12TNameRefAryTI14TCameraMapToolN6JDrama8TNameRefEEC4EPKc\t\t0\t1\t\t\ngetChildren\t_ZN12TNameRefAryTI14TCameraMapToolN6JDrama8TNameRefEE11getChildrenEv\t\t502\t\t\t1: TNameRefAryT<TCameraMapTool, JDrama.TNameRef>.load\nload\t_ZN12TNameRefAryTI14TCameraMapToolN6JDrama8TNameRefEE4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nloadAfter\t_ZN12TNameRefAryTI14TCameraMapToolN6JDrama8TNameRefEE9loadAfterEv\t\t0\t\t\t\nsearchF\t_ZN12TNameRefAryTI14TCameraMapToolN6JDrama8TNameRefEE7searchFEtPKc\t\t201\t26,1\t\t")]
 public unsafe partial class TNameRefAryT_TCameraMapTool_TNameRef : global::SunNet.Engine.JDrama.TNameRef, IGameClass<global::SunNet.Engine.TNameRefAryT_TCameraMapTool_TNameRef>
 {
     private static readonly ClassLayout L_ = new("TNameRefAryT<TCameraMapTool, JDrama::TNameRef>", "12TNameRefAryTI14TCameraMapToolN6JDrama8TNameRefEE", 72, "", "_ZN12TNameRefAryTI14TCameraMapToolN6JDrama8TNameRefEEC4EPKc\n_ZN12TNameRefAryTI14TCameraMapToolN6JDrama8TNameRefEE11getChildrenEv", "");
@@ -192,6 +199,7 @@ public unsafe partial class TNameRefAryT_TCameraMapTool_TNameRef : global::SunNe
     public global::SunNet.Engine.JGadget.TVector_TCameraMapTool_TAllocator_TCameraMapTool getChildren() { { return At<global::SunNet.Engine.JGadget.TVector_TCameraMapTool_TAllocator_TCameraMapTool>(((delegate* unmanaged<nint, nint>)L_.Function(1))(Check())); } }
 }
 /// <summary>TNameRefAryT&lt;TScenarioArchiveName, JDrama::TNameRef&gt;, 72 bytes. It derives from JDrama::TNameRef, JGadget::TVector&lt;TScenarioArchiveName, JGadget::TAllocator&lt;TScenarioArchiveName&gt; &gt;.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN12TNameRefAryTI20TScenarioArchiveNameN6JDrama8TNameRefEEC4EPKc\t\t0\t1\t\t\ngetChildren\t_ZN12TNameRefAryTI20TScenarioArchiveNameN6JDrama8TNameRefEE11getChildrenEv\t\t503\t\t\t1: TNameRefAryT<TScenarioArchiveName, JDrama.TNameRef>.load\nload\t_ZN12TNameRefAryTI20TScenarioArchiveNameN6JDrama8TNameRefEE4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nloadAfter\t_ZN12TNameRefAryTI20TScenarioArchiveNameN6JDrama8TNameRefEE9loadAfterEv\t\t0\t\t\t1: TNameRefPtrAryT<TNameRefAryT<TScenarioArchiveName, JDrama.TNameRef>, JDrama.TNameRef>.loadAfter\nsearchF\t_ZN12TNameRefAryTI20TScenarioArchiveNameN6JDrama8TNameRefEE7searchFEtPKc\t\t201\t26,1\t\t")]
 public unsafe partial class TNameRefAryT_TScenarioArchiveName_TNameRef : global::SunNet.Engine.JDrama.TNameRef, IGameClass<global::SunNet.Engine.TNameRefAryT_TScenarioArchiveName_TNameRef>
 {
     private static readonly ClassLayout L_ = new("TNameRefAryT<TScenarioArchiveName, JDrama::TNameRef>", "12TNameRefAryTI20TScenarioArchiveNameN6JDrama8TNameRefEE", 72, "", "_ZN12TNameRefAryTI20TScenarioArchiveNameN6JDrama8TNameRefEEC4EPKc\n_ZN12TNameRefAryTI20TScenarioArchiveNameN6JDrama8TNameRefEE11getChildrenEv", "");
@@ -208,6 +216,7 @@ public unsafe partial class TNameRefAryT_TScenarioArchiveName_TNameRef : global:
     public global::SunNet.Engine.JGadget.TVector_TScenarioArchiveName_TAllocator_TScenarioArchiveName getChildren() { { return At<global::SunNet.Engine.JGadget.TVector_TScenarioArchiveName_TAllocator_TScenarioArchiveName>(((delegate* unmanaged<nint, nint>)L_.Function(1))(Check())); } }
 }
 /// <summary>TNameRefAryT&lt;TStageEventInfo, JDrama::TNameRef&gt;, 72 bytes. It derives from JDrama::TNameRef, JGadget::TVector&lt;TStageEventInfo, JGadget::TAllocator&lt;TStageEventInfo&gt; &gt;.</summary>
+[global::SunNet.Engine.GameFunctions("load\t_ZN12TNameRefAryTI15TStageEventInfoN6JDrama8TNameRefEE4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nloadAfter\t_ZN12TNameRefAryTI15TStageEventInfoN6JDrama8TNameRefEE9loadAfterEv\t\t0\t\t\t\nsearchF\t_ZN12TNameRefAryTI15TStageEventInfoN6JDrama8TNameRefEE7searchFEtPKc\t\t201\t26,1\t\t")]
 public unsafe partial class TNameRefAryT_TStageEventInfo_TNameRef : global::SunNet.Engine.JDrama.TNameRef, IGameClass<global::SunNet.Engine.TNameRefAryT_TStageEventInfo_TNameRef>
 {
     private static readonly ClassLayout L_ = new("TNameRefAryT<TStageEventInfo, JDrama::TNameRef>", "12TNameRefAryTI15TStageEventInfoN6JDrama8TNameRefEE", 72, "", "", "");
@@ -222,6 +231,7 @@ public unsafe partial class TNameRefAryT_TStageEventInfo_TNameRef : global::SunN
     public global::SunNet.Engine.JGadget.TVector_TStageEventInfo_TAllocator_TStageEventInfo AsTVector_TStageEventInfo_TAllocator_TStageEventInfo => At<global::SunNet.Engine.JGadget.TVector_TStageEventInfo_TAllocator_TStageEventInfo>(Check() + L_.BaseOffset("JGadget::TVector<TStageEventInfo, JGadget::TAllocator<TStageEventInfo> >", 24));
 }
 /// <summary>TNameRefAryT&lt;TStagePositionInfo, JDrama::TNameRef&gt;, 72 bytes. It derives from JDrama::TNameRef, JGadget::TVector&lt;TStagePositionInfo, JGadget::TAllocator&lt;TStagePositionInfo&gt; &gt;.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN12TNameRefAryTI18TStagePositionInfoN6JDrama8TNameRefEEC4EPKc\t\t0\t1\t\t\ngetChildren\t_ZN12TNameRefAryTI18TStagePositionInfoN6JDrama8TNameRefEE11getChildrenEv\t\t504\t\t\t1: TNameRefAryT<TStagePositionInfo, JDrama.TNameRef>.load\nload\t_ZN12TNameRefAryTI18TStagePositionInfoN6JDrama8TNameRefEE4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nloadAfter\t_ZN12TNameRefAryTI18TStagePositionInfoN6JDrama8TNameRefEE9loadAfterEv\t\t0\t\t\t\nsearchF\t_ZN12TNameRefAryTI18TStagePositionInfoN6JDrama8TNameRefEE7searchFEtPKc\t\t201\t26,1\t\t")]
 public unsafe partial class TNameRefAryT_TStagePositionInfo_TNameRef : global::SunNet.Engine.JDrama.TNameRef, IGameClass<global::SunNet.Engine.TNameRefAryT_TStagePositionInfo_TNameRef>
 {
     private static readonly ClassLayout L_ = new("TNameRefAryT<TStagePositionInfo, JDrama::TNameRef>", "12TNameRefAryTI18TStagePositionInfoN6JDrama8TNameRefEE", 72, "", "_ZN12TNameRefAryTI18TStagePositionInfoN6JDrama8TNameRefEEC4EPKc\n_ZN12TNameRefAryTI18TStagePositionInfoN6JDrama8TNameRefEE11getChildrenEv", "");
@@ -238,6 +248,7 @@ public unsafe partial class TNameRefAryT_TStagePositionInfo_TNameRef : global::S
     public global::SunNet.Engine.JGadget.TVector_TStagePositionInfo_TAllocator_TStagePositionInfo getChildren() { { return At<global::SunNet.Engine.JGadget.TVector_TStagePositionInfo_TAllocator_TStagePositionInfo>(((delegate* unmanaged<nint, nint>)L_.Function(1))(Check())); } }
 }
 /// <summary>TNameRefPtrAryT&lt;TCubeGeneralInfo, JDrama::TNameRef&gt;, 72 bytes. It derives from JDrama::TNameRef, JGadget::TVector_pointer&lt;TCubeGeneralInfo*&gt;.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN15TNameRefPtrAryTI16TCubeGeneralInfoN6JDrama8TNameRefEEC4EPKc\t\t0\t1\t\t1: TCubeManagerBase.TCubeManagerBase\ngetChildren\t_ZN15TNameRefPtrAryTI16TCubeGeneralInfoN6JDrama8TNameRefEE11getChildrenEv\t\t505\t\t\t1: TCubeManagerBase.TCubeManagerBase\nload\t_ZN15TNameRefPtrAryTI16TCubeGeneralInfoN6JDrama8TNameRefEE4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nloadAfter\t_ZN15TNameRefPtrAryTI16TCubeGeneralInfoN6JDrama8TNameRefEE9loadAfterEv\t\t0\t\t\t\nsearchF\t_ZN15TNameRefPtrAryTI16TCubeGeneralInfoN6JDrama8TNameRefEE7searchFEtPKc\t\t201\t26,1\t\t")]
 public unsafe partial class TNameRefPtrAryT_TCubeGeneralInfo_TNameRef : global::SunNet.Engine.JDrama.TNameRef, IGameClass<global::SunNet.Engine.TNameRefPtrAryT_TCubeGeneralInfo_TNameRef>
 {
     private static readonly ClassLayout L_ = new("TNameRefPtrAryT<TCubeGeneralInfo, JDrama::TNameRef>", "15TNameRefPtrAryTI16TCubeGeneralInfoN6JDrama8TNameRefEE", 72, "", "_ZN15TNameRefPtrAryTI16TCubeGeneralInfoN6JDrama8TNameRefEEC4EPKc\n_ZN15TNameRefPtrAryTI16TCubeGeneralInfoN6JDrama8TNameRefEE11getChildrenEv", "");
@@ -256,6 +267,7 @@ public unsafe partial class TNameRefPtrAryT_TCubeGeneralInfo_TNameRef : global::
     public global::SunNet.Engine.JGadget.TVector_pointer_TCubeGeneralInfoPtr getChildren() { { return At<global::SunNet.Engine.JGadget.TVector_pointer_TCubeGeneralInfoPtr>(((delegate* unmanaged<nint, nint>)L_.Function(1))(Check())); } }
 }
 /// <summary>TNameRefPtrAryT&lt;TNameRefAryT&lt;TScenarioArchiveName, JDrama::TNameRef&gt;, JDrama::TNameRef&gt;, 72 bytes. It derives from JDrama::TNameRef, JGadget::TVector_pointer&lt;TNameRefAryT&lt;TScenarioArchiveName, JDrama::TNameRef&gt;*&gt;.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN15TNameRefPtrAryTI12TNameRefAryTI20TScenarioArchiveNameN6JDrama8TNameRefEES3_EC4EPKc\t\t0\t1\t\t\ngetChildren\t_ZN15TNameRefPtrAryTI12TNameRefAryTI20TScenarioArchiveNameN6JDrama8TNameRefEES3_E11getChildrenEv\t\t506\t\t\t\nload\t_ZN15TNameRefPtrAryTI12TNameRefAryTI20TScenarioArchiveNameN6JDrama8TNameRefEES3_E4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nloadAfter\t_ZN15TNameRefPtrAryTI12TNameRefAryTI20TScenarioArchiveNameN6JDrama8TNameRefEES3_E9loadAfterEv\t\t0\t\t\t\nsearchF\t_ZN15TNameRefPtrAryTI12TNameRefAryTI20TScenarioArchiveNameN6JDrama8TNameRefEES3_E7searchFEtPKc\t\t201\t26,1\t\t")]
 public unsafe partial class TNameRefPtrAryT_TNameRefAryT_TScenarioArchiveName_TNameRef_TNameRef : global::SunNet.Engine.JDrama.TNameRef, IGameClass<global::SunNet.Engine.TNameRefPtrAryT_TNameRefAryT_TScenarioArchiveName_TNameRef_TNameRef>
 {
     private static readonly ClassLayout L_ = new("TNameRefPtrAryT<TNameRefAryT<TScenarioArchiveName, JDrama::TNameRef>, JDrama::TNameRef>", "15TNameRefPtrAryTI12TNameRefAryTI20TScenarioArchiveNameN6JDrama8TNameRefEES3_E", 72, "", "_ZN15TNameRefPtrAryTI12TNameRefAryTI20TScenarioArchiveNameN6JDrama8TNameRefEES3_EC4EPKc\n_ZN15TNameRefPtrAryTI12TNameRefAryTI20TScenarioArchiveNameN6JDrama8TNameRefEES3_E11getChildrenEv", "");
@@ -274,6 +286,7 @@ public unsafe partial class TNameRefPtrAryT_TNameRefAryT_TScenarioArchiveName_TN
     public global::SunNet.Engine.JGadget.TVector_pointer_TNameRefAryT_TScenarioArchiveName_TNameRefPtr getChildren() { { return At<global::SunNet.Engine.JGadget.TVector_pointer_TNameRefAryT_TScenarioArchiveName_TNameRefPtr>(((delegate* unmanaged<nint, nint>)L_.Function(1))(Check())); } }
 }
 /// <summary>TNameRefPtrAryT&lt;TStageEnemyInfo, JDrama::TNameRef&gt;, 72 bytes. It derives from JDrama::TNameRef, JGadget::TVector_pointer&lt;TStageEnemyInfo*&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("load\t_ZN15TNameRefPtrAryTI15TStageEnemyInfoN6JDrama8TNameRefEE4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nloadAfter\t_ZN15TNameRefPtrAryTI15TStageEnemyInfoN6JDrama8TNameRefEE9loadAfterEv\t\t0\t\t\t\nsearchF\t_ZN15TNameRefPtrAryTI15TStageEnemyInfoN6JDrama8TNameRefEE7searchFEtPKc\t\t201\t26,1\t\t")]
 public unsafe partial class TNameRefPtrAryT_TStageEnemyInfo_TNameRef : global::SunNet.Engine.JDrama.TNameRef, IGameClass<global::SunNet.Engine.TNameRefPtrAryT_TStageEnemyInfo_TNameRef>
 {
     private static readonly ClassLayout L_ = new("TNameRefPtrAryT<TStageEnemyInfo, JDrama::TNameRef>", "15TNameRefPtrAryTI15TStageEnemyInfoN6JDrama8TNameRefEE", 72, "", "", "");
@@ -290,6 +303,7 @@ public unsafe partial class TNameRefPtrAryT_TStageEnemyInfo_TNameRef : global::S
     public GameItems<global::SunNet.Engine.TStageEnemyInfo> Items => new(AsTVector_pointer_TStageEnemyInfoPtr);
 }
 /// <summary>TNameRefPtrAryT&lt;TStageEventInfo, JDrama::TNameRef&gt;, 72 bytes. It derives from JDrama::TNameRef, JGadget::TVector_pointer&lt;TStageEventInfo*&gt;.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN15TNameRefPtrAryTI15TStageEventInfoN6JDrama8TNameRefEEC4EPKc\t\t0\t1\t\t\ngetChildren\t_ZN15TNameRefPtrAryTI15TStageEventInfoN6JDrama8TNameRefEE11getChildrenEv\t\t507\t\t\t\nload\t_ZN15TNameRefPtrAryTI15TStageEventInfoN6JDrama8TNameRefEE4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nloadAfter\t_ZN15TNameRefPtrAryTI15TStageEventInfoN6JDrama8TNameRefEE9loadAfterEv\t\t0\t\t\t\nsearchF\t_ZN15TNameRefPtrAryTI15TStageEventInfoN6JDrama8TNameRefEE7searchFEtPKc\t\t201\t26,1\t\t")]
 public unsafe partial class TNameRefPtrAryT_TStageEventInfo_TNameRef : global::SunNet.Engine.JDrama.TNameRef, IGameClass<global::SunNet.Engine.TNameRefPtrAryT_TStageEventInfo_TNameRef>
 {
     private static readonly ClassLayout L_ = new("TNameRefPtrAryT<TStageEventInfo, JDrama::TNameRef>", "15TNameRefPtrAryTI15TStageEventInfoN6JDrama8TNameRefEE", 72, "", "_ZN15TNameRefPtrAryTI15TStageEventInfoN6JDrama8TNameRefEEC4EPKc\n_ZN15TNameRefPtrAryTI15TStageEventInfoN6JDrama8TNameRefEE11getChildrenEv", "");
@@ -308,6 +322,7 @@ public unsafe partial class TNameRefPtrAryT_TStageEventInfo_TNameRef : global::S
     public global::SunNet.Engine.JGadget.TVector_pointer_TStageEventInfoPtr getChildren() { { return At<global::SunNet.Engine.JGadget.TVector_pointer_TStageEventInfoPtr>(((delegate* unmanaged<nint, nint>)L_.Function(1))(Check())); } }
 }
 /// <summary>TNerveAmenboHitWater, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK20TNerveAmenboHitWater7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN20TNerveAmenboHitWater8theNerveEv\ts\t509\t\t\t7: TAmenbo.attackToMario, TAmenbo.behaveToWater, TAmenbo.checkMarioWaterIn")]
 public unsafe partial class TNerveAmenboHitWater : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveAmenboHitWater>
 {
     private static readonly ClassLayout L_ = new("TNerveAmenboHitWater", "20TNerveAmenboHitWater", 8, "", "_ZN20TNerveAmenboHitWater8theNerveEv", "");
@@ -322,6 +337,7 @@ public unsafe partial class TNerveAmenboHitWater : global::SunNet.Engine.TNerveB
     public static global::SunNet.Engine.TNerveAmenboHitWater theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveAmenboHitWater>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveAmenboPreAttack, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK21TNerveAmenboPreAttack7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN21TNerveAmenboPreAttack8theNerveEv\ts\t510\t\t\t1: TNerveAmenboTurn.execute")]
 public unsafe partial class TNerveAmenboPreAttack : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveAmenboPreAttack>
 {
     private static readonly ClassLayout L_ = new("TNerveAmenboPreAttack", "21TNerveAmenboPreAttack", 8, "", "_ZN21TNerveAmenboPreAttack8theNerveEv", "");
@@ -336,6 +352,7 @@ public unsafe partial class TNerveAmenboPreAttack : global::SunNet.Engine.TNerve
     public static global::SunNet.Engine.TNerveAmenboPreAttack theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveAmenboPreAttack>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveAmenboSearch, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveAmenboSearch7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveAmenboSearch8theNerveEv\ts\t511\t\t\t2: TNerveAmenboHitWater.execute, TNerveAmenboWalk.execute")]
 public unsafe partial class TNerveAmenboSearch : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveAmenboSearch>
 {
     private static readonly ClassLayout L_ = new("TNerveAmenboSearch", "18TNerveAmenboSearch", 8, "", "_ZN18TNerveAmenboSearch8theNerveEv", "");
@@ -350,6 +367,7 @@ public unsafe partial class TNerveAmenboSearch : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveAmenboSearch theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveAmenboSearch>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveAmenboTurn, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK16TNerveAmenboTurn7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN16TNerveAmenboTurn8theNerveEv\ts\t512\t\t\t2: TAmenbo.checkMarioWaterIn, TNerveAmenboSearch.execute")]
 public unsafe partial class TNerveAmenboTurn : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveAmenboTurn>
 {
     private static readonly ClassLayout L_ = new("TNerveAmenboTurn", "16TNerveAmenboTurn", 8, "", "_ZN16TNerveAmenboTurn8theNerveEv", "");
@@ -364,6 +382,7 @@ public unsafe partial class TNerveAmenboTurn : global::SunNet.Engine.TNerveBase_
     public static global::SunNet.Engine.TNerveAmenboTurn theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveAmenboTurn>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveAmenboWalk, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK16TNerveAmenboWalk7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN16TNerveAmenboWalk8theNerveEv\ts\t513\t\t\t4: TAmenbo.init, TAmenbo.isWalking, TNerveAmenboPreAttack.execute")]
 public unsafe partial class TNerveAmenboWalk : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveAmenboWalk>
 {
     private static readonly ClassLayout L_ = new("TNerveAmenboWalk", "16TNerveAmenboWalk", 8, "", "_ZN16TNerveAmenboWalk8theNerveEv", "");
@@ -378,6 +397,7 @@ public unsafe partial class TNerveAmenboWalk : global::SunNet.Engine.TNerveBase_
     public static global::SunNet.Engine.TNerveAmenboWalk theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveAmenboWalk>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveAmiNokoAttack, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveAmiNokoAttack7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveAmiNokoAttack8theNerveEv\ts\t514\t\t\t")]
 public unsafe partial class TNerveAmiNokoAttack : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveAmiNokoAttack>
 {
     private static readonly ClassLayout L_ = new("TNerveAmiNokoAttack", "19TNerveAmiNokoAttack", 8, "", "_ZN19TNerveAmiNokoAttack8theNerveEv", "");
@@ -392,6 +412,7 @@ public unsafe partial class TNerveAmiNokoAttack : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveAmiNokoAttack theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveAmiNokoAttack>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveAmiNokoDie, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK16TNerveAmiNokoDie7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN16TNerveAmiNokoDie8theNerveEv\ts\t515\t\t\t3: TAmiNoko.bind, TAmiNoko.getGravityY, TAmiNoko.isHitValid")]
 public unsafe partial class TNerveAmiNokoDie : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveAmiNokoDie>
 {
     private static readonly ClassLayout L_ = new("TNerveAmiNokoDie", "16TNerveAmiNokoDie", 8, "", "_ZN16TNerveAmiNokoDie8theNerveEv", "");
@@ -406,6 +427,7 @@ public unsafe partial class TNerveAmiNokoDie : global::SunNet.Engine.TNerveBase_
     public static global::SunNet.Engine.TNerveAmiNokoDie theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveAmiNokoDie>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveAmiNokoFreeze, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveAmiNokoFreeze7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveAmiNokoFreeze8theNerveEv\ts\t516\t\t\t3: TAmiNoko.attackToMario, TAmiNoko.behaveToWater, TAmiNoko.emitEffects")]
 public unsafe partial class TNerveAmiNokoFreeze : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveAmiNokoFreeze>
 {
     private static readonly ClassLayout L_ = new("TNerveAmiNokoFreeze", "19TNerveAmiNokoFreeze", 8, "", "_ZN19TNerveAmiNokoFreeze8theNerveEv", "");
@@ -420,6 +442,7 @@ public unsafe partial class TNerveAmiNokoFreeze : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveAmiNokoFreeze theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveAmiNokoFreeze>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveAmiNokoTurn, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK17TNerveAmiNokoTurn7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN17TNerveAmiNokoTurn8theNerveEv\ts\t517\t\t\t1: TNerveAmiNokoWalkOnFence.execute")]
 public unsafe partial class TNerveAmiNokoTurn : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveAmiNokoTurn>
 {
     private static readonly ClassLayout L_ = new("TNerveAmiNokoTurn", "17TNerveAmiNokoTurn", 8, "", "_ZN17TNerveAmiNokoTurn8theNerveEv", "");
@@ -434,6 +457,7 @@ public unsafe partial class TNerveAmiNokoTurn : global::SunNet.Engine.TNerveBase
     public static global::SunNet.Engine.TNerveAmiNokoTurn theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveAmiNokoTurn>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveAmiNokoWalkOnFence, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK24TNerveAmiNokoWalkOnFence7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN24TNerveAmiNokoWalkOnFence8theNerveEv\ts\t518\t\t\t2: TAmiNoko.init, TNerveAmiNokoTurn.execute")]
 public unsafe partial class TNerveAmiNokoWalkOnFence : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveAmiNokoWalkOnFence>
 {
     private static readonly ClassLayout L_ = new("TNerveAmiNokoWalkOnFence", "24TNerveAmiNokoWalkOnFence", 8, "", "_ZN24TNerveAmiNokoWalkOnFence8theNerveEv", "");
@@ -448,6 +472,7 @@ public unsafe partial class TNerveAmiNokoWalkOnFence : global::SunNet.Engine.TNe
     public static global::SunNet.Engine.TNerveAmiNokoWalkOnFence theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveAmiNokoWalkOnFence>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveAnimalBirdActionOnGround, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK30TNerveAnimalBirdActionOnGround7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN30TNerveAnimalBirdActionOnGround8theNerveEv\ts\t519\t\t\t2: TAnimalBird.isOnGroundNerve, TNerveAnimalBirdWaitOnGround.execute")]
 public unsafe partial class TNerveAnimalBirdActionOnGround : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveAnimalBirdActionOnGround>
 {
     private static readonly ClassLayout L_ = new("TNerveAnimalBirdActionOnGround", "30TNerveAnimalBirdActionOnGround", 8, "", "_ZN30TNerveAnimalBirdActionOnGround8theNerveEv", "");
@@ -462,6 +487,7 @@ public unsafe partial class TNerveAnimalBirdActionOnGround : global::SunNet.Engi
     public static global::SunNet.Engine.TNerveAnimalBirdActionOnGround theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveAnimalBirdActionOnGround>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveAnimalBirdChangeToCoin, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK28TNerveAnimalBirdChangeToCoin7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN28TNerveAnimalBirdChangeToCoin8theNerveEv\ts\t520\t\t\t4: TAnimalBird.checkChangeToItem, TAnimalBird.isChangeToItem, TAnimalBird.isChanged")]
 public unsafe partial class TNerveAnimalBirdChangeToCoin : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveAnimalBirdChangeToCoin>
 {
     private static readonly ClassLayout L_ = new("TNerveAnimalBirdChangeToCoin", "28TNerveAnimalBirdChangeToCoin", 8, "", "_ZN28TNerveAnimalBirdChangeToCoin8theNerveEv", "");
@@ -476,6 +502,7 @@ public unsafe partial class TNerveAnimalBirdChangeToCoin : global::SunNet.Engine
     public static global::SunNet.Engine.TNerveAnimalBirdChangeToCoin theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveAnimalBirdChangeToCoin>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveAnimalBirdComeback, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK24TNerveAnimalBirdComeback7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN24TNerveAnimalBirdComeback8theNerveEv\ts\t521\t\t\t2: TAnimalBird.isFlying, TNerveAnimalBirdGraphWander.execute")]
 public unsafe partial class TNerveAnimalBirdComeback : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveAnimalBirdComeback>
 {
     private static readonly ClassLayout L_ = new("TNerveAnimalBirdComeback", "24TNerveAnimalBirdComeback", 8, "", "_ZN24TNerveAnimalBirdComeback8theNerveEv", "");
@@ -490,6 +517,7 @@ public unsafe partial class TNerveAnimalBirdComeback : global::SunNet.Engine.TNe
     public static global::SunNet.Engine.TNerveAnimalBirdComeback theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveAnimalBirdComeback>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveAnimalBirdGraphWander, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK27TNerveAnimalBirdGraphWander7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN27TNerveAnimalBirdGraphWander8theNerveEv\ts\t522\t\t\t5: TAnimalBird.isFlying, TNerveAnimalBirdComeback.execute, TNerveAnimalBirdLanding.execute")]
 public unsafe partial class TNerveAnimalBirdGraphWander : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveAnimalBirdGraphWander>
 {
     private static readonly ClassLayout L_ = new("TNerveAnimalBirdGraphWander", "27TNerveAnimalBirdGraphWander", 8, "", "_ZN27TNerveAnimalBirdGraphWander8theNerveEv", "");
@@ -504,6 +532,7 @@ public unsafe partial class TNerveAnimalBirdGraphWander : global::SunNet.Engine.
     public static global::SunNet.Engine.TNerveAnimalBirdGraphWander theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveAnimalBirdGraphWander>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveAnimalBirdLanding, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK23TNerveAnimalBirdLanding7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN23TNerveAnimalBirdLanding8theNerveEv\ts\t523\t\t\t1: TNerveAnimalBirdPreLanding.execute")]
 public unsafe partial class TNerveAnimalBirdLanding : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveAnimalBirdLanding>
 {
     private static readonly ClassLayout L_ = new("TNerveAnimalBirdLanding", "23TNerveAnimalBirdLanding", 8, "", "_ZN23TNerveAnimalBirdLanding8theNerveEv", "");
@@ -518,6 +547,7 @@ public unsafe partial class TNerveAnimalBirdLanding : global::SunNet.Engine.TNer
     public static global::SunNet.Engine.TNerveAnimalBirdLanding theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveAnimalBirdLanding>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveAnimalBirdPreLanding, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK26TNerveAnimalBirdPreLanding7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN26TNerveAnimalBirdPreLanding8theNerveEv\ts\t524\t\t\t3: TAnimalBird.bind, TAnimalBird.isCheckWithWireBinder, TNerveAnimalBirdComeback.execute")]
 public unsafe partial class TNerveAnimalBirdPreLanding : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveAnimalBirdPreLanding>
 {
     private static readonly ClassLayout L_ = new("TNerveAnimalBirdPreLanding", "26TNerveAnimalBirdPreLanding", 8, "", "_ZN26TNerveAnimalBirdPreLanding8theNerveEv", "");
@@ -532,6 +562,7 @@ public unsafe partial class TNerveAnimalBirdPreLanding : global::SunNet.Engine.T
     public static global::SunNet.Engine.TNerveAnimalBirdPreLanding theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveAnimalBirdPreLanding>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveAnimalBirdTakeoff, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK23TNerveAnimalBirdTakeoff7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN23TNerveAnimalBirdTakeoff8theNerveEv\ts\t525\t\t\t4: TAnimalBird.checkFalling, TNerveAnimalBirdActionOnGround.execute, TNerveAnimalBirdWaitOnGround.execute")]
 public unsafe partial class TNerveAnimalBirdTakeoff : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveAnimalBirdTakeoff>
 {
     private static readonly ClassLayout L_ = new("TNerveAnimalBirdTakeoff", "23TNerveAnimalBirdTakeoff", 8, "", "_ZN23TNerveAnimalBirdTakeoff8theNerveEv", "");
@@ -546,6 +577,7 @@ public unsafe partial class TNerveAnimalBirdTakeoff : global::SunNet.Engine.TNer
     public static global::SunNet.Engine.TNerveAnimalBirdTakeoff theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveAnimalBirdTakeoff>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveAnimalBirdWaitOnGround, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK28TNerveAnimalBirdWaitOnGround7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN28TNerveAnimalBirdWaitOnGround8theNerveEv\ts\t526\t\t\t5: TAnimalBird.init, TAnimalBird.isOnGroundNerve, TNerveAnimalBirdActionOnGround.execute")]
 public unsafe partial class TNerveAnimalBirdWaitOnGround : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveAnimalBirdWaitOnGround>
 {
     private static readonly ClassLayout L_ = new("TNerveAnimalBirdWaitOnGround", "28TNerveAnimalBirdWaitOnGround", 8, "", "_ZN28TNerveAnimalBirdWaitOnGround8theNerveEv", "");
@@ -560,6 +592,7 @@ public unsafe partial class TNerveAnimalBirdWaitOnGround : global::SunNet.Engine
     public static global::SunNet.Engine.TNerveAnimalBirdWaitOnGround theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveAnimalBirdWaitOnGround>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveAnimalBirdWalkOnGround, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK28TNerveAnimalBirdWalkOnGround7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN28TNerveAnimalBirdWalkOnGround8theNerveEv\ts\t527\t\t\t2: TAnimalBird.isOnGroundNerve, TNerveAnimalBirdActionOnGround.execute")]
 public unsafe partial class TNerveAnimalBirdWalkOnGround : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveAnimalBirdWalkOnGround>
 {
     private static readonly ClassLayout L_ = new("TNerveAnimalBirdWalkOnGround", "28TNerveAnimalBirdWalkOnGround", 8, "", "_ZN28TNerveAnimalBirdWalkOnGround8theNerveEv", "");
@@ -574,6 +607,7 @@ public unsafe partial class TNerveAnimalBirdWalkOnGround : global::SunNet.Engine
     public static global::SunNet.Engine.TNerveAnimalBirdWalkOnGround theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveAnimalBirdWalkOnGround>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveAnimalGraphWander, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK23TNerveAnimalGraphWander7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN23TNerveAnimalGraphWander8theNerveEv\ts\t528\t\t\t")]
 public unsafe partial class TNerveAnimalGraphWander : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveAnimalGraphWander>
 {
     private static readonly ClassLayout L_ = new("TNerveAnimalGraphWander", "23TNerveAnimalGraphWander", 8, "", "_ZN23TNerveAnimalGraphWander8theNerveEv", "");
@@ -588,6 +622,7 @@ public unsafe partial class TNerveAnimalGraphWander : global::SunNet.Engine.TNer
     public static global::SunNet.Engine.TNerveAnimalGraphWander theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveAnimalGraphWander>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBEelTearsGenerate, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK23TNerveBEelTearsGenerate7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN23TNerveBEelTearsGenerate8theNerveEv\ts\t529\t\t\t3: TBEelTears.calcRootMatrix, TBEelTears.init, TBEelTears.reset")]
 public unsafe partial class TNerveBEelTearsGenerate : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBEelTearsGenerate>
 {
     private static readonly ClassLayout L_ = new("TNerveBEelTearsGenerate", "23TNerveBEelTearsGenerate", 8, "", "_ZN23TNerveBEelTearsGenerate8theNerveEv", "");
@@ -602,6 +637,7 @@ public unsafe partial class TNerveBEelTearsGenerate : global::SunNet.Engine.TNer
     public static global::SunNet.Engine.TNerveBEelTearsGenerate theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBEelTearsGenerate>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBEelTearsMarioRecover, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK27TNerveBEelTearsMarioRecover7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN27TNerveBEelTearsMarioRecover8theNerveEv\ts\t530\t\t\t3: TBEelTears.setBubble, TNerveBEelTearsSplit.execute, TNerveBEelTearsWaterHit.execute")]
 public unsafe partial class TNerveBEelTearsMarioRecover : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBEelTearsMarioRecover>
 {
     private static readonly ClassLayout L_ = new("TNerveBEelTearsMarioRecover", "27TNerveBEelTearsMarioRecover", 8, "", "_ZN27TNerveBEelTearsMarioRecover8theNerveEv", "");
@@ -616,6 +652,7 @@ public unsafe partial class TNerveBEelTearsMarioRecover : global::SunNet.Engine.
     public static global::SunNet.Engine.TNerveBEelTearsMarioRecover theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBEelTearsMarioRecover>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBEelTearsMoveUp, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK21TNerveBEelTearsMoveUp7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN21TNerveBEelTearsMoveUp8theNerveEv\ts\t531\t\t\t4: TBEelTears.moveObject, TBEelTears.receiveMessage, TNerveBEelTearsGenerate.execute")]
 public unsafe partial class TNerveBEelTearsMoveUp : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBEelTearsMoveUp>
 {
     private static readonly ClassLayout L_ = new("TNerveBEelTearsMoveUp", "21TNerveBEelTearsMoveUp", 8, "", "_ZN21TNerveBEelTearsMoveUp8theNerveEv", "");
@@ -630,6 +667,7 @@ public unsafe partial class TNerveBEelTearsMoveUp : global::SunNet.Engine.TNerve
     public static global::SunNet.Engine.TNerveBEelTearsMoveUp theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBEelTearsMoveUp>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBEelTearsSplit, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK20TNerveBEelTearsSplit7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN20TNerveBEelTearsSplit8theNerveEv\ts\t532\t\t\t2: TBEelTears.moveObject, TOilBall.moveObject")]
 public unsafe partial class TNerveBEelTearsSplit : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBEelTearsSplit>
 {
     private static readonly ClassLayout L_ = new("TNerveBEelTearsSplit", "20TNerveBEelTearsSplit", 8, "", "_ZN20TNerveBEelTearsSplit8theNerveEv", "");
@@ -644,6 +682,7 @@ public unsafe partial class TNerveBEelTearsSplit : global::SunNet.Engine.TNerveB
     public static global::SunNet.Engine.TNerveBEelTearsSplit theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBEelTearsSplit>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBEelTearsWaterHit, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK23TNerveBEelTearsWaterHit7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN23TNerveBEelTearsWaterHit8theNerveEv\ts\t533\t\t\t1: TBEelTears.receiveMessage")]
 public unsafe partial class TNerveBEelTearsWaterHit : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBEelTearsWaterHit>
 {
     private static readonly ClassLayout L_ = new("TNerveBEelTearsWaterHit", "23TNerveBEelTearsWaterHit", 8, "", "_ZN23TNerveBEelTearsWaterHit8theNerveEv", "");
@@ -658,6 +697,7 @@ public unsafe partial class TNerveBEelTearsWaterHit : global::SunNet.Engine.TNer
     public static global::SunNet.Engine.TNerveBEelTearsWaterHit theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBEelTearsWaterHit>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBGBeakDamage, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveBGBeakDamage7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveBGBeakDamage8theNerveEv\ts\t534\t\t\t7: TBGBeakHit.receiveMessage, TBossGesso.changeAttackMode, TBossGesso.gotBeakDamage")]
 public unsafe partial class TNerveBGBeakDamage : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBGBeakDamage>
 {
     private static readonly ClassLayout L_ = new("TNerveBGBeakDamage", "18TNerveBGBeakDamage", 8, "", "_ZN18TNerveBGBeakDamage8theNerveEv", "");
@@ -672,6 +712,7 @@ public unsafe partial class TNerveBGBeakDamage : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveBGBeakDamage theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBGBeakDamage>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBGDie, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK11TNerveBGDie7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN11TNerveBGDie8theNerveEv\ts\t535\t\t\t4: TBGBinder.bind, TBossGesso.calcRootMatrix, TBossGesso.gotBeakDamage")]
 public unsafe partial class TNerveBGDie : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBGDie>
 {
     private static readonly ClassLayout L_ = new("TNerveBGDie", "11TNerveBGDie", 8, "", "_ZN11TNerveBGDie8theNerveEv", "");
@@ -686,6 +727,7 @@ public unsafe partial class TNerveBGDie : global::SunNet.Engine.TNerveBase_TLive
     public static global::SunNet.Engine.TNerveBGDie theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBGDie>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBGEyeDamage, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK17TNerveBGEyeDamage7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN17TNerveBGEyeDamage8theNerveEv\ts\t536\t\t\t2: TBossGesso.changeAttackMode, TBossGesso.gotEyeDamage")]
 public unsafe partial class TNerveBGEyeDamage : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBGEyeDamage>
 {
     private static readonly ClassLayout L_ = new("TNerveBGEyeDamage", "17TNerveBGEyeDamage", 8, "", "_ZN17TNerveBGEyeDamage8theNerveEv", "");
@@ -700,6 +742,7 @@ public unsafe partial class TNerveBGEyeDamage : global::SunNet.Engine.TNerveBase
     public static global::SunNet.Engine.TNerveBGEyeDamage theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBGEyeDamage>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBGKAppear, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK15TNerveBGKAppear7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN15TNerveBGKAppear8theNerveEv\ts\t537\t\t\t4: TNerveBGKDie.execute, TNerveBGKLaunchGoro.execute, TNerveBGKLaunchName.execute")]
 public unsafe partial class TNerveBGKAppear : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBGKAppear>
 {
     private static readonly ClassLayout L_ = new("TNerveBGKAppear", "15TNerveBGKAppear", 8, "", "_ZN15TNerveBGKAppear8theNerveEv", "");
@@ -714,6 +757,7 @@ public unsafe partial class TNerveBGKAppear : global::SunNet.Engine.TNerveBase_T
     public static global::SunNet.Engine.TNerveBGKAppear theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBGKAppear>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBGKAwakeDamage, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK20TNerveBGKAwakeDamage7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN20TNerveBGKAwakeDamage8theNerveEv\ts\t538\t\t\t3: TBiancoGateKeeper.isDamageFogSituation, TNerveBGKWait.execute, TNerveBGKWait2.execute")]
 public unsafe partial class TNerveBGKAwakeDamage : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBGKAwakeDamage>
 {
     private static readonly ClassLayout L_ = new("TNerveBGKAwakeDamage", "20TNerveBGKAwakeDamage", 8, "", "_ZN20TNerveBGKAwakeDamage8theNerveEv", "");
@@ -728,6 +772,7 @@ public unsafe partial class TNerveBGKAwakeDamage : global::SunNet.Engine.TNerveB
     public static global::SunNet.Engine.TNerveBGKAwakeDamage theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBGKAwakeDamage>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBGKDie, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK12TNerveBGKDie7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN12TNerveBGKDie8theNerveEv\ts\t539\t\t\t2: TNerveBGKWait.execute, TNerveBGKWait2.execute")]
 public unsafe partial class TNerveBGKDie : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBGKDie>
 {
     private static readonly ClassLayout L_ = new("TNerveBGKDie", "12TNerveBGKDie", 8, "", "_ZN12TNerveBGKDie8theNerveEv", "");
@@ -742,6 +787,7 @@ public unsafe partial class TNerveBGKDie : global::SunNet.Engine.TNerveBase_TLiv
     public static global::SunNet.Engine.TNerveBGKDie theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBGKDie>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBGKDive, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK13TNerveBGKDive7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN13TNerveBGKDive8theNerveEv\ts\t540\t\t\t2: TNerveBGKWait.execute, TNerveBGKWait2.execute")]
 public unsafe partial class TNerveBGKDive : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBGKDive>
 {
     private static readonly ClassLayout L_ = new("TNerveBGKDive", "13TNerveBGKDive", 8, "", "_ZN13TNerveBGKDive8theNerveEv", "");
@@ -756,6 +802,7 @@ public unsafe partial class TNerveBGKDive : global::SunNet.Engine.TNerveBase_TLi
     public static global::SunNet.Engine.TNerveBGKDive theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBGKDive>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBGKLaunchGoro, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveBGKLaunchGoro7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveBGKLaunchGoro8theNerveEv\ts\t541\t\t\t2: TBiancoGateKeeper.emitParticles, TNerveBGKSleep.execute")]
 public unsafe partial class TNerveBGKLaunchGoro : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBGKLaunchGoro>
 {
     private static readonly ClassLayout L_ = new("TNerveBGKLaunchGoro", "19TNerveBGKLaunchGoro", 8, "", "_ZN19TNerveBGKLaunchGoro8theNerveEv", "");
@@ -770,6 +817,7 @@ public unsafe partial class TNerveBGKLaunchGoro : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveBGKLaunchGoro theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBGKLaunchGoro>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBGKLaunchName, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveBGKLaunchName7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveBGKLaunchName8theNerveEv\ts\t542\t\t\t1: TNerveBGKDie.execute")]
 public unsafe partial class TNerveBGKLaunchName : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBGKLaunchName>
 {
     private static readonly ClassLayout L_ = new("TNerveBGKLaunchName", "19TNerveBGKLaunchName", 8, "", "_ZN19TNerveBGKLaunchName8theNerveEv", "");
@@ -784,6 +832,7 @@ public unsafe partial class TNerveBGKLaunchName : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveBGKLaunchName theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBGKLaunchName>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBGKSleep, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK14TNerveBGKSleep7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN14TNerveBGKSleep8theNerveEv\ts\t543\t\t\t5: TBiancoGateKeeper.emitParticles, TBiancoGateKeeper.init, TNerveBGKDive.execute")]
 public unsafe partial class TNerveBGKSleep : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBGKSleep>
 {
     private static readonly ClassLayout L_ = new("TNerveBGKSleep", "14TNerveBGKSleep", 8, "", "_ZN14TNerveBGKSleep8theNerveEv", "");
@@ -798,6 +847,7 @@ public unsafe partial class TNerveBGKSleep : global::SunNet.Engine.TNerveBase_TL
     public static global::SunNet.Engine.TNerveBGKSleep theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBGKSleep>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBGKSleepDamage, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK20TNerveBGKSleepDamage7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN20TNerveBGKSleepDamage8theNerveEv\ts\t544\t\t\t1: TNerveBGKSleep.execute")]
 public unsafe partial class TNerveBGKSleepDamage : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBGKSleepDamage>
 {
     private static readonly ClassLayout L_ = new("TNerveBGKSleepDamage", "20TNerveBGKSleepDamage", 8, "", "_ZN20TNerveBGKSleepDamage8theNerveEv", "");
@@ -812,6 +862,7 @@ public unsafe partial class TNerveBGKSleepDamage : global::SunNet.Engine.TNerveB
     public static global::SunNet.Engine.TNerveBGKSleepDamage theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBGKSleepDamage>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBGKWait, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK13TNerveBGKWait7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN13TNerveBGKWait8theNerveEv\ts\t545\t\t\t2: TNerveBGKAppear.execute, TNerveBGKAwakeDamage.execute")]
 public unsafe partial class TNerveBGKWait : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBGKWait>
 {
     private static readonly ClassLayout L_ = new("TNerveBGKWait", "13TNerveBGKWait", 8, "", "_ZN13TNerveBGKWait8theNerveEv", "");
@@ -826,6 +877,7 @@ public unsafe partial class TNerveBGKWait : global::SunNet.Engine.TNerveBase_TLi
     public static global::SunNet.Engine.TNerveBGKWait theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBGKWait>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBGKWait2, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK14TNerveBGKWait27executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN14TNerveBGKWait28theNerveEv\ts\t546\t\t\t2: TNerveBGKAppear.execute, TNerveBGKAwakeDamage.execute")]
 public unsafe partial class TNerveBGKWait2 : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBGKWait2>
 {
     private static readonly ClassLayout L_ = new("TNerveBGKWait2", "14TNerveBGKWait2", 8, "", "_ZN14TNerveBGKWait28theNerveEv", "");
@@ -840,6 +892,7 @@ public unsafe partial class TNerveBGKWait2 : global::SunNet.Engine.TNerveBase_TL
     public static global::SunNet.Engine.TNerveBGKWait2 theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBGKWait2>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBGPolDrop, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK15TNerveBGPolDrop7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN15TNerveBGPolDrop8theNerveEv\ts\t547\t\t\t5: TBGBeakHit.receiveMessage, TBossGesso.changeAttackMode, TBossGesso.doAttackShoot")]
 public unsafe partial class TNerveBGPolDrop : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBGPolDrop>
 {
     private static readonly ClassLayout L_ = new("TNerveBGPolDrop", "15TNerveBGPolDrop", 8, "", "_ZN15TNerveBGPolDrop8theNerveEv", "");
@@ -854,6 +907,7 @@ public unsafe partial class TNerveBGPolDrop : global::SunNet.Engine.TNerveBase_T
     public static global::SunNet.Engine.TNerveBGPolDrop theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBGPolDrop>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBGPollute, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK15TNerveBGPollute7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN15TNerveBGPollute8theNerveEv\ts\t548\t\t\t6: TBGBeakHit.receiveMessage, TBossGesso.changeAttackMode, TBossGesso.doAttackSingle")]
 public unsafe partial class TNerveBGPollute : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBGPollute>
 {
     private static readonly ClassLayout L_ = new("TNerveBGPollute", "15TNerveBGPollute", 8, "", "_ZN15TNerveBGPollute8theNerveEv", "");
@@ -868,6 +922,7 @@ public unsafe partial class TNerveBGPollute : global::SunNet.Engine.TNerveBase_T
     public static global::SunNet.Engine.TNerveBGPollute theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBGPollute>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBGRoll, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK12TNerveBGRoll7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN12TNerveBGRoll8theNerveEv\ts\t549\t\t\t2: TBossGesso.changeAttackMode, TBossGesso.doAttackRoll")]
 public unsafe partial class TNerveBGRoll : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBGRoll>
 {
     private static readonly ClassLayout L_ = new("TNerveBGRoll", "12TNerveBGRoll", 8, "", "_ZN12TNerveBGRoll8theNerveEv", "");
@@ -882,6 +937,7 @@ public unsafe partial class TNerveBGRoll : global::SunNet.Engine.TNerveBase_TLiv
     public static global::SunNet.Engine.TNerveBGRoll theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBGRoll>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBGTentacleDamage, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveBGTentacleDamage7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN22TNerveBGTentacleDamage8theNerveEv\ts\t550\t\t\t5: TBossGesso.changeAttackMode, TBossGesso.gotBeakDamage, TBossGesso.gotTentacleDamage")]
 public unsafe partial class TNerveBGTentacleDamage : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBGTentacleDamage>
 {
     private static readonly ClassLayout L_ = new("TNerveBGTentacleDamage", "22TNerveBGTentacleDamage", 8, "", "_ZN22TNerveBGTentacleDamage8theNerveEv", "");
@@ -896,6 +952,7 @@ public unsafe partial class TNerveBGTentacleDamage : global::SunNet.Engine.TNerv
     public static global::SunNet.Engine.TNerveBGTentacleDamage theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBGTentacleDamage>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBGTug, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK11TNerveBGTug7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN11TNerveBGTug8theNerveEv\ts\t551\t\t\t1: TBossGesso.moveObject")]
 public unsafe partial class TNerveBGTug : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBGTug>
 {
     private static readonly ClassLayout L_ = new("TNerveBGTug", "11TNerveBGTug", 8, "", "_ZN11TNerveBGTug8theNerveEv", "");
@@ -910,6 +967,7 @@ public unsafe partial class TNerveBGTug : global::SunNet.Engine.TNerveBase_TLive
     public static global::SunNet.Engine.TNerveBGTug theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBGTug>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBGWait, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK12TNerveBGWait7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN12TNerveBGWait8theNerveEv\ts\t552\t\t\t6: TBossGesso.changeAttackMode, TBossGesso.gotBeakDamage, TBossGesso.gotEyeDamage")]
 public unsafe partial class TNerveBGWait : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBGWait>
 {
     private static readonly ClassLayout L_ = new("TNerveBGWait", "12TNerveBGWait", 8, "", "_ZN12TNerveBGWait8theNerveEv", "");
@@ -924,6 +982,7 @@ public unsafe partial class TNerveBGWait : global::SunNet.Engine.TNerveBase_TLiv
     public static global::SunNet.Engine.TNerveBGWait theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBGWait>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBPBreakSleep, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveBPBreakSleep7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveBPBreakSleep8theNerveEv\ts\t553\t\t\t1: TBossPakkun.receiveMessage")]
 public unsafe partial class TNerveBPBreakSleep : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBPBreakSleep>
 {
     private static readonly ClassLayout L_ = new("TNerveBPBreakSleep", "18TNerveBPBreakSleep", 8, "", "_ZN18TNerveBPBreakSleep8theNerveEv", "");
@@ -938,6 +997,7 @@ public unsafe partial class TNerveBPBreakSleep : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveBPBreakSleep theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBPBreakSleep>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBPCannon, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK14TNerveBPCannon7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN14TNerveBPCannon8theNerveEv\ts\t554\t\t\t1: TNerveBPWait.execute")]
 public unsafe partial class TNerveBPCannon : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBPCannon>
 {
     private static readonly ClassLayout L_ = new("TNerveBPCannon", "14TNerveBPCannon", 8, "", "_ZN14TNerveBPCannon8theNerveEv", "");
@@ -952,6 +1012,7 @@ public unsafe partial class TNerveBPCannon : global::SunNet.Engine.TNerveBase_TL
     public static global::SunNet.Engine.TNerveBPCannon theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBPCannon>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBPCannonL, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK15TNerveBPCannonL7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN15TNerveBPCannonL8theNerveEv\ts\t555\t\t\t1: TNerveBPWaitL.execute")]
 public unsafe partial class TNerveBPCannonL : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBPCannonL>
 {
     private static readonly ClassLayout L_ = new("TNerveBPCannonL", "15TNerveBPCannonL", 8, "", "_ZN15TNerveBPCannonL8theNerveEv", "");
@@ -966,6 +1027,7 @@ public unsafe partial class TNerveBPCannonL : global::SunNet.Engine.TNerveBase_T
     public static global::SunNet.Engine.TNerveBPCannonL theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBPCannonL>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBPDie, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK11TNerveBPDie7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN11TNerveBPDie8theNerveEv\ts\t556\t\t\t4: TBossPakkun.gotHipDropDamage, TBossPakkun.perform, TBossPakkun.setGroundCollision")]
 public unsafe partial class TNerveBPDie : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBPDie>
 {
     private static readonly ClassLayout L_ = new("TNerveBPDie", "11TNerveBPDie", 8, "", "_ZN11TNerveBPDie8theNerveEv", "");
@@ -980,6 +1042,7 @@ public unsafe partial class TNerveBPDie : global::SunNet.Engine.TNerveBase_TLive
     public static global::SunNet.Engine.TNerveBPDie theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBPDie>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBPFall, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK12TNerveBPFall7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN12TNerveBPFall8theNerveEv\ts\t557\t\t\t2: TBossPakkun.gotFlyingDamage, TBossPakkun.init")]
 public unsafe partial class TNerveBPFall : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBPFall>
 {
     private static readonly ClassLayout L_ = new("TNerveBPFall", "12TNerveBPFall", 8, "", "_ZN12TNerveBPFall8theNerveEv", "");
@@ -994,6 +1057,7 @@ public unsafe partial class TNerveBPFall : global::SunNet.Engine.TNerveBase_TLiv
     public static global::SunNet.Engine.TNerveBPFall theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBPFall>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBPFly, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK11TNerveBPFly7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN11TNerveBPFly8theNerveEv\ts\t558\t\t\t3: TBossPakkun.ignoreWaterCheck, TNerveBPHover.execute, TNerveBPTakeOff.execute")]
 public unsafe partial class TNerveBPFly : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBPFly>
 {
     private static readonly ClassLayout L_ = new("TNerveBPFly", "11TNerveBPFly", 8, "", "_ZN11TNerveBPFly8theNerveEv", "");
@@ -1008,6 +1072,7 @@ public unsafe partial class TNerveBPFly : global::SunNet.Engine.TNerveBase_TLive
     public static global::SunNet.Engine.TNerveBPFly theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBPFly>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBPFlyCannon, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK17TNerveBPFlyCannon7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN17TNerveBPFlyCannon8theNerveEv\ts\t559\t\t\t1: TNerveBPHover.execute")]
 public unsafe partial class TNerveBPFlyCannon : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBPFlyCannon>
 {
     private static readonly ClassLayout L_ = new("TNerveBPFlyCannon", "17TNerveBPFlyCannon", 8, "", "_ZN17TNerveBPFlyCannon8theNerveEv", "");
@@ -1022,6 +1087,7 @@ public unsafe partial class TNerveBPFlyCannon : global::SunNet.Engine.TNerveBase
     public static global::SunNet.Engine.TNerveBPFlyCannon theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBPFlyCannon>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBPFlyPivot, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK16TNerveBPFlyPivot7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN16TNerveBPFlyPivot8theNerveEv\ts\t560\t\t\t1: TNerveBPHover.execute")]
 public unsafe partial class TNerveBPFlyPivot : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBPFlyPivot>
 {
     private static readonly ClassLayout L_ = new("TNerveBPFlyPivot", "16TNerveBPFlyPivot", 8, "", "_ZN16TNerveBPFlyPivot8theNerveEv", "");
@@ -1036,6 +1102,7 @@ public unsafe partial class TNerveBPFlyPivot : global::SunNet.Engine.TNerveBase_
     public static global::SunNet.Engine.TNerveBPFlyPivot theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBPFlyPivot>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBPGetUp, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK13TNerveBPGetUp7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN13TNerveBPGetUp8theNerveEv\ts\t561\t\t\t1: TBossPakkun.gotHipDropDamage")]
 public unsafe partial class TNerveBPGetUp : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBPGetUp>
 {
     private static readonly ClassLayout L_ = new("TNerveBPGetUp", "13TNerveBPGetUp", 8, "", "_ZN13TNerveBPGetUp8theNerveEv", "");
@@ -1050,6 +1117,7 @@ public unsafe partial class TNerveBPGetUp : global::SunNet.Engine.TNerveBase_TLi
     public static global::SunNet.Engine.TNerveBPGetUp theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBPGetUp>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBPHover, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK13TNerveBPHover7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN13TNerveBPHover8theNerveEv\ts\t562\t\t\t2: TNerveBPFly.execute, TNerveBPHover.execute")]
 public unsafe partial class TNerveBPHover : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBPHover>
 {
     private static readonly ClassLayout L_ = new("TNerveBPHover", "13TNerveBPHover", 8, "", "_ZN13TNerveBPHover8theNerveEv", "");
@@ -1064,6 +1132,7 @@ public unsafe partial class TNerveBPHover : global::SunNet.Engine.TNerveBase_TLi
     public static global::SunNet.Engine.TNerveBPHover theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBPHover>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBPJumpReact, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK17TNerveBPJumpReact7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN17TNerveBPJumpReact8theNerveEv\ts\t563\t\t\t1: TBossPakkun.perform")]
 public unsafe partial class TNerveBPJumpReact : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBPJumpReact>
 {
     private static readonly ClassLayout L_ = new("TNerveBPJumpReact", "17TNerveBPJumpReact", 8, "", "_ZN17TNerveBPJumpReact8theNerveEv", "");
@@ -1078,6 +1147,7 @@ public unsafe partial class TNerveBPJumpReact : global::SunNet.Engine.TNerveBase
     public static global::SunNet.Engine.TNerveBPJumpReact theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBPJumpReact>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBPPivot, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK13TNerveBPPivot7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN13TNerveBPPivot8theNerveEv\ts\t564\t\t\t1: TNerveBPWait.execute")]
 public unsafe partial class TNerveBPPivot : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBPPivot>
 {
     private static readonly ClassLayout L_ = new("TNerveBPPivot", "13TNerveBPPivot", 8, "", "_ZN13TNerveBPPivot8theNerveEv", "");
@@ -1092,6 +1162,7 @@ public unsafe partial class TNerveBPPivot : global::SunNet.Engine.TNerveBase_TLi
     public static global::SunNet.Engine.TNerveBPPivot theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBPPivot>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBPPreDie, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK14TNerveBPPreDie7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN14TNerveBPPreDie8theNerveEv\ts\t565\t\t\t2: TBossPakkun.gotHipDropDamage, TBossPakkun.perform")]
 public unsafe partial class TNerveBPPreDie : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBPPreDie>
 {
     private static readonly ClassLayout L_ = new("TNerveBPPreDie", "14TNerveBPPreDie", 8, "", "_ZN14TNerveBPPreDie8theNerveEv", "");
@@ -1106,6 +1177,7 @@ public unsafe partial class TNerveBPPreDie : global::SunNet.Engine.TNerveBase_TL
     public static global::SunNet.Engine.TNerveBPPreDie theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBPPreDie>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBPSleep, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK13TNerveBPSleep7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN13TNerveBPSleep8theNerveEv\ts\t566\t\t\t4: TBPHeadHit.receiveMessage, TBPNavel.receiveMessage, TBossPakkun.init")]
 public unsafe partial class TNerveBPSleep : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBPSleep>
 {
     private static readonly ClassLayout L_ = new("TNerveBPSleep", "13TNerveBPSleep", 8, "", "_ZN13TNerveBPSleep8theNerveEv", "");
@@ -1120,6 +1192,7 @@ public unsafe partial class TNerveBPSleep : global::SunNet.Engine.TNerveBase_TLi
     public static global::SunNet.Engine.TNerveBPSleep theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBPSleep>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBPStompReact, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveBPStompReact7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveBPStompReact8theNerveEv\ts\t567\t\t\t2: TBossPakkun.gotHipDropDamage, TBossPakkun.perform")]
 public unsafe partial class TNerveBPStompReact : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBPStompReact>
 {
     private static readonly ClassLayout L_ = new("TNerveBPStompReact", "18TNerveBPStompReact", 8, "", "_ZN18TNerveBPStompReact8theNerveEv", "");
@@ -1134,6 +1207,7 @@ public unsafe partial class TNerveBPStompReact : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveBPStompReact theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBPStompReact>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBPSwallow, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK15TNerveBPSwallow7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN15TNerveBPSwallow8theNerveEv\ts\t568\t\t\t1: TBossPakkun.gotWaterDamage")]
 public unsafe partial class TNerveBPSwallow : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBPSwallow>
 {
     private static readonly ClassLayout L_ = new("TNerveBPSwallow", "15TNerveBPSwallow", 8, "", "_ZN15TNerveBPSwallow8theNerveEv", "");
@@ -1148,6 +1222,7 @@ public unsafe partial class TNerveBPSwallow : global::SunNet.Engine.TNerveBase_T
     public static global::SunNet.Engine.TNerveBPSwallow theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBPSwallow>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBPSwing, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK13TNerveBPSwing7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN13TNerveBPSwing8theNerveEv\ts\t569\t\t\t1: TNerveBPWait.execute")]
 public unsafe partial class TNerveBPSwing : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBPSwing>
 {
     private static readonly ClassLayout L_ = new("TNerveBPSwing", "13TNerveBPSwing", 8, "", "_ZN13TNerveBPSwing8theNerveEv", "");
@@ -1162,6 +1237,7 @@ public unsafe partial class TNerveBPSwing : global::SunNet.Engine.TNerveBase_TLi
     public static global::SunNet.Engine.TNerveBPSwing theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBPSwing>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBPTakeOff, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK15TNerveBPTakeOff7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN15TNerveBPTakeOff8theNerveEv\ts\t570\t\t\t4: TBossPakkun.gotHipDropDamage, TNerveBPBreakSleep.execute, TNerveBPFall.execute")]
 public unsafe partial class TNerveBPTakeOff : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBPTakeOff>
 {
     private static readonly ClassLayout L_ = new("TNerveBPTakeOff", "15TNerveBPTakeOff", 8, "", "_ZN15TNerveBPTakeOff8theNerveEv", "");
@@ -1176,6 +1252,7 @@ public unsafe partial class TNerveBPTakeOff : global::SunNet.Engine.TNerveBase_T
     public static global::SunNet.Engine.TNerveBPTakeOff theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBPTakeOff>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBPTornado, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK15TNerveBPTornado7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN15TNerveBPTornado8theNerveEv\ts\t571\t\t\t2: TNerveBPFall.execute, TNerveBPWait.execute")]
 public unsafe partial class TNerveBPTornado : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBPTornado>
 {
     private static readonly ClassLayout L_ = new("TNerveBPTornado", "15TNerveBPTornado", 8, "", "_ZN15TNerveBPTornado8theNerveEv", "");
@@ -1190,6 +1267,7 @@ public unsafe partial class TNerveBPTornado : global::SunNet.Engine.TNerveBase_T
     public static global::SunNet.Engine.TNerveBPTornado theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBPTornado>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBPTouchDown, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK17TNerveBPTouchDown7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN17TNerveBPTouchDown8theNerveEv\ts\t572\t\t\t1: TNerveBPTakeOff.execute")]
 public unsafe partial class TNerveBPTouchDown : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBPTouchDown>
 {
     private static readonly ClassLayout L_ = new("TNerveBPTouchDown", "17TNerveBPTouchDown", 8, "", "_ZN17TNerveBPTouchDown8theNerveEv", "");
@@ -1204,6 +1282,7 @@ public unsafe partial class TNerveBPTouchDown : global::SunNet.Engine.TNerveBase
     public static global::SunNet.Engine.TNerveBPTouchDown theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBPTouchDown>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBPTumble, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK14TNerveBPTumble7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN14TNerveBPTumble8theNerveEv\ts\t573\t\t\t1: TNerveBPTumbleIn.execute")]
 public unsafe partial class TNerveBPTumble : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBPTumble>
 {
     private static readonly ClassLayout L_ = new("TNerveBPTumble", "14TNerveBPTumble", 8, "", "_ZN14TNerveBPTumble8theNerveEv", "");
@@ -1218,6 +1297,7 @@ public unsafe partial class TNerveBPTumble : global::SunNet.Engine.TNerveBase_TL
     public static global::SunNet.Engine.TNerveBPTumble theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBPTumble>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBPTumbleIn, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK16TNerveBPTumbleIn7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN16TNerveBPTumbleIn8theNerveEv\ts\t574\t\t\t1: TNerveBPSwallow.execute")]
 public unsafe partial class TNerveBPTumbleIn : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBPTumbleIn>
 {
     private static readonly ClassLayout L_ = new("TNerveBPTumbleIn", "16TNerveBPTumbleIn", 8, "", "_ZN16TNerveBPTumbleIn8theNerveEv", "");
@@ -1232,6 +1312,7 @@ public unsafe partial class TNerveBPTumbleIn : global::SunNet.Engine.TNerveBase_
     public static global::SunNet.Engine.TNerveBPTumbleIn theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBPTumbleIn>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBPTumbleOut, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK17TNerveBPTumbleOut7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN17TNerveBPTumbleOut8theNerveEv\ts\t575\t\t\t3: TBossPakkun.gotHipDropDamage, TBossPakkun.setGroundCollision, TNerveBPTumble.execute")]
 public unsafe partial class TNerveBPTumbleOut : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBPTumbleOut>
 {
     private static readonly ClassLayout L_ = new("TNerveBPTumbleOut", "17TNerveBPTumbleOut", 8, "", "_ZN17TNerveBPTumbleOut8theNerveEv", "");
@@ -1246,6 +1327,7 @@ public unsafe partial class TNerveBPTumbleOut : global::SunNet.Engine.TNerveBase
     public static global::SunNet.Engine.TNerveBPTumbleOut theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBPTumbleOut>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBPVomit, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK13TNerveBPVomit7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN13TNerveBPVomit8theNerveEv\ts\t576\t\t\t2: TNerveBPFall.execute, TNerveBPWait.execute")]
 public unsafe partial class TNerveBPVomit : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBPVomit>
 {
     private static readonly ClassLayout L_ = new("TNerveBPVomit", "13TNerveBPVomit", 8, "", "_ZN13TNerveBPVomit8theNerveEv", "");
@@ -1260,6 +1342,7 @@ public unsafe partial class TNerveBPVomit : global::SunNet.Engine.TNerveBase_TLi
     public static global::SunNet.Engine.TNerveBPVomit theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBPVomit>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBPWait, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK12TNerveBPWait7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN12TNerveBPWait8theNerveEv\ts\t577\t\t\t8: TBossPakkun.gotHipDropDamage, TBossPakkun.init, TNerveBPCannon.execute")]
 public unsafe partial class TNerveBPWait : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBPWait>
 {
     private static readonly ClassLayout L_ = new("TNerveBPWait", "12TNerveBPWait", 8, "", "_ZN12TNerveBPWait8theNerveEv", "");
@@ -1274,6 +1357,7 @@ public unsafe partial class TNerveBPWait : global::SunNet.Engine.TNerveBase_TLiv
     public static global::SunNet.Engine.TNerveBPWait theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBPWait>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBPWaitL, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK13TNerveBPWaitL7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN13TNerveBPWaitL8theNerveEv\ts\t578\t\t\t3: TBossPakkun.init, TNerveBPCannonL.execute, TNerveBPWaitL.execute")]
 public unsafe partial class TNerveBPWaitL : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBPWaitL>
 {
     private static readonly ClassLayout L_ = new("TNerveBPWaitL", "13TNerveBPWaitL", 8, "", "_ZN13TNerveBPWaitL8theNerveEv", "");
@@ -1288,6 +1372,7 @@ public unsafe partial class TNerveBPWaitL : global::SunNet.Engine.TNerveBase_TLi
     public static global::SunNet.Engine.TNerveBPWaitL theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBPWaitL>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBWBark, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK12TNerveBWBark7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN12TNerveBWBark8theNerveEv\ts\t579\t\t\t1: TBossWanwan.perform")]
 public unsafe partial class TNerveBWBark : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBWBark>
 {
     private static readonly ClassLayout L_ = new("TNerveBWBark", "12TNerveBWBark", 8, "", "_ZN12TNerveBWBark8theNerveEv", "");
@@ -1302,6 +1387,7 @@ public unsafe partial class TNerveBWBark : global::SunNet.Engine.TNerveBase_TLiv
     public static global::SunNet.Engine.TNerveBWBark theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBWBark>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBWDie, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK11TNerveBWDie7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN11TNerveBWDie8theNerveEv\ts\t580\t\t\t5: TBWBinder.bind, TBWPicket.moveRequest, TBossWanwan.perform")]
 public unsafe partial class TNerveBWDie : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBWDie>
 {
     private static readonly ClassLayout L_ = new("TNerveBWDie", "11TNerveBWDie", 8, "", "_ZN11TNerveBWDie8theNerveEv", "");
@@ -1316,6 +1402,7 @@ public unsafe partial class TNerveBWDie : global::SunNet.Engine.TNerveBase_TLive
     public static global::SunNet.Engine.TNerveBWDie theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBWDie>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBWFall, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK12TNerveBWFall7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN12TNerveBWFall8theNerveEv\ts\t581\t\t\t1: TNerveBWJumpAway.execute")]
 public unsafe partial class TNerveBWFall : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBWFall>
 {
     private static readonly ClassLayout L_ = new("TNerveBWFall", "12TNerveBWFall", 8, "", "_ZN12TNerveBWFall8theNerveEv", "");
@@ -1330,6 +1417,7 @@ public unsafe partial class TNerveBWFall : global::SunNet.Engine.TNerveBase_TLiv
     public static global::SunNet.Engine.TNerveBWFall theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBWFall>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBWGraphWander, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveBWGraphWander7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveBWGraphWander8theNerveEv\ts\t582\t\t\t9: TBossWanwan.init, TBossWanwan.perform, TNerveBWBark.execute")]
 public unsafe partial class TNerveBWGraphWander : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBWGraphWander>
 {
     private static readonly ClassLayout L_ = new("TNerveBWGraphWander", "19TNerveBWGraphWander", 8, "", "_ZN19TNerveBWGraphWander8theNerveEv", "");
@@ -1344,6 +1432,7 @@ public unsafe partial class TNerveBWGraphWander : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveBWGraphWander theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBWGraphWander>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBWJump, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK12TNerveBWJump7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN12TNerveBWJump8theNerveEv\ts\t583\t\t\t1: TNerveBWGraphWander.execute")]
 public unsafe partial class TNerveBWJump : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBWJump>
 {
     private static readonly ClassLayout L_ = new("TNerveBWJump", "12TNerveBWJump", 8, "", "_ZN12TNerveBWJump8theNerveEv", "");
@@ -1358,6 +1447,7 @@ public unsafe partial class TNerveBWJump : global::SunNet.Engine.TNerveBase_TLiv
     public static global::SunNet.Engine.TNerveBWJump theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBWJump>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBWJumpAway, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK16TNerveBWJumpAway7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN16TNerveBWJumpAway8theNerveEv\ts\t584\t\t\t")]
 public unsafe partial class TNerveBWJumpAway : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBWJumpAway>
 {
     private static readonly ClassLayout L_ = new("TNerveBWJumpAway", "16TNerveBWJumpAway", 8, "", "_ZN16TNerveBWJumpAway8theNerveEv", "");
@@ -1372,6 +1462,7 @@ public unsafe partial class TNerveBWJumpAway : global::SunNet.Engine.TNerveBase_
     public static global::SunNet.Engine.TNerveBWJumpAway theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBWJumpAway>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBWJumpToBath, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveBWJumpToBath7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveBWJumpToBath8theNerveEv\ts\t585\t\t\t5: TBWBinder.bind, TBWPicket.moveRequest, TBossWanwan.perform")]
 public unsafe partial class TNerveBWJumpToBath : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBWJumpToBath>
 {
     private static readonly ClassLayout L_ = new("TNerveBWJumpToBath", "18TNerveBWJumpToBath", 8, "", "_ZN18TNerveBWJumpToBath8theNerveEv", "");
@@ -1386,6 +1477,7 @@ public unsafe partial class TNerveBWJumpToBath : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveBWJumpToBath theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBWJumpToBath>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBWRoll, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK12TNerveBWRoll7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN12TNerveBWRoll8theNerveEv\ts\t586\t\t\t")]
 public unsafe partial class TNerveBWRoll : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBWRoll>
 {
     private static readonly ClassLayout L_ = new("TNerveBWRoll", "12TNerveBWRoll", 8, "", "_ZN12TNerveBWRoll8theNerveEv", "");
@@ -1400,6 +1492,7 @@ public unsafe partial class TNerveBWRoll : global::SunNet.Engine.TNerveBase_TLiv
     public static global::SunNet.Engine.TNerveBWRoll theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBWRoll>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBWShake, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK13TNerveBWShake7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN13TNerveBWShake8theNerveEv\ts\t587\t\t\t1: TBossWanwan.perform")]
 public unsafe partial class TNerveBWShake : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBWShake>
 {
     private static readonly ClassLayout L_ = new("TNerveBWShake", "13TNerveBWShake", 8, "", "_ZN13TNerveBWShake8theNerveEv", "");
@@ -1414,6 +1507,7 @@ public unsafe partial class TNerveBWShake : global::SunNet.Engine.TNerveBase_TLi
     public static global::SunNet.Engine.TNerveBWShake theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBWShake>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBWStun, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK12TNerveBWStun7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN12TNerveBWStun8theNerveEv\ts\t588\t\t\t")]
 public unsafe partial class TNerveBWStun : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBWStun>
 {
     private static readonly ClassLayout L_ = new("TNerveBWStun", "12TNerveBWStun", 8, "", "_ZN12TNerveBWStun8theNerveEv", "");
@@ -1428,6 +1522,7 @@ public unsafe partial class TNerveBWStun : global::SunNet.Engine.TNerveBase_TLiv
     public static global::SunNet.Engine.TNerveBWStun theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBWStun>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBWWakeup, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK14TNerveBWWakeup7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN14TNerveBWWakeup8theNerveEv\ts\t589\t\t\t1: TNerveBWStun.execute")]
 public unsafe partial class TNerveBWWakeup : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBWWakeup>
 {
     private static readonly ClassLayout L_ = new("TNerveBWWakeup", "14TNerveBWWakeup", 8, "", "_ZN14TNerveBWWakeup8theNerveEv", "");
@@ -1458,6 +1553,7 @@ public unsafe partial class TNerveBase_TLiveActor : global::SunNet.Engine.GameCl
     [UnmanagedCallersOnly] private static int execute_721(nint self_, nint a1) { try { return Called<global::SunNet.Engine.TNerveBase_TLiveActor>(self_).execute(At<global::SunNet.Engine.TSpineBase_TLiveActor>(a1)); } catch (Exception e_) { Failed(self_, "execute", e_); return default; } }
 }
 /// <summary>TNerveBathtubKillerBreak, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK24TNerveBathtubKillerBreak7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN24TNerveBathtubKillerBreak8theNerveEv\ts\t590\t\t\t6: TBathtubKiller.attackToMario, TBathtubKiller.behaveToWater, TBathtubKiller.bind")]
 public unsafe partial class TNerveBathtubKillerBreak : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBathtubKillerBreak>
 {
     private static readonly ClassLayout L_ = new("TNerveBathtubKillerBreak", "24TNerveBathtubKillerBreak", 8, "", "_ZN24TNerveBathtubKillerBreak8theNerveEv", "");
@@ -1472,6 +1568,7 @@ public unsafe partial class TNerveBathtubKillerBreak : global::SunNet.Engine.TNe
     public static global::SunNet.Engine.TNerveBathtubKillerBreak theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBathtubKillerBreak>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBathtubKillerChase, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK24TNerveBathtubKillerChase7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN24TNerveBathtubKillerChase8theNerveEv\ts\t591\t\t\t2: TNerveBathtubKillerChaseStraight.execute, TNerveBathtubKillerWander.execute")]
 public unsafe partial class TNerveBathtubKillerChase : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBathtubKillerChase>
 {
     private static readonly ClassLayout L_ = new("TNerveBathtubKillerChase", "24TNerveBathtubKillerChase", 8, "", "_ZN24TNerveBathtubKillerChase8theNerveEv", "");
@@ -1486,6 +1583,7 @@ public unsafe partial class TNerveBathtubKillerChase : global::SunNet.Engine.TNe
     public static global::SunNet.Engine.TNerveBathtubKillerChase theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBathtubKillerChase>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBathtubKillerChaseStraight, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK32TNerveBathtubKillerChaseStraight7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN32TNerveBathtubKillerChaseStraight8theNerveEv\ts\t592\t\t\t1: TNerveBathtubKillerChase.execute")]
 public unsafe partial class TNerveBathtubKillerChaseStraight : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBathtubKillerChaseStraight>
 {
     private static readonly ClassLayout L_ = new("TNerveBathtubKillerChaseStraight", "32TNerveBathtubKillerChaseStraight", 8, "", "_ZN32TNerveBathtubKillerChaseStraight8theNerveEv", "");
@@ -1500,6 +1598,7 @@ public unsafe partial class TNerveBathtubKillerChaseStraight : global::SunNet.En
     public static global::SunNet.Engine.TNerveBathtubKillerChaseStraight theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBathtubKillerChaseStraight>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBathtubKillerExplosion, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK28TNerveBathtubKillerExplosion7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN28TNerveBathtubKillerExplosion8theNerveEv\ts\t593\t\t\t6: TBathtubKiller.attackToMario, TBathtubKiller.behaveToWater, TBathtubKiller.bind")]
 public unsafe partial class TNerveBathtubKillerExplosion : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBathtubKillerExplosion>
 {
     private static readonly ClassLayout L_ = new("TNerveBathtubKillerExplosion", "28TNerveBathtubKillerExplosion", 8, "", "_ZN28TNerveBathtubKillerExplosion8theNerveEv", "");
@@ -1514,6 +1613,7 @@ public unsafe partial class TNerveBathtubKillerExplosion : global::SunNet.Engine
     public static global::SunNet.Engine.TNerveBathtubKillerExplosion theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBathtubKillerExplosion>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBathtubKillerStraight, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK27TNerveBathtubKillerStraight7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN27TNerveBathtubKillerStraight8theNerveEv\ts\t594\t\t\t3: TNerveBathtubKillerChase.execute, TNerveBathtubKillerChaseStraight.execute, TNerveBathtubKillerWander.execute")]
 public unsafe partial class TNerveBathtubKillerStraight : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBathtubKillerStraight>
 {
     private static readonly ClassLayout L_ = new("TNerveBathtubKillerStraight", "27TNerveBathtubKillerStraight", 8, "", "_ZN27TNerveBathtubKillerStraight8theNerveEv", "");
@@ -1528,6 +1628,7 @@ public unsafe partial class TNerveBathtubKillerStraight : global::SunNet.Engine.
     public static global::SunNet.Engine.TNerveBathtubKillerStraight theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBathtubKillerStraight>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBathtubKillerWander, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK25TNerveBathtubKillerWander7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN25TNerveBathtubKillerWander8theNerveEv\ts\t595\t\t\t1: TBathtubKiller.resetBathtubKiller")]
 public unsafe partial class TNerveBathtubKillerWander : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBathtubKillerWander>
 {
     private static readonly ClassLayout L_ = new("TNerveBathtubKillerWander", "25TNerveBathtubKillerWander", 8, "", "_ZN25TNerveBathtubKillerWander8theNerveEv", "");
@@ -1542,6 +1643,7 @@ public unsafe partial class TNerveBathtubKillerWander : global::SunNet.Engine.TN
     public static global::SunNet.Engine.TNerveBathtubKillerWander theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBathtubKillerWander>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBeeHiveAttack, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveBeeHiveAttack7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveBeeHiveAttack8theNerveEv\ts\t596\t\t\t2: TNerveBeeHiveBreak.execute, TNerveBeeHiveMarioWaterIn.execute")]
 public unsafe partial class TNerveBeeHiveAttack : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBeeHiveAttack>
 {
     private static readonly ClassLayout L_ = new("TNerveBeeHiveAttack", "19TNerveBeeHiveAttack", 8, "", "_ZN19TNerveBeeHiveAttack8theNerveEv", "");
@@ -1556,6 +1658,7 @@ public unsafe partial class TNerveBeeHiveAttack : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveBeeHiveAttack theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBeeHiveAttack>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBeeHiveBreak, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveBeeHiveBreak7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveBeeHiveBreak8theNerveEv\ts\t597\t\t\t1: TNerveBeeHiveFall.execute")]
 public unsafe partial class TNerveBeeHiveBreak : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBeeHiveBreak>
 {
     private static readonly ClassLayout L_ = new("TNerveBeeHiveBreak", "18TNerveBeeHiveBreak", 8, "", "_ZN18TNerveBeeHiveBreak8theNerveEv", "");
@@ -1570,6 +1673,7 @@ public unsafe partial class TNerveBeeHiveBreak : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveBeeHiveBreak theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBeeHiveBreak>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBeeHiveFall, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK17TNerveBeeHiveFall7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN17TNerveBeeHiveFall8theNerveEv\ts\t598\t\t\t4: TBeeHive.isFalling, TBeeHive.receiveMessage, TBeeHive.setShakePower")]
 public unsafe partial class TNerveBeeHiveFall : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBeeHiveFall>
 {
     private static readonly ClassLayout L_ = new("TNerveBeeHiveFall", "17TNerveBeeHiveFall", 8, "", "_ZN17TNerveBeeHiveFall8theNerveEv", "");
@@ -1584,6 +1688,7 @@ public unsafe partial class TNerveBeeHiveFall : global::SunNet.Engine.TNerveBase
     public static global::SunNet.Engine.TNerveBeeHiveFall theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBeeHiveFall>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBeeHiveMarioWaterIn, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK25TNerveBeeHiveMarioWaterIn7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN25TNerveBeeHiveMarioWaterIn8theNerveEv\ts\t599\t\t\t1: TNerveBeeHiveAttack.execute")]
 public unsafe partial class TNerveBeeHiveMarioWaterIn : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBeeHiveMarioWaterIn>
 {
     private static readonly ClassLayout L_ = new("TNerveBeeHiveMarioWaterIn", "25TNerveBeeHiveMarioWaterIn", 8, "", "_ZN25TNerveBeeHiveMarioWaterIn8theNerveEv", "");
@@ -1598,6 +1703,7 @@ public unsafe partial class TNerveBeeHiveMarioWaterIn : global::SunNet.Engine.TN
     public static global::SunNet.Engine.TNerveBeeHiveMarioWaterIn theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBeeHiveMarioWaterIn>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBeeHiveReset, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveBeeHiveReset7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveBeeHiveReset8theNerveEv\ts\t600\t\t\t2: TNerveBeeHiveAttack.execute, TNerveBeeHiveMarioWaterIn.execute")]
 public unsafe partial class TNerveBeeHiveReset : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBeeHiveReset>
 {
     private static readonly ClassLayout L_ = new("TNerveBeeHiveReset", "18TNerveBeeHiveReset", 8, "", "_ZN18TNerveBeeHiveReset8theNerveEv", "");
@@ -1612,6 +1718,7 @@ public unsafe partial class TNerveBeeHiveReset : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveBeeHiveReset theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBeeHiveReset>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBeeHiveWait, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK17TNerveBeeHiveWait7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN17TNerveBeeHiveWait8theNerveEv\ts\t601\t\t\t4: TBeeHive.init, TBeeHive.isWaiting, TBeeHive.receiveMessage")]
 public unsafe partial class TNerveBeeHiveWait : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBeeHiveWait>
 {
     private static readonly ClassLayout L_ = new("TNerveBeeHiveWait", "17TNerveBeeHiveWait", 8, "", "_ZN17TNerveBeeHiveWait8theNerveEv", "");
@@ -1626,6 +1733,7 @@ public unsafe partial class TNerveBeeHiveWait : global::SunNet.Engine.TNerveBase
     public static global::SunNet.Engine.TNerveBeeHiveWait theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBeeHiveWait>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBombHeiAttack, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveBombHeiAttack7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveBombHeiAttack8theNerveEv\ts\t602\t\t\t1: TNerveBombHeiGenerate.execute")]
 public unsafe partial class TNerveBombHeiAttack : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBombHeiAttack>
 {
     private static readonly ClassLayout L_ = new("TNerveBombHeiAttack", "19TNerveBombHeiAttack", 8, "", "_ZN19TNerveBombHeiAttack8theNerveEv", "");
@@ -1640,6 +1748,7 @@ public unsafe partial class TNerveBombHeiAttack : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveBombHeiAttack theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBombHeiAttack>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBombHeiExplosion, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveBombHeiExplosion7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN22TNerveBombHeiExplosion8theNerveEv\ts\t603\t\t\t10: TBombHei.attackToMario, TBombHei.forceKill, TBombHei.isCollidMove")]
 public unsafe partial class TNerveBombHeiExplosion : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBombHeiExplosion>
 {
     private static readonly ClassLayout L_ = new("TNerveBombHeiExplosion", "22TNerveBombHeiExplosion", 8, "", "_ZN22TNerveBombHeiExplosion8theNerveEv", "");
@@ -1654,6 +1763,7 @@ public unsafe partial class TNerveBombHeiExplosion : global::SunNet.Engine.TNerv
     public static global::SunNet.Engine.TNerveBombHeiExplosion theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBombHeiExplosion>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBombHeiGenerate, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK21TNerveBombHeiGenerate7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN21TNerveBombHeiGenerate8theNerveEv\ts\t604\t\t\t2: TBombHei.init, TBombHei.moveObject")]
 public unsafe partial class TNerveBombHeiGenerate : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBombHeiGenerate>
 {
     private static readonly ClassLayout L_ = new("TNerveBombHeiGenerate", "21TNerveBombHeiGenerate", 8, "", "_ZN21TNerveBombHeiGenerate8theNerveEv", "");
@@ -1668,6 +1778,7 @@ public unsafe partial class TNerveBombHeiGenerate : global::SunNet.Engine.TNerve
     public static global::SunNet.Engine.TNerveBombHeiGenerate theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBombHeiGenerate>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBombHeiPickUp, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveBombHeiPickUp7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveBombHeiPickUp8theNerveEv\ts\t605\t\t\t1: TBombHei.behaveToTaken")]
 public unsafe partial class TNerveBombHeiPickUp : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBombHeiPickUp>
 {
     private static readonly ClassLayout L_ = new("TNerveBombHeiPickUp", "19TNerveBombHeiPickUp", 8, "", "_ZN19TNerveBombHeiPickUp8theNerveEv", "");
@@ -1682,6 +1793,7 @@ public unsafe partial class TNerveBombHeiPickUp : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveBombHeiPickUp theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBombHeiPickUp>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBombHeiThrown, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveBombHeiThrown7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveBombHeiThrown8theNerveEv\ts\t606\t\t\t6: TBombHei.behaveToRelease, TBombHei.bombIn, TBombHei.getGravityY")]
 public unsafe partial class TNerveBombHeiThrown : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBombHeiThrown>
 {
     private static readonly ClassLayout L_ = new("TNerveBombHeiThrown", "19TNerveBombHeiThrown", 8, "", "_ZN19TNerveBombHeiThrown8theNerveEv", "");
@@ -1696,6 +1808,7 @@ public unsafe partial class TNerveBombHeiThrown : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveBombHeiThrown theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBombHeiThrown>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBombHeiWaitExplosion, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK26TNerveBombHeiWaitExplosion7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN26TNerveBombHeiWaitExplosion8theNerveEv\ts\t607\t\t\t2: TBombHei.behaveToWater, TBombHei.moveObject")]
 public unsafe partial class TNerveBombHeiWaitExplosion : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBombHeiWaitExplosion>
 {
     private static readonly ClassLayout L_ = new("TNerveBombHeiWaitExplosion", "26TNerveBombHeiWaitExplosion", 8, "", "_ZN26TNerveBombHeiWaitExplosion8theNerveEv", "");
@@ -1710,6 +1823,7 @@ public unsafe partial class TNerveBombHeiWaitExplosion : global::SunNet.Engine.T
     public static global::SunNet.Engine.TNerveBombHeiWaitExplosion theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBombHeiWaitExplosion>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBombHeiWalkExplosion, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK26TNerveBombHeiWalkExplosion7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN26TNerveBombHeiWalkExplosion8theNerveEv\ts\t608\t\t\t2: TBombHei.behaveToRelease, TBombHei.moveObject")]
 public unsafe partial class TNerveBombHeiWalkExplosion : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBombHeiWalkExplosion>
 {
     private static readonly ClassLayout L_ = new("TNerveBombHeiWalkExplosion", "26TNerveBombHeiWalkExplosion", 8, "", "_ZN26TNerveBombHeiWalkExplosion8theNerveEv", "");
@@ -1724,6 +1838,7 @@ public unsafe partial class TNerveBombHeiWalkExplosion : global::SunNet.Engine.T
     public static global::SunNet.Engine.TNerveBombHeiWalkExplosion theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBombHeiWalkExplosion>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBossEelAppear, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveBossEelAppear7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveBossEelAppear8theNerveEv\ts\t609\t\t\t2: TNerveBossEelFirstSpin.execute, TNerveBossEelSecondSpin.execute")]
 public unsafe partial class TNerveBossEelAppear : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBossEelAppear>
 {
     private static readonly ClassLayout L_ = new("TNerveBossEelAppear", "19TNerveBossEelAppear", 8, "", "_ZN19TNerveBossEelAppear8theNerveEv", "");
@@ -1738,6 +1853,7 @@ public unsafe partial class TNerveBossEelAppear : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveBossEelAppear theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBossEelAppear>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBossEelDie, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK16TNerveBossEelDie7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN16TNerveBossEelDie8theNerveEv\ts\t610\t\t\t2: TBossEel.deadCheck, TBossEel.perform")]
 public unsafe partial class TNerveBossEelDie : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBossEelDie>
 {
     private static readonly ClassLayout L_ = new("TNerveBossEelDie", "16TNerveBossEelDie", 8, "", "_ZN16TNerveBossEelDie8theNerveEv", "");
@@ -1752,6 +1868,7 @@ public unsafe partial class TNerveBossEelDie : global::SunNet.Engine.TNerveBase_
     public static global::SunNet.Engine.TNerveBossEelDie theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBossEelDie>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBossEelEat, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK16TNerveBossEelEat7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN16TNerveBossEelEat8theNerveEv\ts\t611\t\t\t4: TBossEel.forceEat, TBossEel.isValidToothDamage, TBossEelTooth.perform")]
 public unsafe partial class TNerveBossEelEat : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBossEelEat>
 {
     private static readonly ClassLayout L_ = new("TNerveBossEelEat", "16TNerveBossEelEat", 8, "", "_ZN16TNerveBossEelEat8theNerveEv", "");
@@ -1766,6 +1883,7 @@ public unsafe partial class TNerveBossEelEat : global::SunNet.Engine.TNerveBase_
     public static global::SunNet.Engine.TNerveBossEelEat theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBossEelEat>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBossEelFirstSpin, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveBossEelFirstSpin7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN22TNerveBossEelFirstSpin8theNerveEv\ts\t612\t\t\t2: TBossEel.perform, TNerveBossEelWaitAppear.execute")]
 public unsafe partial class TNerveBossEelFirstSpin : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBossEelFirstSpin>
 {
     private static readonly ClassLayout L_ = new("TNerveBossEelFirstSpin", "22TNerveBossEelFirstSpin", 8, "", "_ZN22TNerveBossEelFirstSpin8theNerveEv", "");
@@ -1780,6 +1898,7 @@ public unsafe partial class TNerveBossEelFirstSpin : global::SunNet.Engine.TNerv
     public static global::SunNet.Engine.TNerveBossEelFirstSpin theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBossEelFirstSpin>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBossEelMouthOpenWait, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK26TNerveBossEelMouthOpenWait7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN26TNerveBossEelMouthOpenWait8theNerveEv\ts\t613\t\t\t2: TBossEel.perform, TNerveBossEelOutWait.execute")]
 public unsafe partial class TNerveBossEelMouthOpenWait : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBossEelMouthOpenWait>
 {
     private static readonly ClassLayout L_ = new("TNerveBossEelMouthOpenWait", "26TNerveBossEelMouthOpenWait", 8, "", "_ZN26TNerveBossEelMouthOpenWait8theNerveEv", "");
@@ -1794,6 +1913,7 @@ public unsafe partial class TNerveBossEelMouthOpenWait : global::SunNet.Engine.T
     public static global::SunNet.Engine.TNerveBossEelMouthOpenWait theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBossEelMouthOpenWait>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBossEelOutWait, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK20TNerveBossEelOutWait7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN20TNerveBossEelOutWait8theNerveEv\ts\t614\t\t\t2: TNerveBossEelAppear.execute, TNerveBossEelOutWait.execute")]
 public unsafe partial class TNerveBossEelOutWait : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBossEelOutWait>
 {
     private static readonly ClassLayout L_ = new("TNerveBossEelOutWait", "20TNerveBossEelOutWait", 8, "", "_ZN20TNerveBossEelOutWait8theNerveEv", "");
@@ -1808,6 +1928,7 @@ public unsafe partial class TNerveBossEelOutWait : global::SunNet.Engine.TNerveB
     public static global::SunNet.Engine.TNerveBossEelOutWait theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBossEelOutWait>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBossEelQuickBack, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveBossEelQuickBack7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN22TNerveBossEelQuickBack8theNerveEv\ts\t615\t\t\t2: TNerveBossEelEat.execute, TNerveBossEelOutWait.execute")]
 public unsafe partial class TNerveBossEelQuickBack : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBossEelQuickBack>
 {
     private static readonly ClassLayout L_ = new("TNerveBossEelQuickBack", "22TNerveBossEelQuickBack", 8, "", "_ZN22TNerveBossEelQuickBack8theNerveEv", "");
@@ -1822,6 +1943,7 @@ public unsafe partial class TNerveBossEelQuickBack : global::SunNet.Engine.TNerv
     public static global::SunNet.Engine.TNerveBossEelQuickBack theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBossEelQuickBack>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBossEelSecondSpin, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK23TNerveBossEelSecondSpin7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN23TNerveBossEelSecondSpin8theNerveEv\ts\t616\t\t\t1: TBossEel.perform")]
 public unsafe partial class TNerveBossEelSecondSpin : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBossEelSecondSpin>
 {
     private static readonly ClassLayout L_ = new("TNerveBossEelSecondSpin", "23TNerveBossEelSecondSpin", 8, "", "_ZN23TNerveBossEelSecondSpin8theNerveEv", "");
@@ -1836,6 +1958,7 @@ public unsafe partial class TNerveBossEelSecondSpin : global::SunNet.Engine.TNer
     public static global::SunNet.Engine.TNerveBossEelSecondSpin theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBossEelSecondSpin>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBossEelSleepOnBottom, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK26TNerveBossEelSleepOnBottom7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN26TNerveBossEelSleepOnBottom8theNerveEv\ts\t617\t\t\t")]
 public unsafe partial class TNerveBossEelSleepOnBottom : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBossEelSleepOnBottom>
 {
     private static readonly ClassLayout L_ = new("TNerveBossEelSleepOnBottom", "26TNerveBossEelSleepOnBottom", 8, "", "_ZN26TNerveBossEelSleepOnBottom8theNerveEv", "");
@@ -1850,6 +1973,7 @@ public unsafe partial class TNerveBossEelSleepOnBottom : global::SunNet.Engine.T
     public static global::SunNet.Engine.TNerveBossEelSleepOnBottom theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBossEelSleepOnBottom>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBossEelSlowBack, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK21TNerveBossEelSlowBack7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN21TNerveBossEelSlowBack8theNerveEv\ts\t618\t\t\t1: TNerveBossEelOutWait.execute")]
 public unsafe partial class TNerveBossEelSlowBack : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBossEelSlowBack>
 {
     private static readonly ClassLayout L_ = new("TNerveBossEelSlowBack", "21TNerveBossEelSlowBack", 8, "", "_ZN21TNerveBossEelSlowBack8theNerveEv", "");
@@ -1864,6 +1988,7 @@ public unsafe partial class TNerveBossEelSlowBack : global::SunNet.Engine.TNerve
     public static global::SunNet.Engine.TNerveBossEelSlowBack theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBossEelSlowBack>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBossEelWaitAppear, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK23TNerveBossEelWaitAppear7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN23TNerveBossEelWaitAppear8theNerveEv\ts\t619\t\t\t1: TBossEel.init")]
 public unsafe partial class TNerveBossEelWaitAppear : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBossEelWaitAppear>
 {
     private static readonly ClassLayout L_ = new("TNerveBossEelWaitAppear", "23TNerveBossEelWaitAppear", 8, "", "_ZN23TNerveBossEelWaitAppear8theNerveEv", "");
@@ -1878,6 +2003,7 @@ public unsafe partial class TNerveBossEelWaitAppear : global::SunNet.Engine.TNer
     public static global::SunNet.Engine.TNerveBossEelWaitAppear theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBossEelWaitAppear>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBossHanachanDamage, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK24TNerveBossHanachanDamage7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN24TNerveBossHanachanDamage8theNerveEv\ts\t620\t\t\t")]
 public unsafe partial class TNerveBossHanachanDamage : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBossHanachanDamage>
 {
     private static readonly ClassLayout L_ = new("TNerveBossHanachanDamage", "24TNerveBossHanachanDamage", 8, "", "_ZN24TNerveBossHanachanDamage8theNerveEv", "");
@@ -1892,6 +2018,7 @@ public unsafe partial class TNerveBossHanachanDamage : global::SunNet.Engine.TNe
     public static global::SunNet.Engine.TNerveBossHanachanDamage theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBossHanachanDamage>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBossHanachanDead, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveBossHanachanDead7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN22TNerveBossHanachanDead8theNerveEv\ts\t621\t\t\t")]
 public unsafe partial class TNerveBossHanachanDead : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBossHanachanDead>
 {
     private static readonly ClassLayout L_ = new("TNerveBossHanachanDead", "22TNerveBossHanachanDead", 8, "", "_ZN22TNerveBossHanachanDead8theNerveEv", "");
@@ -1906,6 +2033,7 @@ public unsafe partial class TNerveBossHanachanDead : global::SunNet.Engine.TNerv
     public static global::SunNet.Engine.TNerveBossHanachanDead theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBossHanachanDead>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBossHanachanDown, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveBossHanachanDown7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN22TNerveBossHanachanDown8theNerveEv\ts\t622\t\t\t1: TNerveBossHanachanTumble.execute")]
 public unsafe partial class TNerveBossHanachanDown : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBossHanachanDown>
 {
     private static readonly ClassLayout L_ = new("TNerveBossHanachanDown", "22TNerveBossHanachanDown", 8, "", "_ZN22TNerveBossHanachanDown8theNerveEv", "");
@@ -1920,6 +2048,7 @@ public unsafe partial class TNerveBossHanachanDown : global::SunNet.Engine.TNerv
     public static global::SunNet.Engine.TNerveBossHanachanDown theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBossHanachanDown>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBossHanachanGetUp, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK23TNerveBossHanachanGetUp7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN23TNerveBossHanachanGetUp8theNerveEv\ts\t623\t\t\t2: TNerveBossHanachanDamage.execute, TNerveBossHanachanDown.execute")]
 public unsafe partial class TNerveBossHanachanGetUp : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBossHanachanGetUp>
 {
     private static readonly ClassLayout L_ = new("TNerveBossHanachanGetUp", "23TNerveBossHanachanGetUp", 8, "", "_ZN23TNerveBossHanachanGetUp8theNerveEv", "");
@@ -1934,6 +2063,7 @@ public unsafe partial class TNerveBossHanachanGetUp : global::SunNet.Engine.TNer
     public static global::SunNet.Engine.TNerveBossHanachanGetUp theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBossHanachanGetUp>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBossHanachanGraphWander, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK29TNerveBossHanachanGraphWander7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN29TNerveBossHanachanGraphWander8theNerveEv\ts\t624\t\t\t1: TNerveBossHanachanSnort.execute")]
 public unsafe partial class TNerveBossHanachanGraphWander : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBossHanachanGraphWander>
 {
     private static readonly ClassLayout L_ = new("TNerveBossHanachanGraphWander", "29TNerveBossHanachanGraphWander", 8, "", "_ZN29TNerveBossHanachanGraphWander8theNerveEv", "");
@@ -1948,6 +2078,7 @@ public unsafe partial class TNerveBossHanachanGraphWander : global::SunNet.Engin
     public static global::SunNet.Engine.TNerveBossHanachanGraphWander theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBossHanachanGraphWander>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBossHanachanSnort, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK23TNerveBossHanachanSnort7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN23TNerveBossHanachanSnort8theNerveEv\ts\t625\t\t\t1: TNerveBossHanachanGetUp.execute")]
 public unsafe partial class TNerveBossHanachanSnort : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBossHanachanSnort>
 {
     private static readonly ClassLayout L_ = new("TNerveBossHanachanSnort", "23TNerveBossHanachanSnort", 8, "", "_ZN23TNerveBossHanachanSnort8theNerveEv", "");
@@ -1962,6 +2093,7 @@ public unsafe partial class TNerveBossHanachanSnort : global::SunNet.Engine.TNer
     public static global::SunNet.Engine.TNerveBossHanachanSnort theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBossHanachanSnort>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBossHanachanTumble, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK24TNerveBossHanachanTumble7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN24TNerveBossHanachanTumble8theNerveEv\ts\t626\t\t\t1: TNerveBossHanachanGraphWander.execute")]
 public unsafe partial class TNerveBossHanachanTumble : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBossHanachanTumble>
 {
     private static readonly ClassLayout L_ = new("TNerveBossHanachanTumble", "24TNerveBossHanachanTumble", 8, "", "_ZN24TNerveBossHanachanTumble8theNerveEv", "");
@@ -1976,6 +2108,7 @@ public unsafe partial class TNerveBossHanachanTumble : global::SunNet.Engine.TNe
     public static global::SunNet.Engine.TNerveBossHanachanTumble theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBossHanachanTumble>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBossTelesaAppear, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveBossTelesaAppear7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN22TNerveBossTelesaAppear8theNerveEv\ts\t627\t\t\t2: TBossTelesa.tongueHitWater, TNerveBossTelesaHideWait.execute")]
 public unsafe partial class TNerveBossTelesaAppear : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBossTelesaAppear>
 {
     private static readonly ClassLayout L_ = new("TNerveBossTelesaAppear", "22TNerveBossTelesaAppear", 8, "", "_ZN22TNerveBossTelesaAppear8theNerveEv", "");
@@ -1990,6 +2123,7 @@ public unsafe partial class TNerveBossTelesaAppear : global::SunNet.Engine.TNerv
     public static global::SunNet.Engine.TNerveBossTelesaAppear theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBossTelesaAppear>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBossTelesaDie, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveBossTelesaDie7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveBossTelesaDie8theNerveEv\ts\t628\t\t\t4: TBossTelesa.forceHide, TBossTelesa.kill, TBossTelesa.moveObject")]
 public unsafe partial class TNerveBossTelesaDie : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBossTelesaDie>
 {
     private static readonly ClassLayout L_ = new("TNerveBossTelesaDie", "19TNerveBossTelesaDie", 8, "", "_ZN19TNerveBossTelesaDie8theNerveEv", "");
@@ -2004,6 +2138,7 @@ public unsafe partial class TNerveBossTelesaDie : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveBossTelesaDie theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBossTelesaDie>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBossTelesaFallDemo, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK24TNerveBossTelesaFallDemo7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN24TNerveBossTelesaFallDemo8theNerveEv\ts\t629\t\t\t2: TBossTelesa.init, TBossTelesa.moveObject")]
 public unsafe partial class TNerveBossTelesaFallDemo : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBossTelesaFallDemo>
 {
     private static readonly ClassLayout L_ = new("TNerveBossTelesaFallDemo", "24TNerveBossTelesaFallDemo", 8, "", "_ZN24TNerveBossTelesaFallDemo8theNerveEv", "");
@@ -2018,6 +2153,7 @@ public unsafe partial class TNerveBossTelesaFallDemo : global::SunNet.Engine.TNe
     public static global::SunNet.Engine.TNerveBossTelesaFallDemo theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBossTelesaFallDemo>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBossTelesaFreeze, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveBossTelesaFreeze7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN22TNerveBossTelesaFreeze8theNerveEv\ts\t630\t\t\t1: TBossTelesa.checkMessage")]
 public unsafe partial class TNerveBossTelesaFreeze : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBossTelesaFreeze>
 {
     private static readonly ClassLayout L_ = new("TNerveBossTelesaFreeze", "22TNerveBossTelesaFreeze", 8, "", "_ZN22TNerveBossTelesaFreeze8theNerveEv", "");
@@ -2032,6 +2168,7 @@ public unsafe partial class TNerveBossTelesaFreeze : global::SunNet.Engine.TNerv
     public static global::SunNet.Engine.TNerveBossTelesaFreeze theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBossTelesaFreeze>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBossTelesaHide, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK20TNerveBossTelesaHide7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN20TNerveBossTelesaHide8theNerveEv\ts\t631\t\t\t3: TBossTelesa.damageRecover, TBossTelesa.forceHide, TNerveBossTelesaPrepareSlot.execute")]
 public unsafe partial class TNerveBossTelesaHide : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBossTelesaHide>
 {
     private static readonly ClassLayout L_ = new("TNerveBossTelesaHide", "20TNerveBossTelesaHide", 8, "", "_ZN20TNerveBossTelesaHide8theNerveEv", "");
@@ -2046,6 +2183,7 @@ public unsafe partial class TNerveBossTelesaHide : global::SunNet.Engine.TNerveB
     public static global::SunNet.Engine.TNerveBossTelesaHide theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBossTelesaHide>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBossTelesaHideWait, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK24TNerveBossTelesaHideWait7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN24TNerveBossTelesaHideWait8theNerveEv\ts\t632\t\t\t2: TNerveBossTelesaFallDemo.execute, TNerveBossTelesaHide.execute")]
 public unsafe partial class TNerveBossTelesaHideWait : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBossTelesaHideWait>
 {
     private static readonly ClassLayout L_ = new("TNerveBossTelesaHideWait", "24TNerveBossTelesaHideWait", 8, "", "_ZN24TNerveBossTelesaHideWait8theNerveEv", "");
@@ -2060,6 +2198,7 @@ public unsafe partial class TNerveBossTelesaHideWait : global::SunNet.Engine.TNe
     public static global::SunNet.Engine.TNerveBossTelesaHideWait theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBossTelesaHideWait>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBossTelesaPrepareSlot, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK27TNerveBossTelesaPrepareSlot7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN27TNerveBossTelesaPrepareSlot8theNerveEv\ts\t633\t\t\t6: TBossTelesa.checkHitObject, TBossTelesa.checkMessage, TBossTelesa.moveObject")]
 public unsafe partial class TNerveBossTelesaPrepareSlot : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBossTelesaPrepareSlot>
 {
     private static readonly ClassLayout L_ = new("TNerveBossTelesaPrepareSlot", "27TNerveBossTelesaPrepareSlot", 8, "", "_ZN27TNerveBossTelesaPrepareSlot8theNerveEv", "");
@@ -2074,6 +2213,7 @@ public unsafe partial class TNerveBossTelesaPrepareSlot : global::SunNet.Engine.
     public static global::SunNet.Engine.TNerveBossTelesaPrepareSlot theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBossTelesaPrepareSlot>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBossTelesaSlotStart, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK25TNerveBossTelesaSlotStart7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN25TNerveBossTelesaSlotStart8theNerveEv\ts\t634\t\t\t1: TBossTelesa.tongueHitWater")]
 public unsafe partial class TNerveBossTelesaSlotStart : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBossTelesaSlotStart>
 {
     private static readonly ClassLayout L_ = new("TNerveBossTelesaSlotStart", "25TNerveBossTelesaSlotStart", 8, "", "_ZN25TNerveBossTelesaSlotStart8theNerveEv", "");
@@ -2088,6 +2228,7 @@ public unsafe partial class TNerveBossTelesaSlotStart : global::SunNet.Engine.TN
     public static global::SunNet.Engine.TNerveBossTelesaSlotStart theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBossTelesaSlotStart>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBossTelesaSpit, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK20TNerveBossTelesaSpit7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN20TNerveBossTelesaSpit8theNerveEv\ts\t635\t\t\t1: TBossTelesa.checkMessage")]
 public unsafe partial class TNerveBossTelesaSpit : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBossTelesaSpit>
 {
     private static readonly ClassLayout L_ = new("TNerveBossTelesaSpit", "20TNerveBossTelesaSpit", 8, "", "_ZN20TNerveBossTelesaSpit8theNerveEv", "");
@@ -2102,6 +2243,7 @@ public unsafe partial class TNerveBossTelesaSpit : global::SunNet.Engine.TNerveB
     public static global::SunNet.Engine.TNerveBossTelesaSpit theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBossTelesaSpit>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBossTelesaSpitSlotItem, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK28TNerveBossTelesaSpitSlotItem7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN28TNerveBossTelesaSpitSlotItem8theNerveEv\ts\t636\t\t\t3: TBossTelesa.calcRootMatrix, TBossTelesa.setSpicy, TBossTelesa.slotStop")]
 public unsafe partial class TNerveBossTelesaSpitSlotItem : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBossTelesaSpitSlotItem>
 {
     private static readonly ClassLayout L_ = new("TNerveBossTelesaSpitSlotItem", "28TNerveBossTelesaSpitSlotItem", 8, "", "_ZN28TNerveBossTelesaSpitSlotItem8theNerveEv", "");
@@ -2116,6 +2258,7 @@ public unsafe partial class TNerveBossTelesaSpitSlotItem : global::SunNet.Engine
     public static global::SunNet.Engine.TNerveBossTelesaSpitSlotItem theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBossTelesaSpitSlotItem>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBubbleLive, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK16TNerveBubbleLive7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN16TNerveBubbleLive8theNerveEv\ts\t637\t\t\t3: TBubble.behaveToWater, TBubble.init, TBubble.reset")]
 public unsafe partial class TNerveBubbleLive : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBubbleLive>
 {
     private static readonly ClassLayout L_ = new("TNerveBubbleLive", "16TNerveBubbleLive", 8, "", "_ZN16TNerveBubbleLive8theNerveEv", "");
@@ -2130,6 +2273,7 @@ public unsafe partial class TNerveBubbleLive : global::SunNet.Engine.TNerveBase_
     public static global::SunNet.Engine.TNerveBubbleLive theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBubbleLive>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveBubbleSplit, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK17TNerveBubbleSplit7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN17TNerveBubbleSplit8theNerveEv\ts\t638\t\t\t1: TNerveBubbleLive.execute")]
 public unsafe partial class TNerveBubbleSplit : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveBubbleSplit>
 {
     private static readonly ClassLayout L_ = new("TNerveBubbleSplit", "17TNerveBubbleSplit", 8, "", "_ZN17TNerveBubbleSplit8theNerveEv", "");
@@ -2144,6 +2288,7 @@ public unsafe partial class TNerveBubbleSplit : global::SunNet.Engine.TNerveBase
     public static global::SunNet.Engine.TNerveBubbleSplit theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveBubbleSplit>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveCannonClose, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK17TNerveCannonClose7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN17TNerveCannonClose8theNerveEv\ts\t639\t\t\t2: TCannon.updateAttachPos, TNerveCannonSearch.execute")]
 public unsafe partial class TNerveCannonClose : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveCannonClose>
 {
     private static readonly ClassLayout L_ = new("TNerveCannonClose", "17TNerveCannonClose", 8, "", "_ZN17TNerveCannonClose8theNerveEv", "");
@@ -2158,6 +2303,7 @@ public unsafe partial class TNerveCannonClose : global::SunNet.Engine.TNerveBase
     public static global::SunNet.Engine.TNerveCannonClose theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveCannonClose>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveCannonDamage, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveCannonDamage7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveCannonDamage8theNerveEv\ts\t640\t\t\t3: TCannon.perform, TCannon.updateAttachPos, TChorobei.checkHit")]
 public unsafe partial class TNerveCannonDamage : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveCannonDamage>
 {
     private static readonly ClassLayout L_ = new("TNerveCannonDamage", "18TNerveCannonDamage", 8, "", "_ZN18TNerveCannonDamage8theNerveEv", "");
@@ -2172,6 +2318,7 @@ public unsafe partial class TNerveCannonDamage : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveCannonDamage theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveCannonDamage>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveCannonDamageDemo, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveCannonDamageDemo7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN22TNerveCannonDamageDemo8theNerveEv\ts\t641\t\t\t1: TNerveCannonDamage.execute")]
 public unsafe partial class TNerveCannonDamageDemo : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveCannonDamageDemo>
 {
     private static readonly ClassLayout L_ = new("TNerveCannonDamageDemo", "22TNerveCannonDamageDemo", 8, "", "_ZN22TNerveCannonDamageDemo8theNerveEv", "");
@@ -2186,6 +2333,7 @@ public unsafe partial class TNerveCannonDamageDemo : global::SunNet.Engine.TNerv
     public static global::SunNet.Engine.TNerveCannonDamageDemo theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveCannonDamageDemo>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveCannonForceBombShoot, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK26TNerveCannonForceBombShoot7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN26TNerveCannonForceBombShoot8theNerveEv\ts\t642\t\t\t1: TNerveCannonSearch.execute")]
 public unsafe partial class TNerveCannonForceBombShoot : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveCannonForceBombShoot>
 {
     private static readonly ClassLayout L_ = new("TNerveCannonForceBombShoot", "26TNerveCannonForceBombShoot", 8, "", "_ZN26TNerveCannonForceBombShoot8theNerveEv", "");
@@ -2200,6 +2348,7 @@ public unsafe partial class TNerveCannonForceBombShoot : global::SunNet.Engine.T
     public static global::SunNet.Engine.TNerveCannonForceBombShoot theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveCannonForceBombShoot>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveCannonObject, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveCannonObject7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveCannonObject8theNerveEv\ts\t643\t\t\t4: TCannon.calcRootMatrix, TCannon.init, TCannon.perform")]
 public unsafe partial class TNerveCannonObject : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveCannonObject>
 {
     private static readonly ClassLayout L_ = new("TNerveCannonObject", "18TNerveCannonObject", 8, "", "_ZN18TNerveCannonObject8theNerveEv", "");
@@ -2214,6 +2363,7 @@ public unsafe partial class TNerveCannonObject : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveCannonObject theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveCannonObject>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveCannonOpen, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK16TNerveCannonOpen7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN16TNerveCannonOpen8theNerveEv\ts\t644\t\t\t1: TNerveCannonClose.execute")]
 public unsafe partial class TNerveCannonOpen : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveCannonOpen>
 {
     private static readonly ClassLayout L_ = new("TNerveCannonOpen", "16TNerveCannonOpen", 8, "", "_ZN16TNerveCannonOpen8theNerveEv", "");
@@ -2228,6 +2378,7 @@ public unsafe partial class TNerveCannonOpen : global::SunNet.Engine.TNerveBase_
     public static global::SunNet.Engine.TNerveCannonOpen theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveCannonOpen>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveCannonSearch, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveCannonSearch7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveCannonSearch8theNerveEv\ts\t645\t\t\t5: TCannon.init, TNerveCannonDamage.execute, TNerveCannonOpen.execute")]
 public unsafe partial class TNerveCannonSearch : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveCannonSearch>
 {
     private static readonly ClassLayout L_ = new("TNerveCannonSearch", "18TNerveCannonSearch", 8, "", "_ZN18TNerveCannonSearch8theNerveEv", "");
@@ -2242,6 +2393,7 @@ public unsafe partial class TNerveCannonSearch : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveCannonSearch theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveCannonSearch>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveCannonShoot, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK17TNerveCannonShoot7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN17TNerveCannonShoot8theNerveEv\ts\t646\t\t\t1: TNerveCannonSearch.execute")]
 public unsafe partial class TNerveCannonShoot : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveCannonShoot>
 {
     private static readonly ClassLayout L_ = new("TNerveCannonShoot", "17TNerveCannonShoot", 8, "", "_ZN17TNerveCannonShoot8theNerveEv", "");
@@ -2256,6 +2408,7 @@ public unsafe partial class TNerveCannonShoot : global::SunNet.Engine.TNerveBase
     public static global::SunNet.Engine.TNerveCannonShoot theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveCannonShoot>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveChuuHanaAttack, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK20TNerveChuuHanaAttack7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN20TNerveChuuHanaAttack8theNerveEv\ts\t647\t\t\t4: TChuuHana.attackToMario, TChuuHana.behaveToWater, TChuuHana.isCollidMove")]
 public unsafe partial class TNerveChuuHanaAttack : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveChuuHanaAttack>
 {
     private static readonly ClassLayout L_ = new("TNerveChuuHanaAttack", "20TNerveChuuHanaAttack", 8, "", "_ZN20TNerveChuuHanaAttack8theNerveEv", "");
@@ -2270,6 +2423,7 @@ public unsafe partial class TNerveChuuHanaAttack : global::SunNet.Engine.TNerveB
     public static global::SunNet.Engine.TNerveChuuHanaAttack theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveChuuHanaAttack>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveChuuHanaFall, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveChuuHanaFall7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\tTNerveChuuHanaObject.execute\t\ntheNerve\t_ZN18TNerveChuuHanaFall8theNerveEv\ts\t648\t\t\t1: TNerveChuuHanaKeepBalance.execute")]
 public unsafe partial class TNerveChuuHanaFall : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveChuuHanaFall>
 {
     private static readonly ClassLayout L_ = new("TNerveChuuHanaFall", "18TNerveChuuHanaFall", 8, "", "_ZN18TNerveChuuHanaFall8theNerveEv", "");
@@ -2284,6 +2438,7 @@ public unsafe partial class TNerveChuuHanaFall : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveChuuHanaFall theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveChuuHanaFall>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveChuuHanaFall2, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveChuuHanaFall27executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveChuuHanaFall28theNerveEv\ts\t649\t\t\t5: TChuuHana.bind, TChuuHana.calcRootMatrix, TChuuHana.checkOnPanel")]
 public unsafe partial class TNerveChuuHanaFall2 : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveChuuHanaFall2>
 {
     private static readonly ClassLayout L_ = new("TNerveChuuHanaFall2", "19TNerveChuuHanaFall2", 8, "", "_ZN19TNerveChuuHanaFall28theNerveEv", "");
@@ -2298,6 +2453,7 @@ public unsafe partial class TNerveChuuHanaFall2 : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveChuuHanaFall2 theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveChuuHanaFall2>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveChuuHanaForceJumped, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK25TNerveChuuHanaForceJumped7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN25TNerveChuuHanaForceJumped8theNerveEv\ts\t650\t\t\t2: TChuuHana.checkStretchType, TChuuHana.getGravityY")]
 public unsafe partial class TNerveChuuHanaForceJumped : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveChuuHanaForceJumped>
 {
     private static readonly ClassLayout L_ = new("TNerveChuuHanaForceJumped", "25TNerveChuuHanaForceJumped", 8, "", "_ZN25TNerveChuuHanaForceJumped8theNerveEv", "");
@@ -2312,6 +2468,7 @@ public unsafe partial class TNerveChuuHanaForceJumped : global::SunNet.Engine.TN
     public static global::SunNet.Engine.TNerveChuuHanaForceJumped theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveChuuHanaForceJumped>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveChuuHanaJumpPrepare, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK25TNerveChuuHanaJumpPrepare7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN25TNerveChuuHanaJumpPrepare8theNerveEv\ts\t651\t\t\t4: TChuuHana.bind, TChuuHana.calcRootMatrix, TChuuHana.checkStretchType")]
 public unsafe partial class TNerveChuuHanaJumpPrepare : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveChuuHanaJumpPrepare>
 {
     private static readonly ClassLayout L_ = new("TNerveChuuHanaJumpPrepare", "25TNerveChuuHanaJumpPrepare", 8, "", "_ZN25TNerveChuuHanaJumpPrepare8theNerveEv", "");
@@ -2326,6 +2483,7 @@ public unsafe partial class TNerveChuuHanaJumpPrepare : global::SunNet.Engine.TN
     public static global::SunNet.Engine.TNerveChuuHanaJumpPrepare theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveChuuHanaJumpPrepare>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveChuuHanaKeepBalance, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK25TNerveChuuHanaKeepBalance7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN25TNerveChuuHanaKeepBalance8theNerveEv\ts\t652\t\t\t9: TChuuHana.behaveToWater, TChuuHana.calcRootMatrix, TChuuHana.checkStretchType")]
 public unsafe partial class TNerveChuuHanaKeepBalance : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveChuuHanaKeepBalance>
 {
     private static readonly ClassLayout L_ = new("TNerveChuuHanaKeepBalance", "25TNerveChuuHanaKeepBalance", 8, "", "_ZN25TNerveChuuHanaKeepBalance8theNerveEv", "");
@@ -2340,6 +2498,7 @@ public unsafe partial class TNerveChuuHanaKeepBalance : global::SunNet.Engine.TN
     public static global::SunNet.Engine.TNerveChuuHanaKeepBalance theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveChuuHanaKeepBalance>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveChuuHanaObject, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK20TNerveChuuHanaObject7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\tTNerveChuuHanaFall.execute\t\ntheNerve\t_ZN20TNerveChuuHanaObject8theNerveEv\ts\t653\t\t\t3: TChuuHana.attackToMario, TChuuHana.isCollidMove, TNerveChuuHanaFall2.execute")]
 public unsafe partial class TNerveChuuHanaObject : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveChuuHanaObject>
 {
     private static readonly ClassLayout L_ = new("TNerveChuuHanaObject", "20TNerveChuuHanaObject", 8, "", "_ZN20TNerveChuuHanaObject8theNerveEv", "");
@@ -2354,6 +2513,7 @@ public unsafe partial class TNerveChuuHanaObject : global::SunNet.Engine.TNerveB
     public static global::SunNet.Engine.TNerveChuuHanaObject theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveChuuHanaObject>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveChuuHanaRoll, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveChuuHanaRoll7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveChuuHanaRoll8theNerveEv\ts\t654\t\t\t7: TChuuHana.behaveToWater, TChuuHana.bind, TChuuHana.forceRoll")]
 public unsafe partial class TNerveChuuHanaRoll : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveChuuHanaRoll>
 {
     private static readonly ClassLayout L_ = new("TNerveChuuHanaRoll", "18TNerveChuuHanaRoll", 8, "", "_ZN18TNerveChuuHanaRoll8theNerveEv", "");
@@ -2368,6 +2528,7 @@ public unsafe partial class TNerveChuuHanaRoll : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveChuuHanaRoll theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveChuuHanaRoll>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveChuuHanaStick, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveChuuHanaStick7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveChuuHanaStick8theNerveEv\ts\t655\t\t\t2: TChuuHana.behaveToWater, TChuuHana.getGravityY")]
 public unsafe partial class TNerveChuuHanaStick : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveChuuHanaStick>
 {
     private static readonly ClassLayout L_ = new("TNerveChuuHanaStick", "19TNerveChuuHanaStick", 8, "", "_ZN19TNerveChuuHanaStick8theNerveEv", "");
@@ -2382,6 +2543,7 @@ public unsafe partial class TNerveChuuHanaStick : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveChuuHanaStick theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveChuuHanaStick>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveChuuHanaWait, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveChuuHanaWait7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveChuuHanaWait8theNerveEv\ts\t656\t\t\t3: TChuuHana.behaveToWater, TNerveChuuHanaAttack.execute, TNerveChuuHanaStick.execute")]
 public unsafe partial class TNerveChuuHanaWait : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveChuuHanaWait>
 {
     private static readonly ClassLayout L_ = new("TNerveChuuHanaWait", "18TNerveChuuHanaWait", 8, "", "_ZN18TNerveChuuHanaWait8theNerveEv", "");
@@ -2396,6 +2558,7 @@ public unsafe partial class TNerveChuuHanaWait : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveChuuHanaWait theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveChuuHanaWait>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveChuuHanaWalkOnPanel, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK25TNerveChuuHanaWalkOnPanel7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN25TNerveChuuHanaWalkOnPanel8theNerveEv\ts\t657\t\t\t7: TChuuHana.behaveToWater, TChuuHana.forceRoll, TChuuHana.getGravityY")]
 public unsafe partial class TNerveChuuHanaWalkOnPanel : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveChuuHanaWalkOnPanel>
 {
     private static readonly ClassLayout L_ = new("TNerveChuuHanaWalkOnPanel", "25TNerveChuuHanaWalkOnPanel", 8, "", "_ZN25TNerveChuuHanaWalkOnPanel8theNerveEv", "");
@@ -2410,6 +2573,7 @@ public unsafe partial class TNerveChuuHanaWalkOnPanel : global::SunNet.Engine.TN
     public static global::SunNet.Engine.TNerveChuuHanaWalkOnPanel theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveChuuHanaWalkOnPanel>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveCoasterEnemyWander, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK24TNerveCoasterEnemyWander7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN24TNerveCoasterEnemyWander8theNerveEv\ts\t658\t\t\t1: TCoasterEnemy.init")]
 public unsafe partial class TNerveCoasterEnemyWander : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveCoasterEnemyWander>
 {
     private static readonly ClassLayout L_ = new("TNerveCoasterEnemyWander", "24TNerveCoasterEnemyWander", 8, "", "_ZN24TNerveCoasterEnemyWander8theNerveEv", "");
@@ -2424,6 +2588,7 @@ public unsafe partial class TNerveCoasterEnemyWander : global::SunNet.Engine.TNe
     public static global::SunNet.Engine.TNerveCoasterEnemyWander theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveCoasterEnemyWander>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveCoasterKillerExplosion, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK28TNerveCoasterKillerExplosion7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN28TNerveCoasterKillerExplosion8theNerveEv\ts\t659\t\t\t4: TCoasterKiller.attackToMario, TCoasterKiller.behaveToWater, TCoasterKiller.isCollidMove")]
 public unsafe partial class TNerveCoasterKillerExplosion : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveCoasterKillerExplosion>
 {
     private static readonly ClassLayout L_ = new("TNerveCoasterKillerExplosion", "28TNerveCoasterKillerExplosion", 8, "", "_ZN28TNerveCoasterKillerExplosion8theNerveEv", "");
@@ -2438,6 +2603,7 @@ public unsafe partial class TNerveCoasterKillerExplosion : global::SunNet.Engine
     public static global::SunNet.Engine.TNerveCoasterKillerExplosion theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveCoasterKillerExplosion>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveDangoHamuKuriAttack, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK25TNerveDangoHamuKuriAttack7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN25TNerveDangoHamuKuriAttack8theNerveEv\ts\t660\t\t\t")]
 public unsafe partial class TNerveDangoHamuKuriAttack : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveDangoHamuKuriAttack>
 {
     private static readonly ClassLayout L_ = new("TNerveDangoHamuKuriAttack", "25TNerveDangoHamuKuriAttack", 8, "", "_ZN25TNerveDangoHamuKuriAttack8theNerveEv", "");
@@ -2452,6 +2618,7 @@ public unsafe partial class TNerveDangoHamuKuriAttack : global::SunNet.Engine.TN
     public static global::SunNet.Engine.TNerveDangoHamuKuriAttack theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveDangoHamuKuriAttack>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveDangoHamuKuriWait, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK23TNerveDangoHamuKuriWait7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN23TNerveDangoHamuKuriWait8theNerveEv\ts\t661\t\t\t4: TBossDangoHamuKuri.generateBody, TBossDangoHamuKuri.init, TDangoHamuKuri.init")]
 public unsafe partial class TNerveDangoHamuKuriWait : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveDangoHamuKuriWait>
 {
     private static readonly ClassLayout L_ = new("TNerveDangoHamuKuriWait", "23TNerveDangoHamuKuriWait", 8, "", "_ZN23TNerveDangoHamuKuriWait8theNerveEv", "");
@@ -2466,6 +2633,7 @@ public unsafe partial class TNerveDangoHamuKuriWait : global::SunNet.Engine.TNer
     public static global::SunNet.Engine.TNerveDangoHamuKuriWait theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveDangoHamuKuriWait>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveDebuTelesaWait, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK20TNerveDebuTelesaWait7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN20TNerveDebuTelesaWait8theNerveEv\ts\t662\t\t\t1: TDebuTelesa.init")]
 public unsafe partial class TNerveDebuTelesaWait : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveDebuTelesaWait>
 {
     private static readonly ClassLayout L_ = new("TNerveDebuTelesaWait", "20TNerveDebuTelesaWait", 8, "", "_ZN20TNerveDebuTelesaWait8theNerveEv", "");
@@ -2480,6 +2648,7 @@ public unsafe partial class TNerveDebuTelesaWait : global::SunNet.Engine.TNerveB
     public static global::SunNet.Engine.TNerveDebuTelesaWait theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveDebuTelesaWait>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveDoroHamuKuriRobCap, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK24TNerveDoroHamuKuriRobCap7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN24TNerveDoroHamuKuriRobCap8theNerveEv\ts\t663\t\t\t1: TDoroHamuKuri.setBehavior")]
 public unsafe partial class TNerveDoroHamuKuriRobCap : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveDoroHamuKuriRobCap>
 {
     private static readonly ClassLayout L_ = new("TNerveDoroHamuKuriRobCap", "24TNerveDoroHamuKuriRobCap", 8, "", "_ZN24TNerveDoroHamuKuriRobCap8theNerveEv", "");
@@ -2494,6 +2663,7 @@ public unsafe partial class TNerveDoroHamuKuriRobCap : global::SunNet.Engine.TNe
     public static global::SunNet.Engine.TNerveDoroHamuKuriRobCap theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveDoroHamuKuriRobCap>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveDoroHaneHitWater, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveDoroHaneHitWater7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN22TNerveDoroHaneHitWater8theNerveEv\ts\t664\t\t\t1: TDoroHaneKuri.behaveToWater")]
 public unsafe partial class TNerveDoroHaneHitWater : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveDoroHaneHitWater>
 {
     private static readonly ClassLayout L_ = new("TNerveDoroHaneHitWater", "22TNerveDoroHaneHitWater", 8, "", "_ZN22TNerveDoroHaneHitWater8theNerveEv", "");
@@ -2508,6 +2678,7 @@ public unsafe partial class TNerveDoroHaneHitWater : global::SunNet.Engine.TNerv
     public static global::SunNet.Engine.TNerveDoroHaneHitWater theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveDoroHaneHitWater>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveDoroHanePrepareAttack, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK27TNerveDoroHanePrepareAttack7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN27TNerveDoroHanePrepareAttack8theNerveEv\ts\t665\t\t\t1: THaneHamuKuri.walkBehavior")]
 public unsafe partial class TNerveDoroHanePrepareAttack : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveDoroHanePrepareAttack>
 {
     private static readonly ClassLayout L_ = new("TNerveDoroHanePrepareAttack", "27TNerveDoroHanePrepareAttack", 8, "", "_ZN27TNerveDoroHanePrepareAttack8theNerveEv", "");
@@ -2522,6 +2693,7 @@ public unsafe partial class TNerveDoroHanePrepareAttack : global::SunNet.Engine.
     public static global::SunNet.Engine.TNerveDoroHanePrepareAttack theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveDoroHanePrepareAttack>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveDoroHaneRise, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveDoroHaneRise7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveDoroHaneRise8theNerveEv\ts\t666\t\t\t1: TDoroHaneKuri.attackToMario")]
 public unsafe partial class TNerveDoroHaneRise : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveDoroHaneRise>
 {
     private static readonly ClassLayout L_ = new("TNerveDoroHaneRise", "18TNerveDoroHaneRise", 8, "", "_ZN18TNerveDoroHaneRise8theNerveEv", "");
@@ -2536,6 +2708,7 @@ public unsafe partial class TNerveDoroHaneRise : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveDoroHaneRise theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveDoroHaneRise>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveElecCarapaceMove, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveElecCarapaceMove7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN22TNerveElecCarapaceMove8theNerveEv\ts\t667\t\t\t3: TElecCarapace.isMove, TElecCarapace.loadInit, TElecCarapace.shoot")]
 public unsafe partial class TNerveElecCarapaceMove : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveElecCarapaceMove>
 {
     private static readonly ClassLayout L_ = new("TNerveElecCarapaceMove", "22TNerveElecCarapaceMove", 8, "", "_ZN22TNerveElecCarapaceMove8theNerveEv", "");
@@ -2550,6 +2723,7 @@ public unsafe partial class TNerveElecCarapaceMove : global::SunNet.Engine.TNerv
     public static global::SunNet.Engine.TNerveElecCarapaceMove theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveElecCarapaceMove>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveElecCarapaceReturn, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK24TNerveElecCarapaceReturn7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN24TNerveElecCarapaceReturn8theNerveEv\ts\t668\t\t\t1: TNerveElecCarapaceMove.execute")]
 public unsafe partial class TNerveElecCarapaceReturn : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveElecCarapaceReturn>
 {
     private static readonly ClassLayout L_ = new("TNerveElecCarapaceReturn", "24TNerveElecCarapaceReturn", 8, "", "_ZN24TNerveElecCarapaceReturn8theNerveEv", "");
@@ -2564,6 +2738,7 @@ public unsafe partial class TNerveElecCarapaceReturn : global::SunNet.Engine.TNe
     public static global::SunNet.Engine.TNerveElecCarapaceReturn theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveElecCarapaceReturn>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveElecCarapaceWait, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveElecCarapaceWait7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN22TNerveElecCarapaceWait8theNerveEv\ts\t669\t\t\t2: TElecCarapace.sendMessage, TNerveElecNokonokoCollect.execute")]
 public unsafe partial class TNerveElecCarapaceWait : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveElecCarapaceWait>
 {
     private static readonly ClassLayout L_ = new("TNerveElecCarapaceWait", "22TNerveElecCarapaceWait", 8, "", "_ZN22TNerveElecCarapaceWait8theNerveEv", "");
@@ -2578,6 +2753,7 @@ public unsafe partial class TNerveElecCarapaceWait : global::SunNet.Engine.TNerv
     public static global::SunNet.Engine.TNerveElecCarapaceWait theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveElecCarapaceWait>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveElecNokonokoAttack, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK24TNerveElecNokonokoAttack7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN24TNerveElecNokonokoAttack8theNerveEv\ts\t670\t\t\t1: TElecNokonoko.attackToMario")]
 public unsafe partial class TNerveElecNokonokoAttack : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveElecNokonokoAttack>
 {
     private static readonly ClassLayout L_ = new("TNerveElecNokonokoAttack", "24TNerveElecNokonokoAttack", 8, "", "_ZN24TNerveElecNokonokoAttack8theNerveEv", "");
@@ -2592,6 +2768,7 @@ public unsafe partial class TNerveElecNokonokoAttack : global::SunNet.Engine.TNe
     public static global::SunNet.Engine.TNerveElecNokonokoAttack theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveElecNokonokoAttack>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveElecNokonokoCollect, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK25TNerveElecNokonokoCollect7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN25TNerveElecNokonokoCollect8theNerveEv\ts\t671\t\t\t7: TElecNokonoko.attackToMario, TElecNokonoko.calcRootMatrix, TElecNokonoko.catchIn")]
 public unsafe partial class TNerveElecNokonokoCollect : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveElecNokonokoCollect>
 {
     private static readonly ClassLayout L_ = new("TNerveElecNokonokoCollect", "25TNerveElecNokonokoCollect", 8, "", "_ZN25TNerveElecNokonokoCollect8theNerveEv", "");
@@ -2606,6 +2783,7 @@ public unsafe partial class TNerveElecNokonokoCollect : global::SunNet.Engine.TN
     public static global::SunNet.Engine.TNerveElecNokonokoCollect theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveElecNokonokoCollect>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveElecNokonokoFreeze, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK24TNerveElecNokonokoFreeze7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN24TNerveElecNokonokoFreeze8theNerveEv\ts\t672\t\t\t6: TElecNokonoko.behaveToWater, TElecNokonoko.calcRootMatrix, TElecNokonoko.isCatchReady")]
 public unsafe partial class TNerveElecNokonokoFreeze : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveElecNokonokoFreeze>
 {
     private static readonly ClassLayout L_ = new("TNerveElecNokonokoFreeze", "24TNerveElecNokonokoFreeze", 8, "", "_ZN24TNerveElecNokonokoFreeze8theNerveEv", "");
@@ -2620,6 +2798,7 @@ public unsafe partial class TNerveElecNokonokoFreeze : global::SunNet.Engine.TNe
     public static global::SunNet.Engine.TNerveElecNokonokoFreeze theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveElecNokonokoFreeze>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveElecNokonokoRebirth, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK25TNerveElecNokonokoRebirth7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN25TNerveElecNokonokoRebirth8theNerveEv\ts\t673\t\t\t2: TNerveElecNokonokoCollect.execute, TNerveElecNokonokoFreeze.execute")]
 public unsafe partial class TNerveElecNokonokoRebirth : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveElecNokonokoRebirth>
 {
     private static readonly ClassLayout L_ = new("TNerveElecNokonokoRebirth", "25TNerveElecNokonokoRebirth", 8, "", "_ZN25TNerveElecNokonokoRebirth8theNerveEv", "");
@@ -2634,6 +2813,7 @@ public unsafe partial class TNerveElecNokonokoRebirth : global::SunNet.Engine.TN
     public static global::SunNet.Engine.TNerveElecNokonokoRebirth theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveElecNokonokoRebirth>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveElecNokonokoShoot, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK23TNerveElecNokonokoShoot7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN23TNerveElecNokonokoShoot8theNerveEv\ts\t674\t\t\t4: TElecNokonoko.attackToMario, TElecNokonoko.isResignationAttack, TElecNokonoko.isShootReady")]
 public unsafe partial class TNerveElecNokonokoShoot : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveElecNokonokoShoot>
 {
     private static readonly ClassLayout L_ = new("TNerveElecNokonokoShoot", "23TNerveElecNokonokoShoot", 8, "", "_ZN23TNerveElecNokonokoShoot8theNerveEv", "");
@@ -2648,6 +2828,7 @@ public unsafe partial class TNerveElecNokonokoShoot : global::SunNet.Engine.TNer
     public static global::SunNet.Engine.TNerveElecNokonokoShoot theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveElecNokonokoShoot>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveElecNokonokoTurn, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveElecNokonokoTurn7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN22TNerveElecNokonokoTurn8theNerveEv\ts\t675\t\t\t1: TElecNokonoko.behaveToFindMario")]
 public unsafe partial class TNerveElecNokonokoTurn : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveElecNokonokoTurn>
 {
     private static readonly ClassLayout L_ = new("TNerveElecNokonokoTurn", "22TNerveElecNokonokoTurn", 8, "", "_ZN22TNerveElecNokonokoTurn8theNerveEv", "");
@@ -2662,6 +2843,7 @@ public unsafe partial class TNerveElecNokonokoTurn : global::SunNet.Engine.TNerv
     public static global::SunNet.Engine.TNerveElecNokonokoTurn theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveElecNokonokoTurn>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveFireHamuKuriRecover, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK25TNerveFireHamuKuriRecover7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN25TNerveFireHamuKuriRecover8theNerveEv\ts\t676\t\t\t1: TFireHamuKuri.walkBehavior")]
 public unsafe partial class TNerveFireHamuKuriRecover : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveFireHamuKuriRecover>
 {
     private static readonly ClassLayout L_ = new("TNerveFireHamuKuriRecover", "25TNerveFireHamuKuriRecover", 8, "", "_ZN25TNerveFireHamuKuriRecover8theNerveEv", "");
@@ -2676,6 +2858,7 @@ public unsafe partial class TNerveFireHamuKuriRecover : global::SunNet.Engine.TN
     public static global::SunNet.Engine.TNerveFireHamuKuriRecover theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveFireHamuKuriRecover>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveFireWanwanAttack, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveFireWanwanAttack7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN22TNerveFireWanwanAttack8theNerveEv\ts\t677\t\t\t5: TFireWanwan.isAttacking, TFireWanwan.updateCameraShake, TFireWanwan.updatePollute")]
 public unsafe partial class TNerveFireWanwanAttack : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveFireWanwanAttack>
 {
     private static readonly ClassLayout L_ = new("TNerveFireWanwanAttack", "22TNerveFireWanwanAttack", 8, "", "_ZN22TNerveFireWanwanAttack8theNerveEv", "");
@@ -2690,6 +2873,7 @@ public unsafe partial class TNerveFireWanwanAttack : global::SunNet.Engine.TNerv
     public static global::SunNet.Engine.TNerveFireWanwanAttack theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveFireWanwanAttack>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveFireWanwanDie, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveFireWanwanDie7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveFireWanwanDie8theNerveEv\ts\t678\t\t\t8: TFireWanwan.bindPoint, TFireWanwan.calcRootMatrix, TFireWanwan.emitEffects")]
 public unsafe partial class TNerveFireWanwanDie : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveFireWanwanDie>
 {
     private static readonly ClassLayout L_ = new("TNerveFireWanwanDie", "19TNerveFireWanwanDie", 8, "", "_ZN19TNerveFireWanwanDie8theNerveEv", "");
@@ -2704,6 +2888,7 @@ public unsafe partial class TNerveFireWanwanDie : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveFireWanwanDie theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveFireWanwanDie>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveFireWanwanEscape, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveFireWanwanEscape7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN22TNerveFireWanwanEscape8theNerveEv\ts\t679\t\t\t5: TFireWanwan.attackToMario, TFireWanwan.behaveToWater, TFireWanwan.canTakenByMario")]
 public unsafe partial class TNerveFireWanwanEscape : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveFireWanwanEscape>
 {
     private static readonly ClassLayout L_ = new("TNerveFireWanwanEscape", "22TNerveFireWanwanEscape", 8, "", "_ZN22TNerveFireWanwanEscape8theNerveEv", "");
@@ -2718,6 +2903,7 @@ public unsafe partial class TNerveFireWanwanEscape : global::SunNet.Engine.TNerv
     public static global::SunNet.Engine.TNerveFireWanwanEscape theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveFireWanwanEscape>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveFireWanwanFindMario, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK25TNerveFireWanwanFindMario7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN25TNerveFireWanwanFindMario8theNerveEv\ts\t680\t\t\t3: TFireWanwan.behaveToWater, TNerveFireWanwanGraphWander.execute, TNerveFireWanwanTired.execute")]
 public unsafe partial class TNerveFireWanwanFindMario : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveFireWanwanFindMario>
 {
     private static readonly ClassLayout L_ = new("TNerveFireWanwanFindMario", "25TNerveFireWanwanFindMario", 8, "", "_ZN25TNerveFireWanwanFindMario8theNerveEv", "");
@@ -2732,6 +2918,7 @@ public unsafe partial class TNerveFireWanwanFindMario : global::SunNet.Engine.TN
     public static global::SunNet.Engine.TNerveFireWanwanFindMario theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveFireWanwanFindMario>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveFireWanwanFly, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveFireWanwanFly7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveFireWanwanFly8theNerveEv\ts\t681\t\t\t9: TFireWanwan.attackToMario, TFireWanwan.bind, TFireWanwan.bindPoint")]
 public unsafe partial class TNerveFireWanwanFly : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveFireWanwanFly>
 {
     private static readonly ClassLayout L_ = new("TNerveFireWanwanFly", "19TNerveFireWanwanFly", 8, "", "_ZN19TNerveFireWanwanFly8theNerveEv", "");
@@ -2746,6 +2933,7 @@ public unsafe partial class TNerveFireWanwanFly : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveFireWanwanFly theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveFireWanwanFly>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveFireWanwanFreeze, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveFireWanwanFreeze7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN22TNerveFireWanwanFreeze8theNerveEv\ts\t682\t\t\t7: TFireWanwan.attackToMario, TFireWanwan.canTakenByMario, TFireWanwan.checkHungTail")]
 public unsafe partial class TNerveFireWanwanFreeze : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveFireWanwanFreeze>
 {
     private static readonly ClassLayout L_ = new("TNerveFireWanwanFreeze", "22TNerveFireWanwanFreeze", 8, "", "_ZN22TNerveFireWanwanFreeze8theNerveEv", "");
@@ -2760,6 +2948,7 @@ public unsafe partial class TNerveFireWanwanFreeze : global::SunNet.Engine.TNerv
     public static global::SunNet.Engine.TNerveFireWanwanFreeze theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveFireWanwanFreeze>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveFireWanwanGraphWander, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK27TNerveFireWanwanGraphWander7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN27TNerveFireWanwanGraphWander8theNerveEv\ts\t683\t\t\t7: TFireWanwan.behaveHitComrades, TFireWanwan.init, TFireWanwan.isWalking")]
 public unsafe partial class TNerveFireWanwanGraphWander : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveFireWanwanGraphWander>
 {
     private static readonly ClassLayout L_ = new("TNerveFireWanwanGraphWander", "27TNerveFireWanwanGraphWander", 8, "", "_ZN27TNerveFireWanwanGraphWander8theNerveEv", "");
@@ -2774,6 +2963,7 @@ public unsafe partial class TNerveFireWanwanGraphWander : global::SunNet.Engine.
     public static global::SunNet.Engine.TNerveFireWanwanGraphWander theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveFireWanwanGraphWander>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveFireWanwanHungTail, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK24TNerveFireWanwanHungTail7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN24TNerveFireWanwanHungTail8theNerveEv\ts\t684\t\t\t3: TFireWanwan.checkHungTail, TFireWanwan.isHungTailNerve, TFireWanwanTailHit.movementBody")]
 public unsafe partial class TNerveFireWanwanHungTail : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveFireWanwanHungTail>
 {
     private static readonly ClassLayout L_ = new("TNerveFireWanwanHungTail", "24TNerveFireWanwanHungTail", 8, "", "_ZN24TNerveFireWanwanHungTail8theNerveEv", "");
@@ -2788,6 +2978,7 @@ public unsafe partial class TNerveFireWanwanHungTail : global::SunNet.Engine.TNe
     public static global::SunNet.Engine.TNerveFireWanwanHungTail theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveFireWanwanHungTail>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveFireWanwanRecover, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK23TNerveFireWanwanRecover7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN23TNerveFireWanwanRecover8theNerveEv\ts\t685\t\t\t6: TFireWanwan.behaveToWater, TFireWanwan.emitEffects, TFireWanwan.isCameraShake")]
 public unsafe partial class TNerveFireWanwanRecover : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveFireWanwanRecover>
 {
     private static readonly ClassLayout L_ = new("TNerveFireWanwanRecover", "23TNerveFireWanwanRecover", 8, "", "_ZN23TNerveFireWanwanRecover8theNerveEv", "");
@@ -2802,6 +2993,7 @@ public unsafe partial class TNerveFireWanwanRecover : global::SunNet.Engine.TNer
     public static global::SunNet.Engine.TNerveFireWanwanRecover theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveFireWanwanRecover>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveFireWanwanRecoverGraph, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK28TNerveFireWanwanRecoverGraph7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN28TNerveFireWanwanRecoverGraph8theNerveEv\ts\t686\t\t\t4: TFireWanwan.attackToMario, TFireWanwan.isWandering, TNerveFireWanwanAttack.execute")]
 public unsafe partial class TNerveFireWanwanRecoverGraph : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveFireWanwanRecoverGraph>
 {
     private static readonly ClassLayout L_ = new("TNerveFireWanwanRecoverGraph", "28TNerveFireWanwanRecoverGraph", 8, "", "_ZN28TNerveFireWanwanRecoverGraph8theNerveEv", "");
@@ -2816,6 +3008,7 @@ public unsafe partial class TNerveFireWanwanRecoverGraph : global::SunNet.Engine
     public static global::SunNet.Engine.TNerveFireWanwanRecoverGraph theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveFireWanwanRecoverGraph>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveFireWanwanTired, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK21TNerveFireWanwanTired7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN21TNerveFireWanwanTired8theNerveEv\ts\t687\t\t\t1: TNerveFireWanwanAttack.execute")]
 public unsafe partial class TNerveFireWanwanTired : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveFireWanwanTired>
 {
     private static readonly ClassLayout L_ = new("TNerveFireWanwanTired", "21TNerveFireWanwanTired", 8, "", "_ZN21TNerveFireWanwanTired8theNerveEv", "");
@@ -2830,6 +3023,7 @@ public unsafe partial class TNerveFireWanwanTired : global::SunNet.Engine.TNerve
     public static global::SunNet.Engine.TNerveFireWanwanTired theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveFireWanwanTired>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveFireWanwanTurn, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK20TNerveFireWanwanTurn7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN20TNerveFireWanwanTurn8theNerveEv\ts\t688\t\t\t3: TFireWanwan.behaveHitComrades, TFireWanwan.isTurning, TFireWanwan.isWandering")]
 public unsafe partial class TNerveFireWanwanTurn : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveFireWanwanTurn>
 {
     private static readonly ClassLayout L_ = new("TNerveFireWanwanTurn", "20TNerveFireWanwanTurn", 8, "", "_ZN20TNerveFireWanwanTurn8theNerveEv", "");
@@ -2844,6 +3038,7 @@ public unsafe partial class TNerveFireWanwanTurn : global::SunNet.Engine.TNerveB
     public static global::SunNet.Engine.TNerveFireWanwanTurn theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveFireWanwanTurn>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveFlyEnemyChaseFly, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveFlyEnemyChaseFly7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN22TNerveFlyEnemyChaseFly8theNerveEv\ts\t689\t\t\t8: TFlyEnemy.bind, TFlyEnemy.getGravityY, TKiller.behaveToWater")]
 public unsafe partial class TNerveFlyEnemyChaseFly : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveFlyEnemyChaseFly>
 {
     private static readonly ClassLayout L_ = new("TNerveFlyEnemyChaseFly", "22TNerveFlyEnemyChaseFly", 8, "", "_ZN22TNerveFlyEnemyChaseFly8theNerveEv", "");
@@ -2858,6 +3053,7 @@ public unsafe partial class TNerveFlyEnemyChaseFly : global::SunNet.Engine.TNerv
     public static global::SunNet.Engine.TNerveFlyEnemyChaseFly theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveFlyEnemyChaseFly>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveFlyEnemyNormalFly, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK23TNerveFlyEnemyNormalFly7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN23TNerveFlyEnemyNormalFly8theNerveEv\ts\t690\t\t\t2: TKiller.behaveToWater, TKiller.init")]
 public unsafe partial class TNerveFlyEnemyNormalFly : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveFlyEnemyNormalFly>
 {
     private static readonly ClassLayout L_ = new("TNerveFlyEnemyNormalFly", "23TNerveFlyEnemyNormalFly", 8, "", "_ZN23TNerveFlyEnemyNormalFly8theNerveEv", "");
@@ -2872,6 +3068,7 @@ public unsafe partial class TNerveFlyEnemyNormalFly : global::SunNet.Engine.TNer
     public static global::SunNet.Engine.TNerveFlyEnemyNormalFly theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveFlyEnemyNormalFly>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveFruitsBoatBckTrace, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK24TNerveFruitsBoatBckTrace7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN24TNerveFruitsBoatBckTrace8theNerveEv\ts\t691\t\t\t1: TFruitsBoat.load")]
 public unsafe partial class TNerveFruitsBoatBckTrace : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveFruitsBoatBckTrace>
 {
     private static readonly ClassLayout L_ = new("TNerveFruitsBoatBckTrace", "24TNerveFruitsBoatBckTrace", 8, "", "_ZN24TNerveFruitsBoatBckTrace8theNerveEv", "");
@@ -2886,6 +3083,7 @@ public unsafe partial class TNerveFruitsBoatBckTrace : global::SunNet.Engine.TNe
     public static global::SunNet.Engine.TNerveFruitsBoatBckTrace theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveFruitsBoatBckTrace>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveFruitsBoatGraphWander, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK27TNerveFruitsBoatGraphWander7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN27TNerveFruitsBoatGraphWander8theNerveEv\ts\t692\t\t\t2: TFruitsBoat.init, TNerveFruitsBoatGraphWander.execute")]
 public unsafe partial class TNerveFruitsBoatGraphWander : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveFruitsBoatGraphWander>
 {
     private static readonly ClassLayout L_ = new("TNerveFruitsBoatGraphWander", "27TNerveFruitsBoatGraphWander", 8, "", "_ZN27TNerveFruitsBoatGraphWander8theNerveEv", "");
@@ -2900,6 +3098,7 @@ public unsafe partial class TNerveFruitsBoatGraphWander : global::SunNet.Engine.
     public static global::SunNet.Engine.TNerveFruitsBoatGraphWander theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveFruitsBoatGraphWander>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveGessoFall, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK15TNerveGessoFall7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN15TNerveGessoFall8theNerveEv\ts\t693\t\t\t2: TGesso.behaveToWater, TNerveGessoFreeze.execute")]
 public unsafe partial class TNerveGessoFall : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveGessoFall>
 {
     private static readonly ClassLayout L_ = new("TNerveGessoFall", "15TNerveGessoFall", 8, "", "_ZN15TNerveGessoFall8theNerveEv", "");
@@ -2914,6 +3113,7 @@ public unsafe partial class TNerveGessoFall : global::SunNet.Engine.TNerveBase_T
     public static global::SunNet.Engine.TNerveGessoFall theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveGessoFall>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveGessoFindMario, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK20TNerveGessoFindMario7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN20TNerveGessoFindMario8theNerveEv\ts\t694\t\t\t1: TGesso.behaveToFindMario")]
 public unsafe partial class TNerveGessoFindMario : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveGessoFindMario>
 {
     private static readonly ClassLayout L_ = new("TNerveGessoFindMario", "20TNerveGessoFindMario", 8, "", "_ZN20TNerveGessoFindMario8theNerveEv", "");
@@ -2928,6 +3128,7 @@ public unsafe partial class TNerveGessoFindMario : global::SunNet.Engine.TNerveB
     public static global::SunNet.Engine.TNerveGessoFindMario theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveGessoFindMario>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveGessoFreeze, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK17TNerveGessoFreeze7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN17TNerveGessoFreeze8theNerveEv\ts\t695\t\t\t2: TGesso.attackToMario, TGesso.behaveToWater")]
 public unsafe partial class TNerveGessoFreeze : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveGessoFreeze>
 {
     private static readonly ClassLayout L_ = new("TNerveGessoFreeze", "17TNerveGessoFreeze", 8, "", "_ZN17TNerveGessoFreeze8theNerveEv", "");
@@ -2942,6 +3143,7 @@ public unsafe partial class TNerveGessoFreeze : global::SunNet.Engine.TNerveBase
     public static global::SunNet.Engine.TNerveGessoFreeze theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveGessoFreeze>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveGessoLand, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK15TNerveGessoLand7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN15TNerveGessoLand8theNerveEv\ts\t696\t\t\t1: TGesso.setBehavior")]
 public unsafe partial class TNerveGessoLand : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveGessoLand>
 {
     private static readonly ClassLayout L_ = new("TNerveGessoLand", "15TNerveGessoLand", 8, "", "_ZN15TNerveGessoLand8theNerveEv", "");
@@ -2956,6 +3158,7 @@ public unsafe partial class TNerveGessoLand : global::SunNet.Engine.TNerveBase_T
     public static global::SunNet.Engine.TNerveGessoLand theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveGessoLand>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveGessoPollute, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveGessoPollute7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveGessoPollute8theNerveEv\ts\t697\t\t\t1: TGesso.polluteBehavior")]
 public unsafe partial class TNerveGessoPollute : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveGessoPollute>
 {
     private static readonly ClassLayout L_ = new("TNerveGessoPollute", "18TNerveGessoPollute", 8, "", "_ZN18TNerveGessoPollute8theNerveEv", "");
@@ -2970,6 +3173,7 @@ public unsafe partial class TNerveGessoPollute : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveGessoPollute theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveGessoPollute>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveGessoPunch, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK16TNerveGessoPunch7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN16TNerveGessoPunch8theNerveEv\ts\t698\t\t\t1: TGesso.attackToMario")]
 public unsafe partial class TNerveGessoPunch : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveGessoPunch>
 {
     private static readonly ClassLayout L_ = new("TNerveGessoPunch", "16TNerveGessoPunch", 8, "", "_ZN16TNerveGessoPunch8theNerveEv", "");
@@ -2984,6 +3188,7 @@ public unsafe partial class TNerveGessoPunch : global::SunNet.Engine.TNerveBase_
     public static global::SunNet.Engine.TNerveGessoPunch theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveGessoPunch>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveGessoRolling, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveGessoRolling7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveGessoRolling8theNerveEv\ts\t699\t\t\t1: TGesso.rollCheck")]
 public unsafe partial class TNerveGessoRolling : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveGessoRolling>
 {
     private static readonly ClassLayout L_ = new("TNerveGessoRolling", "18TNerveGessoRolling", 8, "", "_ZN18TNerveGessoRolling8theNerveEv", "");
@@ -2998,6 +3203,7 @@ public unsafe partial class TNerveGessoRolling : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveGessoRolling theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveGessoRolling>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveGessoStay, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK15TNerveGessoStay7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN15TNerveGessoStay8theNerveEv\ts\t700\t\t\t1: TGesso.reset")]
 public unsafe partial class TNerveGessoStay : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveGessoStay>
 {
     private static readonly ClassLayout L_ = new("TNerveGessoStay", "15TNerveGessoStay", 8, "", "_ZN15TNerveGessoStay8theNerveEv", "");
@@ -3012,6 +3218,7 @@ public unsafe partial class TNerveGessoStay : global::SunNet.Engine.TNerveBase_T
     public static global::SunNet.Engine.TNerveGessoStay theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveGessoStay>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveGessoTurn, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK15TNerveGessoTurn7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN15TNerveGessoTurn8theNerveEv\ts\t701\t\t\t1: TGesso.rollCheck")]
 public unsafe partial class TNerveGessoTurn : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveGessoTurn>
 {
     private static readonly ClassLayout L_ = new("TNerveGessoTurn", "15TNerveGessoTurn", 8, "", "_ZN15TNerveGessoTurn8theNerveEv", "");
@@ -3026,6 +3233,7 @@ public unsafe partial class TNerveGessoTurn : global::SunNet.Engine.TNerveBase_T
     public static global::SunNet.Engine.TNerveGessoTurn theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveGessoTurn>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveGorogoroDie, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK17TNerveGorogoroDie7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN17TNerveGorogoroDie8theNerveEv\ts\t702\t\t\t4: TGorogoro.calcRootMatrix, TGorogoro.forceKill, TGorogoro.kill")]
 public unsafe partial class TNerveGorogoroDie : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveGorogoroDie>
 {
     private static readonly ClassLayout L_ = new("TNerveGorogoroDie", "17TNerveGorogoroDie", 8, "", "_ZN17TNerveGorogoroDie8theNerveEv", "");
@@ -3040,6 +3248,7 @@ public unsafe partial class TNerveGorogoroDie : global::SunNet.Engine.TNerveBase
     public static global::SunNet.Engine.TNerveGorogoroDie theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveGorogoroDie>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveGorogoroRollOnGraph, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK25TNerveGorogoroRollOnGraph7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN25TNerveGorogoroRollOnGraph8theNerveEv\ts\t703\t\t\t2: TGorogoro.init, TGorogoro.isRolling")]
 public unsafe partial class TNerveGorogoroRollOnGraph : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveGorogoroRollOnGraph>
 {
     private static readonly ClassLayout L_ = new("TNerveGorogoroRollOnGraph", "25TNerveGorogoroRollOnGraph", 8, "", "_ZN25TNerveGorogoroRollOnGraph8theNerveEv", "");
@@ -3054,6 +3263,7 @@ public unsafe partial class TNerveGorogoroRollOnGraph : global::SunNet.Engine.TN
     public static global::SunNet.Engine.TNerveGorogoroRollOnGraph theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveGorogoroRollOnGraph>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveHamuKuriBoundFreeze, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK25TNerveHamuKuriBoundFreeze7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN25TNerveHamuKuriBoundFreeze8theNerveEv\ts\t704\t\t\t4: THamuKuri.behaveToWater, THamuKuri.forceRoll, THamuKuri.isAttackToHam")]
 public unsafe partial class TNerveHamuKuriBoundFreeze : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveHamuKuriBoundFreeze>
 {
     private static readonly ClassLayout L_ = new("TNerveHamuKuriBoundFreeze", "25TNerveHamuKuriBoundFreeze", 8, "", "_ZN25TNerveHamuKuriBoundFreeze8theNerveEv", "");
@@ -3068,6 +3278,7 @@ public unsafe partial class TNerveHamuKuriBoundFreeze : global::SunNet.Engine.TN
     public static global::SunNet.Engine.TNerveHamuKuriBoundFreeze theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveHamuKuriBoundFreeze>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveHamuKuriGoForSearchActor, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK30TNerveHamuKuriGoForSearchActor7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN30TNerveHamuKuriGoForSearchActor8theNerveEv\ts\t705\t\t\t1: THamuKuri.setSearchActor")]
 public unsafe partial class TNerveHamuKuriGoForSearchActor : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveHamuKuriGoForSearchActor>
 {
     private static readonly ClassLayout L_ = new("TNerveHamuKuriGoForSearchActor", "30TNerveHamuKuriGoForSearchActor", 8, "", "_ZN30TNerveHamuKuriGoForSearchActor8theNerveEv", "");
@@ -3082,6 +3293,7 @@ public unsafe partial class TNerveHamuKuriGoForSearchActor : global::SunNet.Engi
     public static global::SunNet.Engine.TNerveHamuKuriGoForSearchActor theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveHamuKuriGoForSearchActor>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveHamuKuriJitabata, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveHamuKuriJitabata7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN22TNerveHamuKuriJitabata8theNerveEv\ts\t706\t\t\t5: TDangoHamuKuri.attackToMario, TDoroHamuKuri.attackToMario, THamuKuri.attackToMario")]
 public unsafe partial class TNerveHamuKuriJitabata : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveHamuKuriJitabata>
 {
     private static readonly ClassLayout L_ = new("TNerveHamuKuriJitabata", "22TNerveHamuKuriJitabata", 8, "", "_ZN22TNerveHamuKuriJitabata8theNerveEv", "");
@@ -3096,6 +3308,7 @@ public unsafe partial class TNerveHamuKuriJitabata : global::SunNet.Engine.TNerv
     public static global::SunNet.Engine.TNerveHamuKuriJitabata theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveHamuKuriJitabata>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveHamuKuriLand, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveHamuKuriLand7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveHamuKuriLand8theNerveEv\ts\t707\t\t\t1: THamuKuri.setBehavior")]
 public unsafe partial class TNerveHamuKuriLand : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveHamuKuriLand>
 {
     private static readonly ClassLayout L_ = new("TNerveHamuKuriLand", "18TNerveHamuKuriLand", 8, "", "_ZN18TNerveHamuKuriLand8theNerveEv", "");
@@ -3110,6 +3323,7 @@ public unsafe partial class TNerveHamuKuriLand : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveHamuKuriLand theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveHamuKuriLand>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveHamuKuriWallDie, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK21TNerveHamuKuriWallDie7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN21TNerveHamuKuriWallDie8theNerveEv\ts\t708\t\t\t7: TBossDangoHamuKuri.isDead, TDangoHamuKuri.forceKill, THamuKuri.behaveToWater")]
 public unsafe partial class TNerveHamuKuriWallDie : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveHamuKuriWallDie>
 {
     private static readonly ClassLayout L_ = new("TNerveHamuKuriWallDie", "21TNerveHamuKuriWallDie", 8, "", "_ZN21TNerveHamuKuriWallDie8theNerveEv", "");
@@ -3124,6 +3338,7 @@ public unsafe partial class TNerveHamuKuriWallDie : global::SunNet.Engine.TNerve
     public static global::SunNet.Engine.TNerveHamuKuriWallDie theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveHamuKuriWallDie>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveHanaSamboAppear, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK21TNerveHanaSamboAppear7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN21TNerveHanaSamboAppear8theNerveEv\ts\t709\t\t\t1: TNerveHanaSamboHide.execute")]
 public unsafe partial class TNerveHanaSamboAppear : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveHanaSamboAppear>
 {
     private static readonly ClassLayout L_ = new("TNerveHanaSamboAppear", "21TNerveHanaSamboAppear", 8, "", "_ZN21TNerveHanaSamboAppear8theNerveEv", "");
@@ -3138,6 +3353,7 @@ public unsafe partial class TNerveHanaSamboAppear : global::SunNet.Engine.TNerve
     public static global::SunNet.Engine.TNerveHanaSamboAppear theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveHanaSamboAppear>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveHanaSamboAttack, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK21TNerveHanaSamboAttack7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN21TNerveHanaSamboAttack8theNerveEv\ts\t710\t\t\t2: TNerveHanaSamboAppear.execute, TNerveHanaSamboWait.execute")]
 public unsafe partial class TNerveHanaSamboAttack : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveHanaSamboAttack>
 {
     private static readonly ClassLayout L_ = new("TNerveHanaSamboAttack", "21TNerveHanaSamboAttack", 8, "", "_ZN21TNerveHanaSamboAttack8theNerveEv", "");
@@ -3152,6 +3368,7 @@ public unsafe partial class TNerveHanaSamboAttack : global::SunNet.Engine.TNerve
     public static global::SunNet.Engine.TNerveHanaSamboAttack theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveHanaSamboAttack>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveHanaSamboDie, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveHanaSamboDie7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveHanaSamboDie8theNerveEv\ts\t711\t\t\t1: THanaSambo.kill")]
 public unsafe partial class TNerveHanaSamboDie : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveHanaSamboDie>
 {
     private static readonly ClassLayout L_ = new("TNerveHanaSamboDie", "18TNerveHanaSamboDie", 8, "", "_ZN18TNerveHanaSamboDie8theNerveEv", "");
@@ -3166,6 +3383,7 @@ public unsafe partial class TNerveHanaSamboDie : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveHanaSamboDie theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveHanaSamboDie>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveHanaSamboFreeze, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK21TNerveHanaSamboFreeze7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN21TNerveHanaSamboFreeze8theNerveEv\ts\t712\t\t\t1: THanaSambo.waterDamage")]
 public unsafe partial class TNerveHanaSamboFreeze : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveHanaSamboFreeze>
 {
     private static readonly ClassLayout L_ = new("TNerveHanaSamboFreeze", "21TNerveHanaSamboFreeze", 8, "", "_ZN21TNerveHanaSamboFreeze8theNerveEv", "");
@@ -3180,6 +3398,7 @@ public unsafe partial class TNerveHanaSamboFreeze : global::SunNet.Engine.TNerve
     public static global::SunNet.Engine.TNerveHanaSamboFreeze theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveHanaSamboFreeze>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveHanaSamboHide, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveHanaSamboHide7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveHanaSamboHide8theNerveEv\ts\t713\t\t\t3: THanaSambo.init, THanaSambo.moveObject, TNerveHanaSamboWait.execute")]
 public unsafe partial class TNerveHanaSamboHide : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveHanaSamboHide>
 {
     private static readonly ClassLayout L_ = new("TNerveHanaSamboHide", "19TNerveHanaSamboHide", 8, "", "_ZN19TNerveHanaSamboHide8theNerveEv", "");
@@ -3194,6 +3413,7 @@ public unsafe partial class TNerveHanaSamboHide : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveHanaSamboHide theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveHanaSamboHide>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveHanaSamboWait, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveHanaSamboWait7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveHanaSamboWait8theNerveEv\ts\t714\t\t\t4: THanaSambo.createPollen, THanaSambo.waterDamage, TNerveHanaSamboAppear.execute")]
 public unsafe partial class TNerveHanaSamboWait : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveHanaSamboWait>
 {
     private static readonly ClassLayout L_ = new("TNerveHanaSamboWait", "19TNerveHanaSamboWait", 8, "", "_ZN19TNerveHanaSamboWait8theNerveEv", "");
@@ -3208,6 +3428,7 @@ public unsafe partial class TNerveHanaSamboWait : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveHanaSamboWait theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveHanaSamboWait>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveHaneHamuKuriMoveOnGraph, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK29TNerveHaneHamuKuriMoveOnGraph7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN29TNerveHaneHamuKuriMoveOnGraph8theNerveEv\ts\t715\t\t\t1: THaneHamuKuri2.reset")]
 public unsafe partial class TNerveHaneHamuKuriMoveOnGraph : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveHaneHamuKuriMoveOnGraph>
 {
     private static readonly ClassLayout L_ = new("TNerveHaneHamuKuriMoveOnGraph", "29TNerveHaneHamuKuriMoveOnGraph", 8, "", "_ZN29TNerveHaneHamuKuriMoveOnGraph8theNerveEv", "");
@@ -3222,6 +3443,7 @@ public unsafe partial class TNerveHaneHamuKuriMoveOnGraph : global::SunNet.Engin
     public static global::SunNet.Engine.TNerveHaneHamuKuriMoveOnGraph theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveHaneHamuKuriMoveOnGraph>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveHaneHamuKuriUpWait, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK24TNerveHaneHamuKuriUpWait7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN24TNerveHaneHamuKuriUpWait8theNerveEv\ts\t716\t\t\t1: THaneHamuKuri.walkBehavior")]
 public unsafe partial class TNerveHaneHamuKuriUpWait : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveHaneHamuKuriUpWait>
 {
     private static readonly ClassLayout L_ = new("TNerveHaneHamuKuriUpWait", "24TNerveHaneHamuKuriUpWait", 8, "", "_ZN24TNerveHaneHamuKuriUpWait8theNerveEv", "");
@@ -3236,6 +3458,7 @@ public unsafe partial class TNerveHaneHamuKuriUpWait : global::SunNet.Engine.TNe
     public static global::SunNet.Engine.TNerveHaneHamuKuriUpWait theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveHaneHamuKuriUpWait>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveHauntLegHaunt, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveHauntLegHaunt7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveHauntLegHaunt8theNerveEv\ts\t717\t\t\t2: THauntLeg.isCollidMove, THauntLeg.isUseCallBack")]
 public unsafe partial class TNerveHauntLegHaunt : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveHauntLegHaunt>
 {
     private static readonly ClassLayout L_ = new("TNerveHauntLegHaunt", "19TNerveHauntLegHaunt", 8, "", "_ZN19TNerveHauntLegHaunt8theNerveEv", "");
@@ -3250,6 +3473,7 @@ public unsafe partial class TNerveHauntLegHaunt : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveHauntLegHaunt theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveHauntLegHaunt>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveHino2Appear, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK17TNerveHino2Appear7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN17TNerveHino2Appear8theNerveEv\ts\t718\t\t\t1: THinokuri2.init")]
 public unsafe partial class TNerveHino2Appear : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveHino2Appear>
 {
     private static readonly ClassLayout L_ = new("TNerveHino2Appear", "17TNerveHino2Appear", 8, "", "_ZN17TNerveHino2Appear8theNerveEv", "");
@@ -3264,6 +3488,7 @@ public unsafe partial class TNerveHino2Appear : global::SunNet.Engine.TNerveBase
     public static global::SunNet.Engine.TNerveHino2Appear theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveHino2Appear>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveHino2Burst, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK16TNerveHino2Burst7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN16TNerveHino2Burst8theNerveEv\ts\t719\t\t\t1: TNerveHino2Squat.execute")]
 public unsafe partial class TNerveHino2Burst : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveHino2Burst>
 {
     private static readonly ClassLayout L_ = new("TNerveHino2Burst", "16TNerveHino2Burst", 8, "", "_ZN16TNerveHino2Burst8theNerveEv", "");
@@ -3278,6 +3503,7 @@ public unsafe partial class TNerveHino2Burst : global::SunNet.Engine.TNerveBase_
     public static global::SunNet.Engine.TNerveHino2Burst theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveHino2Burst>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveHino2Damage, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK17TNerveHino2Damage7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN17TNerveHino2Damage8theNerveEv\ts\t720\t\t\t1: THinokuri2.receiveMessageLv1")]
 public unsafe partial class TNerveHino2Damage : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveHino2Damage>
 {
     private static readonly ClassLayout L_ = new("TNerveHino2Damage", "17TNerveHino2Damage", 8, "", "_ZN17TNerveHino2Damage8theNerveEv", "");
@@ -3292,6 +3518,7 @@ public unsafe partial class TNerveHino2Damage : global::SunNet.Engine.TNerveBase
     public static global::SunNet.Engine.TNerveHino2Damage theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveHino2Damage>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveHino2Die, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK14TNerveHino2Die7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN14TNerveHino2Die8theNerveEv\ts\t721\t\t\t1: THinokuri2.receiveMessageLv0")]
 public unsafe partial class TNerveHino2Die : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveHino2Die>
 {
     private static readonly ClassLayout L_ = new("TNerveHino2Die", "14TNerveHino2Die", 8, "", "_ZN14TNerveHino2Die8theNerveEv", "");
@@ -3306,6 +3533,7 @@ public unsafe partial class TNerveHino2Die : global::SunNet.Engine.TNerveBase_TL
     public static global::SunNet.Engine.TNerveHino2Die theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveHino2Die>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveHino2Fly, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK14TNerveHino2Fly7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN14TNerveHino2Fly8theNerveEv\ts\t722\t\t\t1: TNerveHino2JumpIn.execute")]
 public unsafe partial class TNerveHino2Fly : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveHino2Fly>
 {
     private static readonly ClassLayout L_ = new("TNerveHino2Fly", "14TNerveHino2Fly", 8, "", "_ZN14TNerveHino2Fly8theNerveEv", "");
@@ -3320,6 +3548,7 @@ public unsafe partial class TNerveHino2Fly : global::SunNet.Engine.TNerveBase_TL
     public static global::SunNet.Engine.TNerveHino2Fly theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveHino2Fly>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveHino2Freeze, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK17TNerveHino2Freeze7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN17TNerveHino2Freeze8theNerveEv\ts\t723\t\t\t1: THinokuri2.receiveMessageLv0")]
 public unsafe partial class TNerveHino2Freeze : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveHino2Freeze>
 {
     private static readonly ClassLayout L_ = new("TNerveHino2Freeze", "17TNerveHino2Freeze", 8, "", "_ZN17TNerveHino2Freeze8theNerveEv", "");
@@ -3334,6 +3563,7 @@ public unsafe partial class TNerveHino2Freeze : global::SunNet.Engine.TNerveBase
     public static global::SunNet.Engine.TNerveHino2Freeze theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveHino2Freeze>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveHino2GraphWander, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveHino2GraphWander7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN22TNerveHino2GraphWander8theNerveEv\ts\t724\t\t\t7: TNerveHino2Appear.execute, TNerveHino2Burst.execute, TNerveHino2Damage.execute")]
 public unsafe partial class TNerveHino2GraphWander : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveHino2GraphWander>
 {
     private static readonly ClassLayout L_ = new("TNerveHino2GraphWander", "22TNerveHino2GraphWander", 8, "", "_ZN22TNerveHino2GraphWander8theNerveEv", "");
@@ -3348,6 +3578,7 @@ public unsafe partial class TNerveHino2GraphWander : global::SunNet.Engine.TNerv
     public static global::SunNet.Engine.TNerveHino2GraphWander theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveHino2GraphWander>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveHino2JumpIn, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK17TNerveHino2JumpIn7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN17TNerveHino2JumpIn8theNerveEv\ts\t725\t\t\t1: TNerveHino2GraphWander.execute")]
 public unsafe partial class TNerveHino2JumpIn : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveHino2JumpIn>
 {
     private static readonly ClassLayout L_ = new("TNerveHino2JumpIn", "17TNerveHino2JumpIn", 8, "", "_ZN17TNerveHino2JumpIn8theNerveEv", "");
@@ -3362,6 +3593,7 @@ public unsafe partial class TNerveHino2JumpIn : global::SunNet.Engine.TNerveBase
     public static global::SunNet.Engine.TNerveHino2JumpIn theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveHino2JumpIn>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveHino2Landing, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveHino2Landing7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveHino2Landing8theNerveEv\ts\t726\t\t\t1: TNerveHino2Fly.execute")]
 public unsafe partial class TNerveHino2Landing : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveHino2Landing>
 {
     private static readonly ClassLayout L_ = new("TNerveHino2Landing", "18TNerveHino2Landing", 8, "", "_ZN18TNerveHino2Landing8theNerveEv", "");
@@ -3376,6 +3608,7 @@ public unsafe partial class TNerveHino2Landing : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveHino2Landing theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveHino2Landing>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveHino2Pollute, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveHino2Pollute7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveHino2Pollute8theNerveEv\ts\t727\t\t\t1: TNerveHino2PrePol.execute")]
 public unsafe partial class TNerveHino2Pollute : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveHino2Pollute>
 {
     private static readonly ClassLayout L_ = new("TNerveHino2Pollute", "18TNerveHino2Pollute", 8, "", "_ZN18TNerveHino2Pollute8theNerveEv", "");
@@ -3390,6 +3623,7 @@ public unsafe partial class TNerveHino2Pollute : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveHino2Pollute theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveHino2Pollute>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveHino2PrePol, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK17TNerveHino2PrePol7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN17TNerveHino2PrePol8theNerveEv\ts\t728\t\t\t1: TNerveHino2GraphWander.execute")]
 public unsafe partial class TNerveHino2PrePol : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveHino2PrePol>
 {
     private static readonly ClassLayout L_ = new("TNerveHino2PrePol", "17TNerveHino2PrePol", 8, "", "_ZN17TNerveHino2PrePol8theNerveEv", "");
@@ -3404,6 +3638,7 @@ public unsafe partial class TNerveHino2PrePol : global::SunNet.Engine.TNerveBase
     public static global::SunNet.Engine.TNerveHino2PrePol theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveHino2PrePol>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveHino2Squat, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK16TNerveHino2Squat7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN16TNerveHino2Squat8theNerveEv\ts\t729\t\t\t1: TNerveHino2Damage.execute")]
 public unsafe partial class TNerveHino2Squat : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveHino2Squat>
 {
     private static readonly ClassLayout L_ = new("TNerveHino2Squat", "16TNerveHino2Squat", 8, "", "_ZN16TNerveHino2Squat8theNerveEv", "");
@@ -3418,6 +3653,7 @@ public unsafe partial class TNerveHino2Squat : global::SunNet.Engine.TNerveBase_
     public static global::SunNet.Engine.TNerveHino2Squat theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveHino2Squat>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveHino2Stamp, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK16TNerveHino2Stamp7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN16TNerveHino2Stamp8theNerveEv\ts\t730\t\t\t1: TNerveHino2PrePol.execute")]
 public unsafe partial class TNerveHino2Stamp : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveHino2Stamp>
 {
     private static readonly ClassLayout L_ = new("TNerveHino2Stamp", "16TNerveHino2Stamp", 8, "", "_ZN16TNerveHino2Stamp8theNerveEv", "");
@@ -3432,6 +3668,7 @@ public unsafe partial class TNerveHino2Stamp : global::SunNet.Engine.TNerveBase_
     public static global::SunNet.Engine.TNerveHino2Stamp theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveHino2Stamp>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveHino2Turn, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK15TNerveHino2Turn7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN15TNerveHino2Turn8theNerveEv\ts\t731\t\t\t1: TNerveHino2GraphWander.execute")]
 public unsafe partial class TNerveHino2Turn : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveHino2Turn>
 {
     private static readonly ClassLayout L_ = new("TNerveHino2Turn", "15TNerveHino2Turn", 8, "", "_ZN15TNerveHino2Turn8theNerveEv", "");
@@ -3446,6 +3683,7 @@ public unsafe partial class TNerveHino2Turn : global::SunNet.Engine.TNerveBase_T
     public static global::SunNet.Engine.TNerveHino2Turn theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveHino2Turn>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveHino2WaitAnm, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveHino2WaitAnm7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveHino2WaitAnm8theNerveEv\ts\t732\t\t\t")]
 public unsafe partial class TNerveHino2WaitAnm : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveHino2WaitAnm>
 {
     private static readonly ClassLayout L_ = new("TNerveHino2WaitAnm", "18TNerveHino2WaitAnm", 8, "", "_ZN18TNerveHino2WaitAnm8theNerveEv", "");
@@ -3460,6 +3698,7 @@ public unsafe partial class TNerveHino2WaitAnm : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveHino2WaitAnm theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveHino2WaitAnm>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveIgaigaRollOnGraph, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK23TNerveIgaigaRollOnGraph7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN23TNerveIgaigaRollOnGraph8theNerveEv\ts\t733\t\t\t4: TIgaiga.init, TIgaiga.isRolling, TNerveIgaigaShootFromCannon.execute")]
 public unsafe partial class TNerveIgaigaRollOnGraph : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveIgaigaRollOnGraph>
 {
     private static readonly ClassLayout L_ = new("TNerveIgaigaRollOnGraph", "23TNerveIgaigaRollOnGraph", 8, "", "_ZN23TNerveIgaigaRollOnGraph8theNerveEv", "");
@@ -3474,6 +3713,7 @@ public unsafe partial class TNerveIgaigaRollOnGraph : global::SunNet.Engine.TNer
     public static global::SunNet.Engine.TNerveIgaigaRollOnGraph theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveIgaigaRollOnGraph>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveIgaigaShootFromCannon, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK27TNerveIgaigaShootFromCannon7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN27TNerveIgaigaShootFromCannon8theNerveEv\ts\t734\t\t\t2: TIgaiga.isRolling, TIgaiga.shoot")]
 public unsafe partial class TNerveIgaigaShootFromCannon : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveIgaigaShootFromCannon>
 {
     private static readonly ClassLayout L_ = new("TNerveIgaigaShootFromCannon", "27TNerveIgaigaShootFromCannon", 8, "", "_ZN27TNerveIgaigaShootFromCannon8theNerveEv", "");
@@ -3488,6 +3728,7 @@ public unsafe partial class TNerveIgaigaShootFromCannon : global::SunNet.Engine.
     public static global::SunNet.Engine.TNerveIgaigaShootFromCannon theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveIgaigaShootFromCannon>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveIgaigaWaterHit, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK20TNerveIgaigaWaterHit7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN20TNerveIgaigaWaterHit8theNerveEv\ts\t735\t\t\t2: TIgaiga.behaveToWater, TIgaiga.isRolling")]
 public unsafe partial class TNerveIgaigaWaterHit : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveIgaigaWaterHit>
 {
     private static readonly ClassLayout L_ = new("TNerveIgaigaWaterHit", "20TNerveIgaigaWaterHit", 8, "", "_ZN20TNerveIgaigaWaterHit8theNerveEv", "");
@@ -3502,6 +3743,7 @@ public unsafe partial class TNerveIgaigaWaterHit : global::SunNet.Engine.TNerveB
     public static global::SunNet.Engine.TNerveIgaigaWaterHit theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveIgaigaWaterHit>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveKageMarioModokiWait, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK25TNerveKageMarioModokiWait7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN25TNerveKageMarioModokiWait8theNerveEv\ts\t736\t\t\t1: TKageMarioModoki.init")]
 public unsafe partial class TNerveKageMarioModokiWait : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKageMarioModokiWait>
 {
     private static readonly ClassLayout L_ = new("TNerveKageMarioModokiWait", "25TNerveKageMarioModokiWait", 8, "", "_ZN25TNerveKageMarioModokiWait8theNerveEv", "");
@@ -3516,6 +3758,7 @@ public unsafe partial class TNerveKageMarioModokiWait : global::SunNet.Engine.TN
     public static global::SunNet.Engine.TNerveKageMarioModokiWait theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveKageMarioModokiWait>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveKazekunAppear, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveKazekunAppear7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveKazekunAppear8theNerveEv\ts\t737\t\t\t1: TNerveKazekunSearch.execute")]
 public unsafe partial class TNerveKazekunAppear : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKazekunAppear>
 {
     private static readonly ClassLayout L_ = new("TNerveKazekunAppear", "19TNerveKazekunAppear", 8, "", "_ZN19TNerveKazekunAppear8theNerveEv", "");
@@ -3530,6 +3773,7 @@ public unsafe partial class TNerveKazekunAppear : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveKazekunAppear theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveKazekunAppear>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveKazekunAttack, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveKazekunAttack7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveKazekunAttack8theNerveEv\ts\t738\t\t\t3: TKazekun.hasWind, TKazekun.isHitWater, TNerveKazekunPreAttack.execute")]
 public unsafe partial class TNerveKazekunAttack : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKazekunAttack>
 {
     private static readonly ClassLayout L_ = new("TNerveKazekunAttack", "19TNerveKazekunAttack", 8, "", "_ZN19TNerveKazekunAttack8theNerveEv", "");
@@ -3544,6 +3788,7 @@ public unsafe partial class TNerveKazekunAttack : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveKazekunAttack theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveKazekunAttack>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveKazekunDisappear, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveKazekunDisappear7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN22TNerveKazekunDisappear8theNerveEv\ts\t739\t\t\t3: TNerveKazekunAttack.execute, TNerveKazekunHitWater.execute, TNerveKazekunTurn.execute")]
 public unsafe partial class TNerveKazekunDisappear : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKazekunDisappear>
 {
     private static readonly ClassLayout L_ = new("TNerveKazekunDisappear", "22TNerveKazekunDisappear", 8, "", "_ZN22TNerveKazekunDisappear8theNerveEv", "");
@@ -3558,6 +3803,7 @@ public unsafe partial class TNerveKazekunDisappear : global::SunNet.Engine.TNerv
     public static global::SunNet.Engine.TNerveKazekunDisappear theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveKazekunDisappear>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveKazekunHitWater, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK21TNerveKazekunHitWater7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN21TNerveKazekunHitWater8theNerveEv\ts\t740\t\t\t2: TKazekun.behaveToWater, TKazekun.hasWind")]
 public unsafe partial class TNerveKazekunHitWater : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKazekunHitWater>
 {
     private static readonly ClassLayout L_ = new("TNerveKazekunHitWater", "21TNerveKazekunHitWater", 8, "", "_ZN21TNerveKazekunHitWater8theNerveEv", "");
@@ -3572,6 +3818,7 @@ public unsafe partial class TNerveKazekunHitWater : global::SunNet.Engine.TNerve
     public static global::SunNet.Engine.TNerveKazekunHitWater theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveKazekunHitWater>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveKazekunPreAttack, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveKazekunPreAttack7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN22TNerveKazekunPreAttack8theNerveEv\ts\t741\t\t\t3: TKazekun.hasWind, TKazekun.isHitWater, TNerveKazekunTurn.execute")]
 public unsafe partial class TNerveKazekunPreAttack : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKazekunPreAttack>
 {
     private static readonly ClassLayout L_ = new("TNerveKazekunPreAttack", "22TNerveKazekunPreAttack", 8, "", "_ZN22TNerveKazekunPreAttack8theNerveEv", "");
@@ -3586,6 +3833,7 @@ public unsafe partial class TNerveKazekunPreAttack : global::SunNet.Engine.TNerv
     public static global::SunNet.Engine.TNerveKazekunPreAttack theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveKazekunPreAttack>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveKazekunSearch, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveKazekunSearch7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveKazekunSearch8theNerveEv\ts\t742\t\t\t2: TKazekun.init, TNerveKazekunWait.execute")]
 public unsafe partial class TNerveKazekunSearch : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKazekunSearch>
 {
     private static readonly ClassLayout L_ = new("TNerveKazekunSearch", "19TNerveKazekunSearch", 8, "", "_ZN19TNerveKazekunSearch8theNerveEv", "");
@@ -3600,6 +3848,7 @@ public unsafe partial class TNerveKazekunSearch : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveKazekunSearch theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveKazekunSearch>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveKazekunTurn, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK17TNerveKazekunTurn7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN17TNerveKazekunTurn8theNerveEv\ts\t743\t\t\t3: TKazekun.hasWind, TKazekun.isHitWater, TNerveKazekunAppear.execute")]
 public unsafe partial class TNerveKazekunTurn : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKazekunTurn>
 {
     private static readonly ClassLayout L_ = new("TNerveKazekunTurn", "17TNerveKazekunTurn", 8, "", "_ZN17TNerveKazekunTurn8theNerveEv", "");
@@ -3614,6 +3863,7 @@ public unsafe partial class TNerveKazekunTurn : global::SunNet.Engine.TNerveBase
     public static global::SunNet.Engine.TNerveKazekunTurn theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveKazekunTurn>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveKazekunWait, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK17TNerveKazekunWait7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN17TNerveKazekunWait8theNerveEv\ts\t744\t\t\t1: TNerveKazekunDisappear.execute")]
 public unsafe partial class TNerveKazekunWait : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKazekunWait>
 {
     private static readonly ClassLayout L_ = new("TNerveKazekunWait", "17TNerveKazekunWait", 8, "", "_ZN17TNerveKazekunWait8theNerveEv", "");
@@ -3628,6 +3878,7 @@ public unsafe partial class TNerveKazekunWait : global::SunNet.Engine.TNerveBase
     public static global::SunNet.Engine.TNerveKazekunWait theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveKazekunWait>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveKillerExplosion, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK21TNerveKillerExplosion7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN21TNerveKillerExplosion8theNerveEv\ts\t745\t\t\t4: TKiller.attackToMario, TKiller.behaveToWater, TKiller.bind")]
 public unsafe partial class TNerveKillerExplosion : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKillerExplosion>
 {
     private static readonly ClassLayout L_ = new("TNerveKillerExplosion", "21TNerveKillerExplosion", 8, "", "_ZN21TNerveKillerExplosion8theNerveEv", "");
@@ -3642,6 +3893,7 @@ public unsafe partial class TNerveKillerExplosion : global::SunNet.Engine.TNerve
     public static global::SunNet.Engine.TNerveKillerExplosion theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveKillerExplosion>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveKoopaFall, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK15TNerveKoopaFall7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t")]
 public unsafe partial class TNerveKoopaFall : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKoopaFall>
 {
     private static readonly ClassLayout L_ = new("TNerveKoopaFall", "15TNerveKoopaFall", 8, "", "", "");
@@ -3654,6 +3906,7 @@ public unsafe partial class TNerveKoopaFall : global::SunNet.Engine.TNerveBase_T
     public TNerveKoopaFall() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>TNerveKoopaFlame, 8 bytes. It derives from TNerveKoopaTurn.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK16TNerveKoopaFlame7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t")]
 public unsafe partial class TNerveKoopaFlame : global::SunNet.Engine.TNerveKoopaTurn, IGameClass<global::SunNet.Engine.TNerveKoopaFlame>
 {
     private static readonly ClassLayout L_ = new("TNerveKoopaFlame", "16TNerveKoopaFlame", 8, "", "", "");
@@ -3666,6 +3919,7 @@ public unsafe partial class TNerveKoopaFlame : global::SunNet.Engine.TNerveKoopa
     public TNerveKoopaFlame() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>TNerveKoopaGetDown, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveKoopaGetDown7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t")]
 public unsafe partial class TNerveKoopaGetDown : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKoopaGetDown>
 {
     private static readonly ClassLayout L_ = new("TNerveKoopaGetDown", "18TNerveKoopaGetDown", 8, "", "", "");
@@ -3678,6 +3932,7 @@ public unsafe partial class TNerveKoopaGetDown : global::SunNet.Engine.TNerveBas
     public TNerveKoopaGetDown() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>TNerveKoopaGetShowered, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveKoopaGetShowered7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t")]
 public unsafe partial class TNerveKoopaGetShowered : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKoopaGetShowered>
 {
     private static readonly ClassLayout L_ = new("TNerveKoopaGetShowered", "22TNerveKoopaGetShowered", 8, "", "", "");
@@ -3690,6 +3945,7 @@ public unsafe partial class TNerveKoopaGetShowered : global::SunNet.Engine.TNerv
     public TNerveKoopaGetShowered() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>TNerveKoopaJrDamage, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveKoopaJrDamage7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveKoopaJrDamage8theNerveEv\ts\t746\t\t\t1: TKoopaJr.startDamageNerve")]
 public unsafe partial class TNerveKoopaJrDamage : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKoopaJrDamage>
 {
     private static readonly ClassLayout L_ = new("TNerveKoopaJrDamage", "19TNerveKoopaJrDamage", 8, "", "_ZN19TNerveKoopaJrDamage8theNerveEv", "");
@@ -3704,6 +3960,7 @@ public unsafe partial class TNerveKoopaJrDamage : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveKoopaJrDamage theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveKoopaJrDamage>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveKoopaJrDemo, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK17TNerveKoopaJrDemo7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN17TNerveKoopaJrDemo8theNerveEv\ts\t747\t\t\t1: TKoopaJr.checkNerve")]
 public unsafe partial class TNerveKoopaJrDemo : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKoopaJrDemo>
 {
     private static readonly ClassLayout L_ = new("TNerveKoopaJrDemo", "17TNerveKoopaJrDemo", 8, "", "_ZN17TNerveKoopaJrDemo8theNerveEv", "");
@@ -3718,6 +3975,7 @@ public unsafe partial class TNerveKoopaJrDemo : global::SunNet.Engine.TNerveBase
     public static global::SunNet.Engine.TNerveKoopaJrDemo theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveKoopaJrDemo>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveKoopaJrLaunch, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveKoopaJrLaunch7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveKoopaJrLaunch8theNerveEv\ts\t748\t\t\t3: TKoopaJr.checkNerveKillerLaunchFast, TKoopaJr.checkNerveKillerLaunchNormal, TKoopaJr.startDamageNerve")]
 public unsafe partial class TNerveKoopaJrLaunch : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKoopaJrLaunch>
 {
     private static readonly ClassLayout L_ = new("TNerveKoopaJrLaunch", "19TNerveKoopaJrLaunch", 8, "", "_ZN19TNerveKoopaJrLaunch8theNerveEv", "");
@@ -3732,6 +3990,7 @@ public unsafe partial class TNerveKoopaJrLaunch : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveKoopaJrLaunch theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveKoopaJrLaunch>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveKoopaJrSubmarineCannonOpenClose, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK37TNerveKoopaJrSubmarineCannonOpenClose7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN37TNerveKoopaJrSubmarineCannonOpenClose8theNerveEv\ts\t749\t\t\t3: TKoopaJr.checkNerveKillerLaunchFast, TKoopaJr.checkNerveKillerLaunchNormal, TKoopaJrSubmarine.checkNerve")]
 public unsafe partial class TNerveKoopaJrSubmarineCannonOpenClose : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKoopaJrSubmarineCannonOpenClose>
 {
     private static readonly ClassLayout L_ = new("TNerveKoopaJrSubmarineCannonOpenClose", "37TNerveKoopaJrSubmarineCannonOpenClose", 8, "", "_ZN37TNerveKoopaJrSubmarineCannonOpenClose8theNerveEv", "");
@@ -3746,6 +4005,7 @@ public unsafe partial class TNerveKoopaJrSubmarineCannonOpenClose : global::SunN
     public static global::SunNet.Engine.TNerveKoopaJrSubmarineCannonOpenClose theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveKoopaJrSubmarineCannonOpenClose>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveKoopaJrSubmarineLaunchKiller, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK34TNerveKoopaJrSubmarineLaunchKiller7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN34TNerveKoopaJrSubmarineLaunchKiller8theNerveEv\ts\t750\t\t\t2: TKoopaJrSubmarine.checkKillerLaunch, TKoopaJrSubmarine.checkNerve")]
 public unsafe partial class TNerveKoopaJrSubmarineLaunchKiller : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKoopaJrSubmarineLaunchKiller>
 {
     private static readonly ClassLayout L_ = new("TNerveKoopaJrSubmarineLaunchKiller", "34TNerveKoopaJrSubmarineLaunchKiller", 8, "", "_ZN34TNerveKoopaJrSubmarineLaunchKiller8theNerveEv", "");
@@ -3760,6 +4020,7 @@ public unsafe partial class TNerveKoopaJrSubmarineLaunchKiller : global::SunNet.
     public static global::SunNet.Engine.TNerveKoopaJrSubmarineLaunchKiller theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveKoopaJrSubmarineLaunchKiller>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveKoopaJrSubmarineWait, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK26TNerveKoopaJrSubmarineWait7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN26TNerveKoopaJrSubmarineWait8theNerveEv\ts\t751\t\t\t2: TKoopaJrSubmarine.checkNerve, TKoopaJrSubmarine.init")]
 public unsafe partial class TNerveKoopaJrSubmarineWait : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKoopaJrSubmarineWait>
 {
     private static readonly ClassLayout L_ = new("TNerveKoopaJrSubmarineWait", "26TNerveKoopaJrSubmarineWait", 8, "", "_ZN26TNerveKoopaJrSubmarineWait8theNerveEv", "");
@@ -3774,6 +4035,7 @@ public unsafe partial class TNerveKoopaJrSubmarineWait : global::SunNet.Engine.T
     public static global::SunNet.Engine.TNerveKoopaJrSubmarineWait theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveKoopaJrSubmarineWait>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveKoopaJrWait, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK17TNerveKoopaJrWait7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN17TNerveKoopaJrWait8theNerveEv\ts\t752\t\t\t4: TKoopaJr.checkNerve, TKoopaJr.init, TKoopaJr.startDamageNerve")]
 public unsafe partial class TNerveKoopaJrWait : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKoopaJrWait>
 {
     private static readonly ClassLayout L_ = new("TNerveKoopaJrWait", "17TNerveKoopaJrWait", 8, "", "_ZN17TNerveKoopaJrWait8theNerveEv", "");
@@ -3788,6 +4050,7 @@ public unsafe partial class TNerveKoopaJrWait : global::SunNet.Engine.TNerveBase
     public static global::SunNet.Engine.TNerveKoopaJrWait theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveKoopaJrWait>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveKoopaJrYahoo, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveKoopaJrYahoo7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveKoopaJrYahoo8theNerveEv\ts\t753\t\t\t2: TKoopaJr.checkNerveKillerHit, TKoopaJr.startDamageNerve")]
 public unsafe partial class TNerveKoopaJrYahoo : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKoopaJrYahoo>
 {
     private static readonly ClassLayout L_ = new("TNerveKoopaJrYahoo", "18TNerveKoopaJrYahoo", 8, "", "_ZN18TNerveKoopaJrYahoo8theNerveEv", "");
@@ -3802,6 +4065,7 @@ public unsafe partial class TNerveKoopaJrYahoo : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveKoopaJrYahoo theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveKoopaJrYahoo>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveKoopaProvoke, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveKoopaProvoke7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t")]
 public unsafe partial class TNerveKoopaProvoke : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKoopaProvoke>
 {
     private static readonly ClassLayout L_ = new("TNerveKoopaProvoke", "18TNerveKoopaProvoke", 8, "", "", "");
@@ -3814,6 +4078,7 @@ public unsafe partial class TNerveKoopaProvoke : global::SunNet.Engine.TNerveBas
     public TNerveKoopaProvoke() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>TNerveKoopaStagger, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveKoopaStagger7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t")]
 public unsafe partial class TNerveKoopaStagger : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKoopaStagger>
 {
     private static readonly ClassLayout L_ = new("TNerveKoopaStagger", "18TNerveKoopaStagger", 8, "", "", "");
@@ -3826,6 +4091,7 @@ public unsafe partial class TNerveKoopaStagger : global::SunNet.Engine.TNerveBas
     public TNerveKoopaStagger() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>TNerveKoopaTumble, 8 bytes. It derives from TNerveKoopaTurn.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK17TNerveKoopaTumble7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t")]
 public unsafe partial class TNerveKoopaTumble : global::SunNet.Engine.TNerveKoopaTurn, IGameClass<global::SunNet.Engine.TNerveKoopaTumble>
 {
     private static readonly ClassLayout L_ = new("TNerveKoopaTumble", "17TNerveKoopaTumble", 8, "", "", "");
@@ -3850,6 +4116,7 @@ public unsafe partial class TNerveKoopaTurn : global::SunNet.Engine.TNerveBase_T
     public TNerveKoopaTurn() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>TNerveKoopaTurnL, 8 bytes. It derives from TNerveKoopaTurn.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK16TNerveKoopaTurnL7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t")]
 public unsafe partial class TNerveKoopaTurnL : global::SunNet.Engine.TNerveKoopaTurn, IGameClass<global::SunNet.Engine.TNerveKoopaTurnL>
 {
     private static readonly ClassLayout L_ = new("TNerveKoopaTurnL", "16TNerveKoopaTurnL", 8, "", "", "");
@@ -3862,6 +4129,7 @@ public unsafe partial class TNerveKoopaTurnL : global::SunNet.Engine.TNerveKoopa
     public TNerveKoopaTurnL() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>TNerveKoopaTurnR, 8 bytes. It derives from TNerveKoopaTurn.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK16TNerveKoopaTurnR7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t")]
 public unsafe partial class TNerveKoopaTurnR : global::SunNet.Engine.TNerveKoopaTurn, IGameClass<global::SunNet.Engine.TNerveKoopaTurnR>
 {
     private static readonly ClassLayout L_ = new("TNerveKoopaTurnR", "16TNerveKoopaTurnR", 8, "", "", "");
@@ -3874,6 +4142,7 @@ public unsafe partial class TNerveKoopaTurnR : global::SunNet.Engine.TNerveKoopa
     public TNerveKoopaTurnR() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>TNerveKoopaWait, 8 bytes. It derives from TNerveKoopaTurn.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK15TNerveKoopaWait7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t")]
 public unsafe partial class TNerveKoopaWait : global::SunNet.Engine.TNerveKoopaTurn, IGameClass<global::SunNet.Engine.TNerveKoopaWait>
 {
     private static readonly ClassLayout L_ = new("TNerveKoopaWait", "15TNerveKoopaWait", 8, "", "", "");
@@ -3886,6 +4155,7 @@ public unsafe partial class TNerveKoopaWait : global::SunNet.Engine.TNerveKoopaT
     public TNerveKoopaWait() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>TNerveKukkuFall, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK15TNerveKukkuFall7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN15TNerveKukkuFall8theNerveEv\ts\t754\t\t\t3: TKukku.behaveToWater, TKukku.isFalling, TNerveKukkuHit.execute")]
 public unsafe partial class TNerveKukkuFall : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKukkuFall>
 {
     private static readonly ClassLayout L_ = new("TNerveKukkuFall", "15TNerveKukkuFall", 8, "", "_ZN15TNerveKukkuFall8theNerveEv", "");
@@ -3900,6 +4170,7 @@ public unsafe partial class TNerveKukkuFall : global::SunNet.Engine.TNerveBase_T
     public static global::SunNet.Engine.TNerveKukkuFall theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveKukkuFall>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveKukkuGraphWander, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveKukkuGraphWander7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN22TNerveKukkuGraphWander8theNerveEv\ts\t755\t\t\t3: TKukku.init, TNerveKukkuPostFall.execute, TNerveKukkuRecoverGraph.execute")]
 public unsafe partial class TNerveKukkuGraphWander : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKukkuGraphWander>
 {
     private static readonly ClassLayout L_ = new("TNerveKukkuGraphWander", "22TNerveKukkuGraphWander", 8, "", "_ZN22TNerveKukkuGraphWander8theNerveEv", "");
@@ -3914,6 +4185,7 @@ public unsafe partial class TNerveKukkuGraphWander : global::SunNet.Engine.TNerv
     public static global::SunNet.Engine.TNerveKukkuGraphWander theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveKukkuGraphWander>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveKukkuHit, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK14TNerveKukkuHit7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN14TNerveKukkuHit8theNerveEv\ts\t756\t\t\t")]
 public unsafe partial class TNerveKukkuHit : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKukkuHit>
 {
     private static readonly ClassLayout L_ = new("TNerveKukkuHit", "14TNerveKukkuHit", 8, "", "_ZN14TNerveKukkuHit8theNerveEv", "");
@@ -3928,6 +4200,7 @@ public unsafe partial class TNerveKukkuHit : global::SunNet.Engine.TNerveBase_TL
     public static global::SunNet.Engine.TNerveKukkuHit theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveKukkuHit>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveKukkuPostFall, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveKukkuPostFall7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveKukkuPostFall8theNerveEv\ts\t757\t\t\t1: TKukku.isFalling")]
 public unsafe partial class TNerveKukkuPostFall : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKukkuPostFall>
 {
     private static readonly ClassLayout L_ = new("TNerveKukkuPostFall", "19TNerveKukkuPostFall", 8, "", "_ZN19TNerveKukkuPostFall8theNerveEv", "");
@@ -3942,6 +4215,7 @@ public unsafe partial class TNerveKukkuPostFall : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveKukkuPostFall theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveKukkuPostFall>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveKukkuRecoverGraph, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK23TNerveKukkuRecoverGraph7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN23TNerveKukkuRecoverGraph8theNerveEv\ts\t758\t\t\t3: TKukku.behaveToWater, TKukku.isRecoveringGraph, TNerveKukkuFall.execute")]
 public unsafe partial class TNerveKukkuRecoverGraph : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKukkuRecoverGraph>
 {
     private static readonly ClassLayout L_ = new("TNerveKukkuRecoverGraph", "23TNerveKukkuRecoverGraph", 8, "", "_ZN23TNerveKukkuRecoverGraph8theNerveEv", "");
@@ -3956,6 +4230,7 @@ public unsafe partial class TNerveKukkuRecoverGraph : global::SunNet.Engine.TNer
     public static global::SunNet.Engine.TNerveKukkuRecoverGraph theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveKukkuRecoverGraph>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveKumokunFly, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK16TNerveKumokunFly7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN16TNerveKumokunFly8theNerveEv\ts\t759\t\t\t4: TKumokun.bind, TKumokun.calcRootMatrix, TKumokun.isFlying")]
 public unsafe partial class TNerveKumokunFly : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKumokunFly>
 {
     private static readonly ClassLayout L_ = new("TNerveKumokunFly", "16TNerveKumokunFly", 8, "", "_ZN16TNerveKumokunFly8theNerveEv", "");
@@ -3970,6 +4245,7 @@ public unsafe partial class TNerveKumokunFly : global::SunNet.Engine.TNerveBase_
     public static global::SunNet.Engine.TNerveKumokunFly theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveKumokunFly>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveKumokunFreeze, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveKumokunFreeze7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveKumokunFreeze8theNerveEv\ts\t760\t\t\t2: TKumokun.behaveHitWater, TKumokun.behaveToWater")]
 public unsafe partial class TNerveKumokunFreeze : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKumokunFreeze>
 {
     private static readonly ClassLayout L_ = new("TNerveKumokunFreeze", "19TNerveKumokunFreeze", 8, "", "_ZN19TNerveKumokunFreeze8theNerveEv", "");
@@ -3984,6 +4260,7 @@ public unsafe partial class TNerveKumokunFreeze : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveKumokunFreeze theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveKumokunFreeze>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveKumokunPostFreeze, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK23TNerveKumokunPostFreeze7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN23TNerveKumokunPostFreeze8theNerveEv\ts\t761\t\t\t1: TNerveKumokunFreeze.execute")]
 public unsafe partial class TNerveKumokunPostFreeze : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKumokunPostFreeze>
 {
     private static readonly ClassLayout L_ = new("TNerveKumokunPostFreeze", "23TNerveKumokunPostFreeze", 8, "", "_ZN23TNerveKumokunPostFreeze8theNerveEv", "");
@@ -3998,6 +4275,7 @@ public unsafe partial class TNerveKumokunPostFreeze : global::SunNet.Engine.TNer
     public static global::SunNet.Engine.TNerveKumokunPostFreeze theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveKumokunPostFreeze>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveKumokunPostWalk, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK21TNerveKumokunPostWalk7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN21TNerveKumokunPostWalk8theNerveEv\ts\t762\t\t\t2: TKumokun.isAttack, TNerveKumokunWalk.execute")]
 public unsafe partial class TNerveKumokunPostWalk : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKumokunPostWalk>
 {
     private static readonly ClassLayout L_ = new("TNerveKumokunPostWalk", "21TNerveKumokunPostWalk", 8, "", "_ZN21TNerveKumokunPostWalk8theNerveEv", "");
@@ -4012,6 +4290,7 @@ public unsafe partial class TNerveKumokunPostWalk : global::SunNet.Engine.TNerve
     public static global::SunNet.Engine.TNerveKumokunPostWalk theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveKumokunPostWalk>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveKumokunPreFly, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveKumokunPreFly7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveKumokunPreFly8theNerveEv\ts\t763\t\t\t3: TKumokun.behaveHitHipdrop, TKumokun.behaveHitPunch, TKumokun.changeBck")]
 public unsafe partial class TNerveKumokunPreFly : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKumokunPreFly>
 {
     private static readonly ClassLayout L_ = new("TNerveKumokunPreFly", "19TNerveKumokunPreFly", 8, "", "_ZN19TNerveKumokunPreFly8theNerveEv", "");
@@ -4026,6 +4305,7 @@ public unsafe partial class TNerveKumokunPreFly : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveKumokunPreFly theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveKumokunPreFly>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveKumokunPreWalk, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK20TNerveKumokunPreWalk7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN20TNerveKumokunPreWalk8theNerveEv\ts\t764\t\t\t2: TKumokun.isAttack, TNerveKumokunSearch.execute")]
 public unsafe partial class TNerveKumokunPreWalk : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKumokunPreWalk>
 {
     private static readonly ClassLayout L_ = new("TNerveKumokunPreWalk", "20TNerveKumokunPreWalk", 8, "", "_ZN20TNerveKumokunPreWalk8theNerveEv", "");
@@ -4040,6 +4320,7 @@ public unsafe partial class TNerveKumokunPreWalk : global::SunNet.Engine.TNerveB
     public static global::SunNet.Engine.TNerveKumokunPreWalk theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveKumokunPreWalk>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveKumokunSearch, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveKumokunSearch7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveKumokunSearch8theNerveEv\ts\t765\t\t\t4: TKumokun.init, TKumokun.isAttack, TNerveKumokunPostFreeze.execute")]
 public unsafe partial class TNerveKumokunSearch : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKumokunSearch>
 {
     private static readonly ClassLayout L_ = new("TNerveKumokunSearch", "19TNerveKumokunSearch", 8, "", "_ZN19TNerveKumokunSearch8theNerveEv", "");
@@ -4054,6 +4335,7 @@ public unsafe partial class TNerveKumokunSearch : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveKumokunSearch theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveKumokunSearch>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveKumokunWait, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK17TNerveKumokunWait7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN17TNerveKumokunWait8theNerveEv\ts\t766\t\t\t2: TKumokun.isAttack, TNerveKumokunPostWalk.execute")]
 public unsafe partial class TNerveKumokunWait : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKumokunWait>
 {
     private static readonly ClassLayout L_ = new("TNerveKumokunWait", "17TNerveKumokunWait", 8, "", "_ZN17TNerveKumokunWait8theNerveEv", "");
@@ -4068,6 +4350,7 @@ public unsafe partial class TNerveKumokunWait : global::SunNet.Engine.TNerveBase
     public static global::SunNet.Engine.TNerveKumokunWait theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveKumokunWait>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveKumokunWalk, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK17TNerveKumokunWalk7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN17TNerveKumokunWalk8theNerveEv\ts\t767\t\t\t3: TKumokun.isAttack, TKumokun.isWalking, TNerveKumokunPreWalk.execute")]
 public unsafe partial class TNerveKumokunWalk : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveKumokunWalk>
 {
     private static readonly ClassLayout L_ = new("TNerveKumokunWalk", "17TNerveKumokunWalk", 8, "", "_ZN17TNerveKumokunWalk8theNerveEv", "");
@@ -4082,6 +4365,7 @@ public unsafe partial class TNerveKumokunWalk : global::SunNet.Engine.TNerveBase
     public static global::SunNet.Engine.TNerveKumokunWalk theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveKumokunWalk>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveLimitKoopaFall, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK20TNerveLimitKoopaFall7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\tTNerveLimitKoopaFlame.execute\t")]
 public unsafe partial class TNerveLimitKoopaFall : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveLimitKoopaFall>
 {
     private static readonly ClassLayout L_ = new("TNerveLimitKoopaFall", "20TNerveLimitKoopaFall", 8, "", "", "");
@@ -4094,6 +4378,7 @@ public unsafe partial class TNerveLimitKoopaFall : global::SunNet.Engine.TNerveB
     public TNerveLimitKoopaFall() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>TNerveLimitKoopaFlame, 8 bytes. It derives from TNerveLimitKoopaTurn.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK21TNerveLimitKoopaFlame7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\tTNerveLimitKoopaFall.execute\t")]
 public unsafe partial class TNerveLimitKoopaFlame : global::SunNet.Engine.TNerveLimitKoopaTurn, IGameClass<global::SunNet.Engine.TNerveLimitKoopaFlame>
 {
     private static readonly ClassLayout L_ = new("TNerveLimitKoopaFlame", "21TNerveLimitKoopaFlame", 8, "", "", "");
@@ -4106,6 +4391,7 @@ public unsafe partial class TNerveLimitKoopaFlame : global::SunNet.Engine.TNerve
     public TNerveLimitKoopaFlame() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>TNerveLimitKoopaGetDown, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK23TNerveLimitKoopaGetDown7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t")]
 public unsafe partial class TNerveLimitKoopaGetDown : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveLimitKoopaGetDown>
 {
     private static readonly ClassLayout L_ = new("TNerveLimitKoopaGetDown", "23TNerveLimitKoopaGetDown", 8, "", "", "");
@@ -4118,6 +4404,7 @@ public unsafe partial class TNerveLimitKoopaGetDown : global::SunNet.Engine.TNer
     public TNerveLimitKoopaGetDown() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>TNerveLimitKoopaGetShowered, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK27TNerveLimitKoopaGetShowered7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t")]
 public unsafe partial class TNerveLimitKoopaGetShowered : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveLimitKoopaGetShowered>
 {
     private static readonly ClassLayout L_ = new("TNerveLimitKoopaGetShowered", "27TNerveLimitKoopaGetShowered", 8, "", "", "");
@@ -4130,6 +4417,7 @@ public unsafe partial class TNerveLimitKoopaGetShowered : global::SunNet.Engine.
     public TNerveLimitKoopaGetShowered() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>TNerveLimitKoopaHipDropJump, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK27TNerveLimitKoopaHipDropJump7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t")]
 public unsafe partial class TNerveLimitKoopaHipDropJump : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveLimitKoopaHipDropJump>
 {
     private static readonly ClassLayout L_ = new("TNerveLimitKoopaHipDropJump", "27TNerveLimitKoopaHipDropJump", 8, "", "", "");
@@ -4142,6 +4430,7 @@ public unsafe partial class TNerveLimitKoopaHipDropJump : global::SunNet.Engine.
     public TNerveLimitKoopaHipDropJump() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>TNerveLimitKoopaHipDropStart, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK28TNerveLimitKoopaHipDropStart7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t")]
 public unsafe partial class TNerveLimitKoopaHipDropStart : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveLimitKoopaHipDropStart>
 {
     private static readonly ClassLayout L_ = new("TNerveLimitKoopaHipDropStart", "28TNerveLimitKoopaHipDropStart", 8, "", "", "");
@@ -4154,6 +4443,7 @@ public unsafe partial class TNerveLimitKoopaHipDropStart : global::SunNet.Engine
     public TNerveLimitKoopaHipDropStart() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>TNerveLimitKoopaJrLaunch, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK24TNerveLimitKoopaJrLaunch7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN24TNerveLimitKoopaJrLaunch8theNerveEv\ts\t768\t\t\t1: TNerveLimitKoopaJrWait.execute")]
 public unsafe partial class TNerveLimitKoopaJrLaunch : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveLimitKoopaJrLaunch>
 {
     private static readonly ClassLayout L_ = new("TNerveLimitKoopaJrLaunch", "24TNerveLimitKoopaJrLaunch", 8, "", "_ZN24TNerveLimitKoopaJrLaunch8theNerveEv", "");
@@ -4168,6 +4458,7 @@ public unsafe partial class TNerveLimitKoopaJrLaunch : global::SunNet.Engine.TNe
     public static global::SunNet.Engine.TNerveLimitKoopaJrLaunch theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveLimitKoopaJrLaunch>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveLimitKoopaJrRun, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK21TNerveLimitKoopaJrRun7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t1: TNerveLimitKoopaJrYahoo.execute\ntheNerve\t_ZN21TNerveLimitKoopaJrRun8theNerveEv\ts\t769\t\t\t3: TLimitKoopaJr.checkNerve, TLimitKoopaJr.init, TNerveLimitKoopaJrWait.execute")]
 public unsafe partial class TNerveLimitKoopaJrRun : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveLimitKoopaJrRun>
 {
     private static readonly ClassLayout L_ = new("TNerveLimitKoopaJrRun", "21TNerveLimitKoopaJrRun", 8, "", "_ZN21TNerveLimitKoopaJrRun8theNerveEv", "");
@@ -4182,6 +4473,7 @@ public unsafe partial class TNerveLimitKoopaJrRun : global::SunNet.Engine.TNerve
     public static global::SunNet.Engine.TNerveLimitKoopaJrRun theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveLimitKoopaJrRun>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveLimitKoopaJrWait, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveLimitKoopaJrWait7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN22TNerveLimitKoopaJrWait8theNerveEv\ts\t770\t\t\t4: TLimitKoopaJr.checkNerve, TNerveLimitKoopaJrLaunch.execute, TNerveLimitKoopaJrRun.execute")]
 public unsafe partial class TNerveLimitKoopaJrWait : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveLimitKoopaJrWait>
 {
     private static readonly ClassLayout L_ = new("TNerveLimitKoopaJrWait", "22TNerveLimitKoopaJrWait", 8, "", "_ZN22TNerveLimitKoopaJrWait8theNerveEv", "");
@@ -4196,6 +4488,7 @@ public unsafe partial class TNerveLimitKoopaJrWait : global::SunNet.Engine.TNerv
     public static global::SunNet.Engine.TNerveLimitKoopaJrWait theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveLimitKoopaJrWait>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveLimitKoopaJrYahoo, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK23TNerveLimitKoopaJrYahoo7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN23TNerveLimitKoopaJrYahoo8theNerveEv\ts\t771\t\t\t1: TNerveLimitKoopaJrWait.execute")]
 public unsafe partial class TNerveLimitKoopaJrYahoo : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveLimitKoopaJrYahoo>
 {
     private static readonly ClassLayout L_ = new("TNerveLimitKoopaJrYahoo", "23TNerveLimitKoopaJrYahoo", 8, "", "_ZN23TNerveLimitKoopaJrYahoo8theNerveEv", "");
@@ -4210,6 +4503,7 @@ public unsafe partial class TNerveLimitKoopaJrYahoo : global::SunNet.Engine.TNer
     public static global::SunNet.Engine.TNerveLimitKoopaJrYahoo theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveLimitKoopaJrYahoo>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveLimitKoopaStagger, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK23TNerveLimitKoopaStagger7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t")]
 public unsafe partial class TNerveLimitKoopaStagger : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveLimitKoopaStagger>
 {
     private static readonly ClassLayout L_ = new("TNerveLimitKoopaStagger", "23TNerveLimitKoopaStagger", 8, "", "", "");
@@ -4222,6 +4516,7 @@ public unsafe partial class TNerveLimitKoopaStagger : global::SunNet.Engine.TNer
     public TNerveLimitKoopaStagger() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>TNerveLimitKoopaTumble, 8 bytes. It derives from TNerveLimitKoopaTurn.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveLimitKoopaTumble7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t")]
 public unsafe partial class TNerveLimitKoopaTumble : global::SunNet.Engine.TNerveLimitKoopaTurn, IGameClass<global::SunNet.Engine.TNerveLimitKoopaTumble>
 {
     private static readonly ClassLayout L_ = new("TNerveLimitKoopaTumble", "22TNerveLimitKoopaTumble", 8, "", "", "");
@@ -4246,6 +4541,7 @@ public unsafe partial class TNerveLimitKoopaTurn : global::SunNet.Engine.TNerveB
     public TNerveLimitKoopaTurn() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>TNerveLimitKoopaWait, 8 bytes. It derives from TNerveLimitKoopaTurn.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK20TNerveLimitKoopaWait7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t")]
 public unsafe partial class TNerveLimitKoopaWait : global::SunNet.Engine.TNerveLimitKoopaTurn, IGameClass<global::SunNet.Engine.TNerveLimitKoopaWait>
 {
     private static readonly ClassLayout L_ = new("TNerveLimitKoopaWait", "20TNerveLimitKoopaWait", 8, "", "", "");
@@ -4258,6 +4554,7 @@ public unsafe partial class TNerveLimitKoopaWait : global::SunNet.Engine.TNerveL
     public TNerveLimitKoopaWait() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>TNerveMameGessoDamage, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK21TNerveMameGessoDamage7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN21TNerveMameGessoDamage8theNerveEv\ts\t772\t\t\t2: TMameGesso.behaveToWater, TMameGesso.kill")]
 public unsafe partial class TNerveMameGessoDamage : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveMameGessoDamage>
 {
     private static readonly ClassLayout L_ = new("TNerveMameGessoDamage", "21TNerveMameGessoDamage", 8, "", "_ZN21TNerveMameGessoDamage8theNerveEv", "");
@@ -4272,6 +4569,7 @@ public unsafe partial class TNerveMameGessoDamage : global::SunNet.Engine.TNerve
     public static global::SunNet.Engine.TNerveMameGessoDamage theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveMameGessoDamage>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveMameGessoGraphJumpWander, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK30TNerveMameGessoGraphJumpWander7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN30TNerveMameGessoGraphJumpWander8theNerveEv\ts\t773\t\t\t7: TMameGesso.behaveToWater, TMameGesso.getGravityY, TMameGesso.init")]
 public unsafe partial class TNerveMameGessoGraphJumpWander : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveMameGessoGraphJumpWander>
 {
     private static readonly ClassLayout L_ = new("TNerveMameGessoGraphJumpWander", "30TNerveMameGessoGraphJumpWander", 8, "", "_ZN30TNerveMameGessoGraphJumpWander8theNerveEv", "");
@@ -4286,6 +4584,7 @@ public unsafe partial class TNerveMameGessoGraphJumpWander : global::SunNet.Engi
     public static global::SunNet.Engine.TNerveMameGessoGraphJumpWander theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveMameGessoGraphJumpWander>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveMameGessoJitabata, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK23TNerveMameGessoJitabata7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN23TNerveMameGessoJitabata8theNerveEv\ts\t774\t\t\t2: TMameGesso.kill, TNerveMameGessoDamage.execute")]
 public unsafe partial class TNerveMameGessoJitabata : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveMameGessoJitabata>
 {
     private static readonly ClassLayout L_ = new("TNerveMameGessoJitabata", "23TNerveMameGessoJitabata", 8, "", "_ZN23TNerveMameGessoJitabata8theNerveEv", "");
@@ -4300,6 +4599,7 @@ public unsafe partial class TNerveMameGessoJitabata : global::SunNet.Engine.TNer
     public static global::SunNet.Engine.TNerveMameGessoJitabata theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveMameGessoJitabata>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveMameGessoObject, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK21TNerveMameGessoObject7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN21TNerveMameGessoObject8theNerveEv\ts\t775\t\t\t6: TMameGesso.attackToMario, TMameGesso.calcRootMatrix, TMameGesso.moveObject")]
 public unsafe partial class TNerveMameGessoObject : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveMameGessoObject>
 {
     private static readonly ClassLayout L_ = new("TNerveMameGessoObject", "21TNerveMameGessoObject", 8, "", "_ZN21TNerveMameGessoObject8theNerveEv", "");
@@ -4314,6 +4614,7 @@ public unsafe partial class TNerveMameGessoObject : global::SunNet.Engine.TNerve
     public static global::SunNet.Engine.TNerveMameGessoObject theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveMameGessoObject>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveMameGessoPickUp, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK21TNerveMameGessoPickUp7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN21TNerveMameGessoPickUp8theNerveEv\ts\t776\t\t\t1: TMameGesso.behaveToTaken")]
 public unsafe partial class TNerveMameGessoPickUp : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveMameGessoPickUp>
 {
     private static readonly ClassLayout L_ = new("TNerveMameGessoPickUp", "21TNerveMameGessoPickUp", 8, "", "_ZN21TNerveMameGessoPickUp8theNerveEv", "");
@@ -4328,6 +4629,7 @@ public unsafe partial class TNerveMameGessoPickUp : global::SunNet.Engine.TNerve
     public static global::SunNet.Engine.TNerveMameGessoPickUp theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveMameGessoPickUp>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveMameGessoThrown, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK21TNerveMameGessoThrown7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN21TNerveMameGessoThrown8theNerveEv\ts\t777\t\t\t2: TMameGesso.behaveToRelease, TMameGesso.getGravityY")]
 public unsafe partial class TNerveMameGessoThrown : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveMameGessoThrown>
 {
     private static readonly ClassLayout L_ = new("TNerveMameGessoThrown", "21TNerveMameGessoThrown", 8, "", "_ZN21TNerveMameGessoThrown8theNerveEv", "");
@@ -4342,6 +4644,7 @@ public unsafe partial class TNerveMameGessoThrown : global::SunNet.Engine.TNerve
     public static global::SunNet.Engine.TNerveMameGessoThrown theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveMameGessoThrown>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveMameGessoTrample, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveMameGessoTrample7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN22TNerveMameGessoTrample8theNerveEv\ts\t778\t\t\t1: TMameGesso.kill")]
 public unsafe partial class TNerveMameGessoTrample : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveMameGessoTrample>
 {
     private static readonly ClassLayout L_ = new("TNerveMameGessoTrample", "22TNerveMameGessoTrample", 8, "", "_ZN22TNerveMameGessoTrample8theNerveEv", "");
@@ -4356,6 +4659,7 @@ public unsafe partial class TNerveMameGessoTrample : global::SunNet.Engine.TNerv
     public static global::SunNet.Engine.TNerveMameGessoTrample theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveMameGessoTrample>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveMameGessoWait, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveMameGessoWait7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveMameGessoWait8theNerveEv\ts\t779\t\t\t5: TMameGesso.behaveToWater, TMameGesso.kill, TNerveMameGessoGraphJumpWander.execute")]
 public unsafe partial class TNerveMameGessoWait : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveMameGessoWait>
 {
     private static readonly ClassLayout L_ = new("TNerveMameGessoWait", "19TNerveMameGessoWait", 8, "", "_ZN19TNerveMameGessoWait8theNerveEv", "");
@@ -4370,6 +4674,7 @@ public unsafe partial class TNerveMameGessoWait : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveMameGessoWait theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveMameGessoWait>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveMantaAppearDemo, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK21TNerveMantaAppearDemo7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN21TNerveMantaAppearDemo8theNerveEv\ts\t780\t\t\t1: TBossManta.initNthGeneration")]
 public unsafe partial class TNerveMantaAppearDemo : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveMantaAppearDemo>
 {
     private static readonly ClassLayout L_ = new("TNerveMantaAppearDemo", "21TNerveMantaAppearDemo", 8, "", "_ZN21TNerveMantaAppearDemo8theNerveEv", "");
@@ -4384,6 +4689,7 @@ public unsafe partial class TNerveMantaAppearDemo : global::SunNet.Engine.TNerve
     public static global::SunNet.Engine.TNerveMantaAppearDemo theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveMantaAppearDemo>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveMantaDeath, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK16TNerveMantaDeath7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN16TNerveMantaDeath8theNerveEv\ts\t781\t\t\t1: TBossManta.collidedWithWater")]
 public unsafe partial class TNerveMantaDeath : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveMantaDeath>
 {
     private static readonly ClassLayout L_ = new("TNerveMantaDeath", "16TNerveMantaDeath", 8, "", "_ZN16TNerveMantaDeath8theNerveEv", "");
@@ -4398,6 +4704,7 @@ public unsafe partial class TNerveMantaDeath : global::SunNet.Engine.TNerveBase_
     public static global::SunNet.Engine.TNerveMantaDeath theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveMantaDeath>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveMantaHitWater, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveMantaHitWater7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveMantaHitWater8theNerveEv\ts\t782\t\t\t2: TBossManta.collidedWithWater, TBossManta.isDamageable")]
 public unsafe partial class TNerveMantaHitWater : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveMantaHitWater>
 {
     private static readonly ClassLayout L_ = new("TNerveMantaHitWater", "19TNerveMantaHitWater", 8, "", "_ZN19TNerveMantaHitWater8theNerveEv", "");
@@ -4412,6 +4719,7 @@ public unsafe partial class TNerveMantaHitWater : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveMantaHitWater theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveMantaHitWater>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveMantaMove, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK15TNerveMantaMove7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN15TNerveMantaMove8theNerveEv\ts\t783\t\t\t3: TBossManta.collidedWithWater, TBossManta.initNthGeneration, TBossManta.isDamageable")]
 public unsafe partial class TNerveMantaMove : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveMantaMove>
 {
     private static readonly ClassLayout L_ = new("TNerveMantaMove", "15TNerveMantaMove", 8, "", "_ZN15TNerveMantaMove8theNerveEv", "");
@@ -4426,6 +4734,7 @@ public unsafe partial class TNerveMantaMove : global::SunNet.Engine.TNerveBase_T
     public static global::SunNet.Engine.TNerveMantaMove theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveMantaMove>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveMantaSpawn, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK16TNerveMantaSpawn7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN16TNerveMantaSpawn8theNerveEv\ts\t784\t\t\t3: TBossManta.collidedWithWater, TBossManta.isSpawnState, TBossMantaManager.TMantaMessageState.update")]
 public unsafe partial class TNerveMantaSpawn : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveMantaSpawn>
 {
     private static readonly ClassLayout L_ = new("TNerveMantaSpawn", "16TNerveMantaSpawn", 8, "", "_ZN16TNerveMantaSpawn8theNerveEv", "");
@@ -4440,6 +4749,7 @@ public unsafe partial class TNerveMantaSpawn : global::SunNet.Engine.TNerveBase_
     public static global::SunNet.Engine.TNerveMantaSpawn theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveMantaSpawn>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveNKFollowMario, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveNKFollowMario7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveNKFollowMario8theNerveEv\ts\t785\t\t\t1: TNameKuri.behaveToFindMario")]
 public unsafe partial class TNerveNKFollowMario : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveNKFollowMario>
 {
     private static readonly ClassLayout L_ = new("TNerveNKFollowMario", "19TNerveNKFollowMario", 8, "", "_ZN19TNerveNKFollowMario8theNerveEv", "");
@@ -4454,6 +4764,7 @@ public unsafe partial class TNerveNKFollowMario : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveNKFollowMario theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveNKFollowMario>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveNPCBlown, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK14TNerveNPCBlown7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN14TNerveNPCBlown8theNerveEv\ts\t786\t\t\t")]
 public unsafe partial class TNerveNPCBlown : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveNPCBlown>
 {
     private static readonly ClassLayout L_ = new("TNerveNPCBlown", "14TNerveNPCBlown", 8, "", "_ZN14TNerveNPCBlown8theNerveEv", "");
@@ -4468,6 +4779,7 @@ public unsafe partial class TNerveNPCBlown : global::SunNet.Engine.TNerveBase_TL
     public static global::SunNet.Engine.TNerveNPCBlown theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveNPCBlown>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveNPCGraphWait, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveNPCGraphWait7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveNPCGraphWait8theNerveEv\ts\t787\t\t\t1: TNerveNPCGraphWander.execute")]
 public unsafe partial class TNerveNPCGraphWait : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveNPCGraphWait>
 {
     private static readonly ClassLayout L_ = new("TNerveNPCGraphWait", "18TNerveNPCGraphWait", 8, "", "_ZN18TNerveNPCGraphWait8theNerveEv", "");
@@ -4482,6 +4794,7 @@ public unsafe partial class TNerveNPCGraphWait : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveNPCGraphWait theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveNPCGraphWait>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveNPCGraphWander, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK20TNerveNPCGraphWander7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN20TNerveNPCGraphWander8theNerveEv\ts\t788\t\t\t2: TNerveNPCGraphWait.execute, TNerveNPCUTurn.execute")]
 public unsafe partial class TNerveNPCGraphWander : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveNPCGraphWander>
 {
     private static readonly ClassLayout L_ = new("TNerveNPCGraphWander", "20TNerveNPCGraphWander", 8, "", "_ZN20TNerveNPCGraphWander8theNerveEv", "");
@@ -4496,6 +4809,7 @@ public unsafe partial class TNerveNPCGraphWander : global::SunNet.Engine.TNerveB
     public static global::SunNet.Engine.TNerveNPCGraphWander theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveNPCGraphWander>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveNPCMad, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK12TNerveNPCMad7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN12TNerveNPCMad8theNerveEv\ts\t789\t\t\t")]
 public unsafe partial class TNerveNPCMad : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveNPCMad>
 {
     private static readonly ClassLayout L_ = new("TNerveNPCMad", "12TNerveNPCMad", 8, "", "_ZN12TNerveNPCMad8theNerveEv", "");
@@ -4510,6 +4824,7 @@ public unsafe partial class TNerveNPCMad : global::SunNet.Engine.TNerveBase_TLiv
     public static global::SunNet.Engine.TNerveNPCMad theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveNPCMad>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveNPCMareStand, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveNPCMareStand7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveNPCMareStand8theNerveEv\ts\t790\t\t\t1: TNerveNPCBlown.execute")]
 public unsafe partial class TNerveNPCMareStand : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveNPCMareStand>
 {
     private static readonly ClassLayout L_ = new("TNerveNPCMareStand", "18TNerveNPCMareStand", 8, "", "_ZN18TNerveNPCMareStand8theNerveEv", "");
@@ -4524,6 +4839,7 @@ public unsafe partial class TNerveNPCMareStand : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveNPCMareStand theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveNPCMareStand>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveNPCRecoverAfter, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK21TNerveNPCRecoverAfter7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN21TNerveNPCRecoverAfter8theNerveEv\ts\t791\t\t\t1: TNerveNPCRecoverFromSink.execute")]
 public unsafe partial class TNerveNPCRecoverAfter : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveNPCRecoverAfter>
 {
     private static readonly ClassLayout L_ = new("TNerveNPCRecoverAfter", "21TNerveNPCRecoverAfter", 8, "", "_ZN21TNerveNPCRecoverAfter8theNerveEv", "");
@@ -4538,6 +4854,7 @@ public unsafe partial class TNerveNPCRecoverAfter : global::SunNet.Engine.TNerve
     public static global::SunNet.Engine.TNerveNPCRecoverAfter theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveNPCRecoverAfter>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveNPCRecoverFromSink, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK24TNerveNPCRecoverFromSink7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN24TNerveNPCRecoverFromSink8theNerveEv\ts\t792\t\t\t")]
 public unsafe partial class TNerveNPCRecoverFromSink : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveNPCRecoverFromSink>
 {
     private static readonly ClassLayout L_ = new("TNerveNPCRecoverFromSink", "24TNerveNPCRecoverFromSink", 8, "", "_ZN24TNerveNPCRecoverFromSink8theNerveEv", "");
@@ -4552,6 +4869,7 @@ public unsafe partial class TNerveNPCRecoverFromSink : global::SunNet.Engine.TNe
     public static global::SunNet.Engine.TNerveNPCRecoverFromSink theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveNPCRecoverFromSink>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveNPCSetPosAfterSinkBottom, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK30TNerveNPCSetPosAfterSinkBottom7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN30TNerveNPCSetPosAfterSinkBottom8theNerveEv\ts\t793\t\t\t")]
 public unsafe partial class TNerveNPCSetPosAfterSinkBottom : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveNPCSetPosAfterSinkBottom>
 {
     private static readonly ClassLayout L_ = new("TNerveNPCSetPosAfterSinkBottom", "30TNerveNPCSetPosAfterSinkBottom", 8, "", "_ZN30TNerveNPCSetPosAfterSinkBottom8theNerveEv", "");
@@ -4566,6 +4884,7 @@ public unsafe partial class TNerveNPCSetPosAfterSinkBottom : global::SunNet.Engi
     public static global::SunNet.Engine.TNerveNPCSetPosAfterSinkBottom theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveNPCSetPosAfterSinkBottom>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveNPCSink, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK13TNerveNPCSink7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN13TNerveNPCSink8theNerveEv\ts\t794\t\t\t")]
 public unsafe partial class TNerveNPCSink : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveNPCSink>
 {
     private static readonly ClassLayout L_ = new("TNerveNPCSink", "13TNerveNPCSink", 8, "", "_ZN13TNerveNPCSink8theNerveEv", "");
@@ -4580,6 +4899,7 @@ public unsafe partial class TNerveNPCSink : global::SunNet.Engine.TNerveBase_TLi
     public static global::SunNet.Engine.TNerveNPCSink theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveNPCSink>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveNPCTalk, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK13TNerveNPCTalk7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN13TNerveNPCTalk8theNerveEv\ts\t795\t\t\t")]
 public unsafe partial class TNerveNPCTalk : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveNPCTalk>
 {
     private static readonly ClassLayout L_ = new("TNerveNPCTalk", "13TNerveNPCTalk", 8, "", "_ZN13TNerveNPCTalk8theNerveEv", "");
@@ -4594,6 +4914,7 @@ public unsafe partial class TNerveNPCTalk : global::SunNet.Engine.TNerveBase_TLi
     public static global::SunNet.Engine.TNerveNPCTalk theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveNPCTalk>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveNPCThrow, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK14TNerveNPCThrow7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN14TNerveNPCThrow8theNerveEv\ts\t796\t\t\t")]
 public unsafe partial class TNerveNPCThrow : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveNPCThrow>
 {
     private static readonly ClassLayout L_ = new("TNerveNPCThrow", "14TNerveNPCThrow", 8, "", "_ZN14TNerveNPCThrow8theNerveEv", "");
@@ -4608,6 +4929,7 @@ public unsafe partial class TNerveNPCThrow : global::SunNet.Engine.TNerveBase_TL
     public static global::SunNet.Engine.TNerveNPCThrow theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveNPCThrow>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveNPCTurnToMario, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK20TNerveNPCTurnToMario7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN20TNerveNPCTurnToMario8theNerveEv\ts\t797\t\t\t1: TNerveNPCWaitMarioApproach.execute")]
 public unsafe partial class TNerveNPCTurnToMario : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveNPCTurnToMario>
 {
     private static readonly ClassLayout L_ = new("TNerveNPCTurnToMario", "20TNerveNPCTurnToMario", 8, "", "_ZN20TNerveNPCTurnToMario8theNerveEv", "");
@@ -4622,6 +4944,7 @@ public unsafe partial class TNerveNPCTurnToMario : global::SunNet.Engine.TNerveB
     public static global::SunNet.Engine.TNerveNPCTurnToMario theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveNPCTurnToMario>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveNPCUTurn, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK14TNerveNPCUTurn7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN14TNerveNPCUTurn8theNerveEv\ts\t798\t\t\t1: TNerveNPCGraphWander.execute")]
 public unsafe partial class TNerveNPCUTurn : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveNPCUTurn>
 {
     private static readonly ClassLayout L_ = new("TNerveNPCUTurn", "14TNerveNPCUTurn", 8, "", "_ZN14TNerveNPCUTurn8theNerveEv", "");
@@ -4636,6 +4959,7 @@ public unsafe partial class TNerveNPCUTurn : global::SunNet.Engine.TNerveBase_TL
     public static global::SunNet.Engine.TNerveNPCUTurn theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveNPCUTurn>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveNPCWaitContinue, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK21TNerveNPCWaitContinue7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN21TNerveNPCWaitContinue8theNerveEv\ts\t799\t\t\t")]
 public unsafe partial class TNerveNPCWaitContinue : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveNPCWaitContinue>
 {
     private static readonly ClassLayout L_ = new("TNerveNPCWaitContinue", "21TNerveNPCWaitContinue", 8, "", "_ZN21TNerveNPCWaitContinue8theNerveEv", "");
@@ -4650,6 +4974,7 @@ public unsafe partial class TNerveNPCWaitContinue : global::SunNet.Engine.TNerve
     public static global::SunNet.Engine.TNerveNPCWaitContinue theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveNPCWaitContinue>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveNPCWaitMarioApproach, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK26TNerveNPCWaitMarioApproach7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN26TNerveNPCWaitMarioApproach8theNerveEv\ts\t800\t\t\t1: TNerveNPCTurnToMario.execute")]
 public unsafe partial class TNerveNPCWaitMarioApproach : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveNPCWaitMarioApproach>
 {
     private static readonly ClassLayout L_ = new("TNerveNPCWaitMarioApproach", "26TNerveNPCWaitMarioApproach", 8, "", "_ZN26TNerveNPCWaitMarioApproach8theNerveEv", "");
@@ -4664,6 +4989,7 @@ public unsafe partial class TNerveNPCWaitMarioApproach : global::SunNet.Engine.T
     public static global::SunNet.Engine.TNerveNPCWaitMarioApproach theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveNPCWaitMarioApproach>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveNPCWet, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK12TNerveNPCWet7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN12TNerveNPCWet8theNerveEv\ts\t801\t\t\t")]
 public unsafe partial class TNerveNPCWet : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveNPCWet>
 {
     private static readonly ClassLayout L_ = new("TNerveNPCWet", "12TNerveNPCWet", 8, "", "_ZN12TNerveNPCWet8theNerveEv", "");
@@ -4678,6 +5004,7 @@ public unsafe partial class TNerveNPCWet : global::SunNet.Engine.TNerveBase_TLiv
     public static global::SunNet.Engine.TNerveNPCWet theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveNPCWet>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveNameKuriDiffuse, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK21TNerveNameKuriDiffuse7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN21TNerveNameKuriDiffuse8theNerveEv\ts\t802\t\t\t")]
 public unsafe partial class TNerveNameKuriDiffuse : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveNameKuriDiffuse>
 {
     private static readonly ClassLayout L_ = new("TNerveNameKuriDiffuse", "21TNerveNameKuriDiffuse", 8, "", "_ZN21TNerveNameKuriDiffuse8theNerveEv", "");
@@ -4692,6 +5019,7 @@ public unsafe partial class TNerveNameKuriDiffuse : global::SunNet.Engine.TNerve
     public static global::SunNet.Engine.TNerveNameKuriDiffuse theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveNameKuriDiffuse>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveNameKuriDrawPollute, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK25TNerveNameKuriDrawPollute7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN25TNerveNameKuriDrawPollute8theNerveEv\ts\t803\t\t\t")]
 public unsafe partial class TNerveNameKuriDrawPollute : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveNameKuriDrawPollute>
 {
     private static readonly ClassLayout L_ = new("TNerveNameKuriDrawPollute", "25TNerveNameKuriDrawPollute", 8, "", "_ZN25TNerveNameKuriDrawPollute8theNerveEv", "");
@@ -4706,6 +5034,7 @@ public unsafe partial class TNerveNameKuriDrawPollute : global::SunNet.Engine.TN
     public static global::SunNet.Engine.TNerveNameKuriDrawPollute theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveNameKuriDrawPollute>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveNameKuriExplosion, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK23TNerveNameKuriExplosion7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN23TNerveNameKuriExplosion8theNerveEv\ts\t804\t\t\t1: TNameKuri.behaveToWater")]
 public unsafe partial class TNerveNameKuriExplosion : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveNameKuriExplosion>
 {
     private static readonly ClassLayout L_ = new("TNerveNameKuriExplosion", "23TNerveNameKuriExplosion", 8, "", "_ZN23TNerveNameKuriExplosion8theNerveEv", "");
@@ -4720,6 +5049,7 @@ public unsafe partial class TNerveNameKuriExplosion : global::SunNet.Engine.TNer
     public static global::SunNet.Engine.TNerveNameKuriExplosion theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveNameKuriExplosion>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveNameKuriJumpAttack, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK24TNerveNameKuriJumpAttack7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN24TNerveNameKuriJumpAttack8theNerveEv\ts\t805\t\t\t7: TNameIndParCallback.execute, TNameKuri.attackToMario, TNameKuri.getGravityY")]
 public unsafe partial class TNerveNameKuriJumpAttack : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveNameKuriJumpAttack>
 {
     private static readonly ClassLayout L_ = new("TNerveNameKuriJumpAttack", "24TNerveNameKuriJumpAttack", 8, "", "_ZN24TNerveNameKuriJumpAttack8theNerveEv", "");
@@ -4734,6 +5064,7 @@ public unsafe partial class TNerveNameKuriJumpAttack : global::SunNet.Engine.TNe
     public static global::SunNet.Engine.TNerveNameKuriJumpAttack theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveNameKuriJumpAttack>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveNameKuriJumpAttackPrepare, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK31TNerveNameKuriJumpAttackPrepare7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN31TNerveNameKuriJumpAttackPrepare8theNerveEv\ts\t806\t\t\t1: TNerveNKFollowMario.execute")]
 public unsafe partial class TNerveNameKuriJumpAttackPrepare : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveNameKuriJumpAttackPrepare>
 {
     private static readonly ClassLayout L_ = new("TNerveNameKuriJumpAttackPrepare", "31TNerveNameKuriJumpAttackPrepare", 8, "", "_ZN31TNerveNameKuriJumpAttackPrepare8theNerveEv", "");
@@ -4748,6 +5079,7 @@ public unsafe partial class TNerveNameKuriJumpAttackPrepare : global::SunNet.Eng
     public static global::SunNet.Engine.TNerveNameKuriJumpAttackPrepare theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveNameKuriJumpAttackPrepare>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveNameKuriLand, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveNameKuriLand7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveNameKuriLand8theNerveEv\ts\t807\t\t\t1: TNameKuri.moveObject")]
 public unsafe partial class TNerveNameKuriLand : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveNameKuriLand>
 {
     private static readonly ClassLayout L_ = new("TNerveNameKuriLand", "18TNerveNameKuriLand", 8, "", "_ZN18TNerveNameKuriLand8theNerveEv", "");
@@ -4762,6 +5094,7 @@ public unsafe partial class TNerveNameKuriLand : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveNameKuriLand theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveNameKuriLand>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveOilBallStay, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK17TNerveOilBallStay7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN17TNerveOilBallStay8theNerveEv\ts\t808\t\t\t3: TBEelTears.receiveMessage, TOilBall.moveObject, TOilBall.reset")]
 public unsafe partial class TNerveOilBallStay : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveOilBallStay>
 {
     private static readonly ClassLayout L_ = new("TNerveOilBallStay", "17TNerveOilBallStay", 8, "", "_ZN17TNerveOilBallStay8theNerveEv", "");
@@ -4776,6 +5109,7 @@ public unsafe partial class TNerveOilBallStay : global::SunNet.Engine.TNerveBase
     public static global::SunNet.Engine.TNerveOilBallStay theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveOilBallStay>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNervePakkunAppear, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNervePakkunAppear7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNervePakkunAppear8theNerveEv\ts\t809\t\t\t2: TNervePakkunGenerate.execute, TNervePakkunHide.execute")]
 public unsafe partial class TNervePakkunAppear : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNervePakkunAppear>
 {
     private static readonly ClassLayout L_ = new("TNervePakkunAppear", "18TNervePakkunAppear", 8, "", "_ZN18TNervePakkunAppear8theNerveEv", "");
@@ -4790,6 +5124,7 @@ public unsafe partial class TNervePakkunAppear : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNervePakkunAppear theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNervePakkunAppear>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNervePakkunFreeze, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNervePakkunFreeze7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNervePakkunFreeze8theNerveEv\ts\t810\t\t\t1: TPakkun.behaveToWater")]
 public unsafe partial class TNervePakkunFreeze : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNervePakkunFreeze>
 {
     private static readonly ClassLayout L_ = new("TNervePakkunFreeze", "18TNervePakkunFreeze", 8, "", "_ZN18TNervePakkunFreeze8theNerveEv", "");
@@ -4804,6 +5139,7 @@ public unsafe partial class TNervePakkunFreeze : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNervePakkunFreeze theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNervePakkunFreeze>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNervePakkunGenerate, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK20TNervePakkunGenerate7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN20TNervePakkunGenerate8theNerveEv\ts\t811\t\t\t1: TPakkun.init")]
 public unsafe partial class TNervePakkunGenerate : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNervePakkunGenerate>
 {
     private static readonly ClassLayout L_ = new("TNervePakkunGenerate", "20TNervePakkunGenerate", 8, "", "_ZN20TNervePakkunGenerate8theNerveEv", "");
@@ -4818,6 +5154,7 @@ public unsafe partial class TNervePakkunGenerate : global::SunNet.Engine.TNerveB
     public static global::SunNet.Engine.TNervePakkunGenerate theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNervePakkunGenerate>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNervePakkunHide, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK16TNervePakkunHide7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN16TNervePakkunHide8theNerveEv\ts\t812\t\t\t1: TNervePakkunStay.execute")]
 public unsafe partial class TNervePakkunHide : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNervePakkunHide>
 {
     private static readonly ClassLayout L_ = new("TNervePakkunHide", "16TNervePakkunHide", 8, "", "_ZN16TNervePakkunHide8theNerveEv", "");
@@ -4832,6 +5169,7 @@ public unsafe partial class TNervePakkunHide : global::SunNet.Engine.TNerveBase_
     public static global::SunNet.Engine.TNervePakkunHide theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNervePakkunHide>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNervePakkunShoot, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK17TNervePakkunShoot7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN17TNervePakkunShoot8theNerveEv\ts\t813\t\t\t1: TNervePakkunStay.execute")]
 public unsafe partial class TNervePakkunShoot : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNervePakkunShoot>
 {
     private static readonly ClassLayout L_ = new("TNervePakkunShoot", "17TNervePakkunShoot", 8, "", "_ZN17TNervePakkunShoot8theNerveEv", "");
@@ -4846,6 +5184,7 @@ public unsafe partial class TNervePakkunShoot : global::SunNet.Engine.TNerveBase
     public static global::SunNet.Engine.TNervePakkunShoot theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNervePakkunShoot>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNervePakkunStay, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK16TNervePakkunStay7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN16TNervePakkunStay8theNerveEv\ts\t814\t\t\t3: TNervePakkunAppear.execute, TNervePakkunStay.execute, TNerveStayPakkunAppear.execute")]
 public unsafe partial class TNervePakkunStay : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNervePakkunStay>
 {
     private static readonly ClassLayout L_ = new("TNervePakkunStay", "16TNervePakkunStay", 8, "", "_ZN16TNervePakkunStay8theNerveEv", "");
@@ -4860,6 +5199,7 @@ public unsafe partial class TNervePakkunStay : global::SunNet.Engine.TNerveBase_
     public static global::SunNet.Engine.TNervePakkunStay theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNervePakkunStay>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNervePeachEscape, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK17TNervePeachEscape7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t")]
 public unsafe partial class TNervePeachEscape : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNervePeachEscape>
 {
     private static readonly ClassLayout L_ = new("TNervePeachEscape", "17TNervePeachEscape", 8, "", "", "");
@@ -4872,6 +5212,7 @@ public unsafe partial class TNervePeachEscape : global::SunNet.Engine.TNerveBase
     public TNervePeachEscape() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>TNervePeachStagger, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNervePeachStagger7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t")]
 public unsafe partial class TNervePeachStagger : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNervePeachStagger>
 {
     private static readonly ClassLayout L_ = new("TNervePeachStagger", "18TNervePeachStagger", 8, "", "", "");
@@ -4884,6 +5225,7 @@ public unsafe partial class TNervePeachStagger : global::SunNet.Engine.TNerveBas
     public TNervePeachStagger() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>TNervePoihanaFreeze, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNervePoihanaFreeze7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNervePoihanaFreeze8theNerveEv\ts\t815\t\t\t6: TNervePoihanaTrapped.execute, TPoiHana.attackToMario, TPoiHana.behaveToWater")]
 public unsafe partial class TNervePoihanaFreeze : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNervePoihanaFreeze>
 {
     private static readonly ClassLayout L_ = new("TNervePoihanaFreeze", "19TNervePoihanaFreeze", 8, "", "_ZN19TNervePoihanaFreeze8theNerveEv", "");
@@ -4898,6 +5240,7 @@ public unsafe partial class TNervePoihanaFreeze : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNervePoihanaFreeze theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNervePoihanaFreeze>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNervePoihanaSleep, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNervePoihanaSleep7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNervePoihanaSleep8theNerveEv\ts\t816\t\t\t4: TPoiHana.attackToMario, TPoiHana.init, TPoiHana.isMoving")]
 public unsafe partial class TNervePoihanaSleep : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNervePoihanaSleep>
 {
     private static readonly ClassLayout L_ = new("TNervePoihanaSleep", "18TNervePoihanaSleep", 8, "", "_ZN18TNervePoihanaSleep8theNerveEv", "");
@@ -4912,6 +5255,7 @@ public unsafe partial class TNervePoihanaSleep : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNervePoihanaSleep theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNervePoihanaSleep>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNervePoihanaThrow, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNervePoihanaThrow7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNervePoihanaThrow8theNerveEv\ts\t817\t\t\t1: TPoiHana.attackToMario")]
 public unsafe partial class TNervePoihanaThrow : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNervePoihanaThrow>
 {
     private static readonly ClassLayout L_ = new("TNervePoihanaThrow", "18TNervePoihanaThrow", 8, "", "_ZN18TNervePoihanaThrow8theNerveEv", "");
@@ -4926,6 +5270,7 @@ public unsafe partial class TNervePoihanaThrow : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNervePoihanaThrow theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNervePoihanaThrow>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNervePoihanaTrapped, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK20TNervePoihanaTrapped7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN20TNervePoihanaTrapped8theNerveEv\ts\t818\t\t\t3: TPoiHana.bind, TPoiHana.getGravityY, TPoiHana.moveObject")]
 public unsafe partial class TNervePoihanaTrapped : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNervePoihanaTrapped>
 {
     private static readonly ClassLayout L_ = new("TNervePoihanaTrapped", "20TNervePoihanaTrapped", 8, "", "_ZN20TNervePoihanaTrapped8theNerveEv", "");
@@ -4940,6 +5285,7 @@ public unsafe partial class TNervePoihanaTrapped : global::SunNet.Engine.TNerveB
     public static global::SunNet.Engine.TNervePoihanaTrapped theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNervePoihanaTrapped>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNervePopoAttack, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK16TNervePopoAttack7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN16TNervePopoAttack8theNerveEv\ts\t819\t\t\t4: TPopo.attackToMario, TPopo.behaveToFindMario, TPopo.getGravityY")]
 public unsafe partial class TNervePopoAttack : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNervePopoAttack>
 {
     private static readonly ClassLayout L_ = new("TNervePopoAttack", "16TNervePopoAttack", 8, "", "_ZN16TNervePopoAttack8theNerveEv", "");
@@ -4954,6 +5300,7 @@ public unsafe partial class TNervePopoAttack : global::SunNet.Engine.TNerveBase_
     public static global::SunNet.Engine.TNervePopoAttack theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNervePopoAttack>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNervePopoExplosion, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNervePopoExplosion7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNervePopoExplosion8theNerveEv\ts\t820\t\t\t8: TNervePopoFly.execute, TPopo.behaveToWater, TPopo.bind")]
 public unsafe partial class TNervePopoExplosion : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNervePopoExplosion>
 {
     private static readonly ClassLayout L_ = new("TNervePopoExplosion", "19TNervePopoExplosion", 8, "", "_ZN19TNervePopoExplosion8theNerveEv", "");
@@ -4968,6 +5315,7 @@ public unsafe partial class TNervePopoExplosion : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNervePopoExplosion theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNervePopoExplosion>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNervePopoFly, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK13TNervePopoFly7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN13TNervePopoFly8theNerveEv\ts\t821\t\t\t9: TNervePopoPossessedNozzle.execute, TPopo.behaveToWater, TPopo.bind")]
 public unsafe partial class TNervePopoFly : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNervePopoFly>
 {
     private static readonly ClassLayout L_ = new("TNervePopoFly", "13TNervePopoFly", 8, "", "_ZN13TNervePopoFly8theNerveEv", "");
@@ -4982,6 +5330,7 @@ public unsafe partial class TNervePopoFly : global::SunNet.Engine.TNerveBase_TLi
     public static global::SunNet.Engine.TNervePopoFly theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNervePopoFly>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNervePopoPossessedNozzle, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK25TNervePopoPossessedNozzle7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN25TNervePopoPossessedNozzle8theNerveEv\ts\t822\t\t\t3: TPopo.attackToMario, TPopo.behaveToWater, TPopo.bind")]
 public unsafe partial class TNervePopoPossessedNozzle : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNervePopoPossessedNozzle>
 {
     private static readonly ClassLayout L_ = new("TNervePopoPossessedNozzle", "25TNervePopoPossessedNozzle", 8, "", "_ZN25TNervePopoPossessedNozzle8theNerveEv", "");
@@ -4996,6 +5345,7 @@ public unsafe partial class TNervePopoPossessedNozzle : global::SunNet.Engine.TN
     public static global::SunNet.Engine.TNervePopoPossessedNozzle theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNervePopoPossessedNozzle>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNervePopoThrown, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK16TNervePopoThrown7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN16TNervePopoThrown8theNerveEv\ts\t823\t\t\t2: TPopo.getGravityY, TPopo.thrownByChorobei")]
 public unsafe partial class TNervePopoThrown : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNervePopoThrown>
 {
     private static readonly ClassLayout L_ = new("TNervePopoThrown", "16TNervePopoThrown", 8, "", "_ZN16TNervePopoThrown8theNerveEv", "");
@@ -5010,6 +5360,7 @@ public unsafe partial class TNervePopoThrown : global::SunNet.Engine.TNerveBase_
     public static global::SunNet.Engine.TNervePopoThrown theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNervePopoThrown>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNervePopoWait, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK14TNervePopoWait7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN14TNervePopoWait8theNerveEv\ts\t824\t\t\t2: TPopo.attackToMario, TPopo.reset")]
 public unsafe partial class TNervePopoWait : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNervePopoWait>
 {
     private static readonly ClassLayout L_ = new("TNervePopoWait", "14TNervePopoWait", 8, "", "_ZN14TNervePopoWait8theNerveEv", "");
@@ -5024,6 +5375,7 @@ public unsafe partial class TNervePopoWait : global::SunNet.Engine.TNerveBase_TL
     public static global::SunNet.Engine.TNervePopoWait theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNervePopoWait>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveRHGraphWander, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveRHGraphWander7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveRHGraphWander8theNerveEv\ts\t825\t\t\t2: TNerveRHGraphWander.execute, TRiccoHook.init")]
 public unsafe partial class TNerveRHGraphWander : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveRHGraphWander>
 {
     private static readonly ClassLayout L_ = new("TNerveRHGraphWander", "19TNerveRHGraphWander", 8, "", "_ZN19TNerveRHGraphWander8theNerveEv", "");
@@ -5038,6 +5390,7 @@ public unsafe partial class TNerveRHGraphWander : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveRHGraphWander theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveRHGraphWander>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveRocketFly, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK15TNerveRocketFly7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN15TNerveRocketFly8theNerveEv\ts\t826\t\t\t6: TNerveRocketPossessedNozzle.execute, TRocket.bind, TRocket.calcRootMatrix")]
 public unsafe partial class TNerveRocketFly : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveRocketFly>
 {
     private static readonly ClassLayout L_ = new("TNerveRocketFly", "15TNerveRocketFly", 8, "", "_ZN15TNerveRocketFly8theNerveEv", "");
@@ -5052,6 +5405,7 @@ public unsafe partial class TNerveRocketFly : global::SunNet.Engine.TNerveBase_T
     public static global::SunNet.Engine.TNerveRocketFly theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveRocketFly>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveRocketPossessedNozzle, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK27TNerveRocketPossessedNozzle7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN27TNerveRocketPossessedNozzle8theNerveEv\ts\t827\t\t\t2: TRocket.attackToMario, TRocket.bind")]
 public unsafe partial class TNerveRocketPossessedNozzle : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveRocketPossessedNozzle>
 {
     private static readonly ClassLayout L_ = new("TNerveRocketPossessedNozzle", "27TNerveRocketPossessedNozzle", 8, "", "_ZN27TNerveRocketPossessedNozzle8theNerveEv", "");
@@ -5066,6 +5420,7 @@ public unsafe partial class TNerveRocketPossessedNozzle : global::SunNet.Engine.
     public static global::SunNet.Engine.TNerveRocketPossessedNozzle theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveRocketPossessedNozzle>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveRocketWait, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK16TNerveRocketWait7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN16TNerveRocketWait8theNerveEv\ts\t828\t\t\t3: TRocket.attackToMario, TRocket.init, TRocket.reset")]
 public unsafe partial class TNerveRocketWait : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveRocketWait>
 {
     private static readonly ClassLayout L_ = new("TNerveRocketWait", "16TNerveRocketWait", 8, "", "_ZN16TNerveRocketWait8theNerveEv", "");
@@ -5080,6 +5435,7 @@ public unsafe partial class TNerveRocketWait : global::SunNet.Engine.TNerveBase_
     public static global::SunNet.Engine.TNerveRocketWait theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveRocketWait>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveSBH_Fall, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK14TNerveSBH_Fall7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN14TNerveSBH_Fall8theNerveEv\ts\t829\t\t\t1: TSleepBossHanachan.startFall")]
 public unsafe partial class TNerveSBH_Fall : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveSBH_Fall>
 {
     private static readonly ClassLayout L_ = new("TNerveSBH_Fall", "14TNerveSBH_Fall", 8, "", "_ZN14TNerveSBH_Fall8theNerveEv", "");
@@ -5094,6 +5450,7 @@ public unsafe partial class TNerveSBH_Fall : global::SunNet.Engine.TNerveBase_TL
     public static global::SunNet.Engine.TNerveSBH_Fall theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveSBH_Fall>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveSBH_SleepContinue, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK23TNerveSBH_SleepContinue7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN23TNerveSBH_SleepContinue8theNerveEv\ts\t830\t\t\t2: TNerveSBH_Fall.execute, TSleepBossHanachan.init")]
 public unsafe partial class TNerveSBH_SleepContinue : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveSBH_SleepContinue>
 {
     private static readonly ClassLayout L_ = new("TNerveSBH_SleepContinue", "23TNerveSBH_SleepContinue", 8, "", "_ZN23TNerveSBH_SleepContinue8theNerveEv", "");
@@ -5108,6 +5465,7 @@ public unsafe partial class TNerveSBH_SleepContinue : global::SunNet.Engine.TNer
     public static global::SunNet.Engine.TNerveSBH_SleepContinue theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveSBH_SleepContinue>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveSamboHeadAppear, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK21TNerveSamboHeadAppear7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN21TNerveSamboHeadAppear8theNerveEv\ts\t831\t\t\t2: TNerveSamboHeadHide.execute, TSamboHead.behaveToWater")]
 public unsafe partial class TNerveSamboHeadAppear : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveSamboHeadAppear>
 {
     private static readonly ClassLayout L_ = new("TNerveSamboHeadAppear", "21TNerveSamboHeadAppear", 8, "", "_ZN21TNerveSamboHeadAppear8theNerveEv", "");
@@ -5122,6 +5480,7 @@ public unsafe partial class TNerveSamboHeadAppear : global::SunNet.Engine.TNerve
     public static global::SunNet.Engine.TNerveSamboHeadAppear theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveSamboHeadAppear>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveSamboHeadAttack, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK21TNerveSamboHeadAttack7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN21TNerveSamboHeadAttack8theNerveEv\ts\t832\t\t\t5: TNerveSamboHeadAppear.execute, TNerveSamboHeadHitWater.execute, TSamboHead.attackToMario")]
 public unsafe partial class TNerveSamboHeadAttack : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveSamboHeadAttack>
 {
     private static readonly ClassLayout L_ = new("TNerveSamboHeadAttack", "21TNerveSamboHeadAttack", 8, "", "_ZN21TNerveSamboHeadAttack8theNerveEv", "");
@@ -5136,6 +5495,7 @@ public unsafe partial class TNerveSamboHeadAttack : global::SunNet.Engine.TNerve
     public static global::SunNet.Engine.TNerveSamboHeadAttack theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveSamboHeadAttack>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveSamboHeadHide, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveSamboHeadHide7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveSamboHeadHide8theNerveEv\ts\t833\t\t\t2: TSamboHead.behaveToWater, TSamboHead.init")]
 public unsafe partial class TNerveSamboHeadHide : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveSamboHeadHide>
 {
     private static readonly ClassLayout L_ = new("TNerveSamboHeadHide", "19TNerveSamboHeadHide", 8, "", "_ZN19TNerveSamboHeadHide8theNerveEv", "");
@@ -5150,6 +5510,7 @@ public unsafe partial class TNerveSamboHeadHide : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveSamboHeadHide theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveSamboHeadHide>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveSamboHeadHitWall, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveSamboHeadHitWall7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN22TNerveSamboHeadHitWall8theNerveEv\ts\t834\t\t\t2: TNerveSamboHeadHitWater.execute, TSamboHead.behaveToWater")]
 public unsafe partial class TNerveSamboHeadHitWall : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveSamboHeadHitWall>
 {
     private static readonly ClassLayout L_ = new("TNerveSamboHeadHitWall", "22TNerveSamboHeadHitWall", 8, "", "_ZN22TNerveSamboHeadHitWall8theNerveEv", "");
@@ -5164,6 +5525,7 @@ public unsafe partial class TNerveSamboHeadHitWall : global::SunNet.Engine.TNerv
     public static global::SunNet.Engine.TNerveSamboHeadHitWall theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveSamboHeadHitWall>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveSamboHeadHitWater, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK23TNerveSamboHeadHitWater7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN23TNerveSamboHeadHitWater8theNerveEv\ts\t835\t\t\t3: TSamboHead.behaveToWater, TSamboHead.getGravityY, TSamboHead.isUseCallBack")]
 public unsafe partial class TNerveSamboHeadHitWater : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveSamboHeadHitWater>
 {
     private static readonly ClassLayout L_ = new("TNerveSamboHeadHitWater", "23TNerveSamboHeadHitWater", 8, "", "_ZN23TNerveSamboHeadHitWater8theNerveEv", "");
@@ -5178,6 +5540,7 @@ public unsafe partial class TNerveSamboHeadHitWater : global::SunNet.Engine.TNer
     public static global::SunNet.Engine.TNerveSamboHeadHitWater theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveSamboHeadHitWater>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveSamboHeadRecoverWater, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK27TNerveSamboHeadRecoverWater7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN27TNerveSamboHeadRecoverWater8theNerveEv\ts\t836\t\t\t2: TNerveSamboHeadHitWater.execute, TSamboHead.isUseCallBack")]
 public unsafe partial class TNerveSamboHeadRecoverWater : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveSamboHeadRecoverWater>
 {
     private static readonly ClassLayout L_ = new("TNerveSamboHeadRecoverWater", "27TNerveSamboHeadRecoverWater", 8, "", "_ZN27TNerveSamboHeadRecoverWater8theNerveEv", "");
@@ -5192,6 +5555,7 @@ public unsafe partial class TNerveSamboHeadRecoverWater : global::SunNet.Engine.
     public static global::SunNet.Engine.TNerveSamboHeadRecoverWater theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveSamboHeadRecoverWater>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveSealDie, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK13TNerveSealDie7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN13TNerveSealDie8theNerveEv\ts\t837\t\t\t1: TSeal.receiveMessage")]
 public unsafe partial class TNerveSealDie : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveSealDie>
 {
     private static readonly ClassLayout L_ = new("TNerveSealDie", "13TNerveSealDie", 8, "", "_ZN13TNerveSealDie8theNerveEv", "");
@@ -5206,6 +5570,7 @@ public unsafe partial class TNerveSealDie : global::SunNet.Engine.TNerveBase_TLi
     public static global::SunNet.Engine.TNerveSealDie theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveSealDie>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveSealSleep, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK15TNerveSealSleep7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN15TNerveSealSleep8theNerveEv\ts\t838\t\t\t3: TNerveSealDie.execute, TNerveSealWait.execute, TSeal.init")]
 public unsafe partial class TNerveSealSleep : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveSealSleep>
 {
     private static readonly ClassLayout L_ = new("TNerveSealSleep", "15TNerveSealSleep", 8, "", "_ZN15TNerveSealSleep8theNerveEv", "");
@@ -5220,6 +5585,7 @@ public unsafe partial class TNerveSealSleep : global::SunNet.Engine.TNerveBase_T
     public static global::SunNet.Engine.TNerveSealSleep theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveSealSleep>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveSealWait, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK14TNerveSealWait7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN14TNerveSealWait8theNerveEv\ts\t839\t\t\t1: TNerveSealSleep.execute")]
 public unsafe partial class TNerveSealWait : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveSealWait>
 {
     private static readonly ClassLayout L_ = new("TNerveSealWait", "14TNerveSealWait", 8, "", "_ZN14TNerveSealWait8theNerveEv", "");
@@ -5234,6 +5600,7 @@ public unsafe partial class TNerveSealWait : global::SunNet.Engine.TNerveBase_TL
     public static global::SunNet.Engine.TNerveSealWait theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveSealWait>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveSmallEnemyChange, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveSmallEnemyChange7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN22TNerveSmallEnemyChange8theNerveEv\ts\t840\t\t\t1: TSmallEnemy.changeByJuice")]
 public unsafe partial class TNerveSmallEnemyChange : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveSmallEnemyChange>
 {
     private static readonly ClassLayout L_ = new("TNerveSmallEnemyChange", "22TNerveSmallEnemyChange", 8, "", "_ZN22TNerveSmallEnemyChange8theNerveEv", "");
@@ -5248,6 +5615,7 @@ public unsafe partial class TNerveSmallEnemyChange : global::SunNet.Engine.TNerv
     public static global::SunNet.Engine.TNerveSmallEnemyChange theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveSmallEnemyChange>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveSmallEnemyDie, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveSmallEnemyDie7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveSmallEnemyDie8theNerveEv\ts\t841\t\t\t4: TNerveSmallEnemyDie.execute, TSmallEnemy.behaveToWater, TSmallEnemy.forceKill")]
 public unsafe partial class TNerveSmallEnemyDie : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveSmallEnemyDie>
 {
     private static readonly ClassLayout L_ = new("TNerveSmallEnemyDie", "19TNerveSmallEnemyDie", 8, "", "_ZN19TNerveSmallEnemyDie8theNerveEv", "");
@@ -5262,6 +5630,7 @@ public unsafe partial class TNerveSmallEnemyDie : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveSmallEnemyDie theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveSmallEnemyDie>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveSmallEnemyFreeze, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveSmallEnemyFreeze7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN22TNerveSmallEnemyFreeze8theNerveEv\ts\t842\t\t\t1: TSmallEnemy.behaveToWater")]
 public unsafe partial class TNerveSmallEnemyFreeze : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveSmallEnemyFreeze>
 {
     private static readonly ClassLayout L_ = new("TNerveSmallEnemyFreeze", "22TNerveSmallEnemyFreeze", 8, "", "_ZN22TNerveSmallEnemyFreeze8theNerveEv", "");
@@ -5276,6 +5645,7 @@ public unsafe partial class TNerveSmallEnemyFreeze : global::SunNet.Engine.TNerv
     public static global::SunNet.Engine.TNerveSmallEnemyFreeze theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveSmallEnemyFreeze>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveSmallEnemyHitWaterJump, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK28TNerveSmallEnemyHitWaterJump7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN28TNerveSmallEnemyHitWaterJump8theNerveEv\ts\t843\t\t\t")]
 public unsafe partial class TNerveSmallEnemyHitWaterJump : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveSmallEnemyHitWaterJump>
 {
     private static readonly ClassLayout L_ = new("TNerveSmallEnemyHitWaterJump", "28TNerveSmallEnemyHitWaterJump", 8, "", "_ZN28TNerveSmallEnemyHitWaterJump8theNerveEv", "");
@@ -5290,6 +5660,7 @@ public unsafe partial class TNerveSmallEnemyHitWaterJump : global::SunNet.Engine
     public static global::SunNet.Engine.TNerveSmallEnemyHitWaterJump theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveSmallEnemyHitWaterJump>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveSmallEnemyJump, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK20TNerveSmallEnemyJump7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN20TNerveSmallEnemyJump8theNerveEv\ts\t844\t\t\t")]
 public unsafe partial class TNerveSmallEnemyJump : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveSmallEnemyJump>
 {
     private static readonly ClassLayout L_ = new("TNerveSmallEnemyJump", "20TNerveSmallEnemyJump", 8, "", "_ZN20TNerveSmallEnemyJump8theNerveEv", "");
@@ -5304,6 +5675,7 @@ public unsafe partial class TNerveSmallEnemyJump : global::SunNet.Engine.TNerveB
     public static global::SunNet.Engine.TNerveSmallEnemyJump theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveSmallEnemyJump>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveSmallEnemyWait, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK20TNerveSmallEnemyWait7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN20TNerveSmallEnemyWait8theNerveEv\ts\t845\t\t\t")]
 public unsafe partial class TNerveSmallEnemyWait : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveSmallEnemyWait>
 {
     private static readonly ClassLayout L_ = new("TNerveSmallEnemyWait", "20TNerveSmallEnemyWait", 8, "", "_ZN20TNerveSmallEnemyWait8theNerveEv", "");
@@ -5318,6 +5690,7 @@ public unsafe partial class TNerveSmallEnemyWait : global::SunNet.Engine.TNerveB
     public static global::SunNet.Engine.TNerveSmallEnemyWait theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveSmallEnemyWait>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveStayPakkunAppear, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveStayPakkunAppear7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN22TNerveStayPakkunAppear8theNerveEv\ts\t846\t\t\t3: TNerveStayPakkunHide.execute, TPakkun.behaveToWater, TStayPakkun.isHitValid")]
 public unsafe partial class TNerveStayPakkunAppear : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveStayPakkunAppear>
 {
     private static readonly ClassLayout L_ = new("TNerveStayPakkunAppear", "22TNerveStayPakkunAppear", 8, "", "_ZN22TNerveStayPakkunAppear8theNerveEv", "");
@@ -5332,6 +5705,7 @@ public unsafe partial class TNerveStayPakkunAppear : global::SunNet.Engine.TNerv
     public static global::SunNet.Engine.TNerveStayPakkunAppear theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveStayPakkunAppear>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveStayPakkunHide, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK20TNerveStayPakkunHide7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN20TNerveStayPakkunHide8theNerveEv\ts\t847\t\t\t4: TNervePakkunStay.execute, TPakkun.behaveToWater, TStayPakkun.init")]
 public unsafe partial class TNerveStayPakkunHide : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveStayPakkunHide>
 {
     private static readonly ClassLayout L_ = new("TNerveStayPakkunHide", "20TNerveStayPakkunHide", 8, "", "_ZN20TNerveStayPakkunHide8theNerveEv", "");
@@ -5346,6 +5720,7 @@ public unsafe partial class TNerveStayPakkunHide : global::SunNet.Engine.TNerveB
     public static global::SunNet.Engine.TNerveStayPakkunHide theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveStayPakkunHide>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTabePukuAttack, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK20TNerveTabePukuAttack7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN20TNerveTabePukuAttack8theNerveEv\ts\t848\t\t\t4: TNerveTabePukuFound.execute, TTabePuku.doKeepDistance, TTabePuku.emitEffects")]
 public unsafe partial class TNerveTabePukuAttack : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTabePukuAttack>
 {
     private static readonly ClassLayout L_ = new("TNerveTabePukuAttack", "20TNerveTabePukuAttack", 8, "", "_ZN20TNerveTabePukuAttack8theNerveEv", "");
@@ -5360,6 +5735,7 @@ public unsafe partial class TNerveTabePukuAttack : global::SunNet.Engine.TNerveB
     public static global::SunNet.Engine.TNerveTabePukuAttack theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTabePukuAttack>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTabePukuBite, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveTabePukuBite7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveTabePukuBite8theNerveEv\ts\t849\t\t\t2: TTabePuku.attackToMario, TTabePuku.isBiting")]
 public unsafe partial class TNerveTabePukuBite : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTabePukuBite>
 {
     private static readonly ClassLayout L_ = new("TNerveTabePukuBite", "18TNerveTabePukuBite", 8, "", "_ZN18TNerveTabePukuBite8theNerveEv", "");
@@ -5374,6 +5750,7 @@ public unsafe partial class TNerveTabePukuBite : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveTabePukuBite theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTabePukuBite>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTabePukuDive, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveTabePukuDive7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveTabePukuDive8theNerveEv\ts\t850\t\t\t2: TNerveTabePukuBite.execute, TTabePuku.isBiting")]
 public unsafe partial class TNerveTabePukuDive : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTabePukuDive>
 {
     private static readonly ClassLayout L_ = new("TNerveTabePukuDive", "18TNerveTabePukuDive", 8, "", "_ZN18TNerveTabePukuDive8theNerveEv", "");
@@ -5388,6 +5765,7 @@ public unsafe partial class TNerveTabePukuDive : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveTabePukuDive theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTabePukuDive>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTabePukuDrag, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveTabePukuDrag7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveTabePukuDrag8theNerveEv\ts\t851\t\t\t2: TNerveTabePukuDive.execute, TTabePuku.isBiting")]
 public unsafe partial class TNerveTabePukuDrag : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTabePukuDrag>
 {
     private static readonly ClassLayout L_ = new("TNerveTabePukuDrag", "18TNerveTabePukuDrag", 8, "", "_ZN18TNerveTabePukuDrag8theNerveEv", "");
@@ -5402,6 +5780,7 @@ public unsafe partial class TNerveTabePukuDrag : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveTabePukuDrag theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTabePukuDrag>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTabePukuFound, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveTabePukuFound7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveTabePukuFound8theNerveEv\ts\t852\t\t\t1: TNerveTabePukuGraphWander.execute")]
 public unsafe partial class TNerveTabePukuFound : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTabePukuFound>
 {
     private static readonly ClassLayout L_ = new("TNerveTabePukuFound", "19TNerveTabePukuFound", 8, "", "_ZN19TNerveTabePukuFound8theNerveEv", "");
@@ -5416,6 +5795,7 @@ public unsafe partial class TNerveTabePukuFound : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveTabePukuFound theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTabePukuFound>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTabePukuGraphWander, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK25TNerveTabePukuGraphWander7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN25TNerveTabePukuGraphWander8theNerveEv\ts\t853\t\t\t3: TNerveTabePukuRecoverGraph.execute, TTabePuku.init, TTabePuku.isGraphWander")]
 public unsafe partial class TNerveTabePukuGraphWander : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTabePukuGraphWander>
 {
     private static readonly ClassLayout L_ = new("TNerveTabePukuGraphWander", "25TNerveTabePukuGraphWander", 8, "", "_ZN25TNerveTabePukuGraphWander8theNerveEv", "");
@@ -5430,6 +5810,7 @@ public unsafe partial class TNerveTabePukuGraphWander : global::SunNet.Engine.TN
     public static global::SunNet.Engine.TNerveTabePukuGraphWander theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTabePukuGraphWander>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTabePukuRecoverGraph, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK26TNerveTabePukuRecoverGraph7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN26TNerveTabePukuRecoverGraph8theNerveEv\ts\t854\t\t\t3: TNerveTabePukuAttack.execute, TNerveTabePukuDrag.execute, TTabePuku.isGraphWander")]
 public unsafe partial class TNerveTabePukuRecoverGraph : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTabePukuRecoverGraph>
 {
     private static readonly ClassLayout L_ = new("TNerveTabePukuRecoverGraph", "26TNerveTabePukuRecoverGraph", 8, "", "_ZN26TNerveTabePukuRecoverGraph8theNerveEv", "");
@@ -5444,6 +5825,7 @@ public unsafe partial class TNerveTabePukuRecoverGraph : global::SunNet.Engine.T
     public static global::SunNet.Engine.TNerveTabePukuRecoverGraph theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTabePukuRecoverGraph>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTamaNokoAttack, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK20TNerveTamaNokoAttack7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN20TNerveTamaNokoAttack8theNerveEv\ts\t855\t\t\t3: TTamaNoko.behaveToFindMario, TTamaNoko.behaveToWater, TTamaNoko.getGravityY")]
 public unsafe partial class TNerveTamaNokoAttack : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTamaNokoAttack>
 {
     private static readonly ClassLayout L_ = new("TNerveTamaNokoAttack", "20TNerveTamaNokoAttack", 8, "", "_ZN20TNerveTamaNokoAttack8theNerveEv", "");
@@ -5458,6 +5840,7 @@ public unsafe partial class TNerveTamaNokoAttack : global::SunNet.Engine.TNerveB
     public static global::SunNet.Engine.TNerveTamaNokoAttack theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTamaNokoAttack>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTamaNokoDown, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveTamaNokoDown7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveTamaNokoDown8theNerveEv\ts\t856\t\t\t2: TNerveTamaNokoAttack.execute, TTamaNoko.isCollidMove")]
 public unsafe partial class TNerveTamaNokoDown : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTamaNokoDown>
 {
     private static readonly ClassLayout L_ = new("TNerveTamaNokoDown", "18TNerveTamaNokoDown", 8, "", "_ZN18TNerveTamaNokoDown8theNerveEv", "");
@@ -5472,6 +5855,7 @@ public unsafe partial class TNerveTamaNokoDown : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveTamaNokoDown theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTamaNokoDown>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTamaNokoHitWater, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveTamaNokoHitWater7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN22TNerveTamaNokoHitWater8theNerveEv\ts\t857\t\t\t2: TTamaNoko.behaveToWater, TTamaNoko.walkBehavior")]
 public unsafe partial class TNerveTamaNokoHitWater : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTamaNokoHitWater>
 {
     private static readonly ClassLayout L_ = new("TNerveTamaNokoHitWater", "22TNerveTamaNokoHitWater", 8, "", "_ZN22TNerveTamaNokoHitWater8theNerveEv", "");
@@ -5486,6 +5870,7 @@ public unsafe partial class TNerveTamaNokoHitWater : global::SunNet.Engine.TNerv
     public static global::SunNet.Engine.TNerveTamaNokoHitWater theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTamaNokoHitWater>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTamaNokoPickUp, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK20TNerveTamaNokoPickUp7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN20TNerveTamaNokoPickUp8theNerveEv\ts\t858\t\t\t1: TTamaNoko.behaveToTaken")]
 public unsafe partial class TNerveTamaNokoPickUp : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTamaNokoPickUp>
 {
     private static readonly ClassLayout L_ = new("TNerveTamaNokoPickUp", "20TNerveTamaNokoPickUp", 8, "", "_ZN20TNerveTamaNokoPickUp8theNerveEv", "");
@@ -5500,6 +5885,7 @@ public unsafe partial class TNerveTamaNokoPickUp : global::SunNet.Engine.TNerveB
     public static global::SunNet.Engine.TNerveTamaNokoPickUp theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTamaNokoPickUp>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTamaNokoSink, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveTamaNokoSink7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveTamaNokoSink8theNerveEv\ts\t859\t\t\t1: TNerveTamaNokoDown.execute")]
 public unsafe partial class TNerveTamaNokoSink : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTamaNokoSink>
 {
     private static readonly ClassLayout L_ = new("TNerveTamaNokoSink", "18TNerveTamaNokoSink", 8, "", "_ZN18TNerveTamaNokoSink8theNerveEv", "");
@@ -5514,6 +5900,7 @@ public unsafe partial class TNerveTamaNokoSink : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveTamaNokoSink theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTamaNokoSink>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTamaNokoSleep, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveTamaNokoSleep7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveTamaNokoSleep8theNerveEv\ts\t860\t\t\t7: TNerveTamaNokoHitWater.execute, TTamaNoko.attackToMario, TTamaNoko.behaveToWater")]
 public unsafe partial class TNerveTamaNokoSleep : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTamaNokoSleep>
 {
     private static readonly ClassLayout L_ = new("TNerveTamaNokoSleep", "19TNerveTamaNokoSleep", 8, "", "_ZN19TNerveTamaNokoSleep8theNerveEv", "");
@@ -5528,6 +5915,7 @@ public unsafe partial class TNerveTamaNokoSleep : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveTamaNokoSleep theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTamaNokoSleep>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTamaNokoThrown, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK20TNerveTamaNokoThrown7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN20TNerveTamaNokoThrown8theNerveEv\ts\t861\t\t\t2: TTamaNoko.behaveToRelease, TTamaNoko.getGravityY")]
 public unsafe partial class TNerveTamaNokoThrown : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTamaNokoThrown>
 {
     private static readonly ClassLayout L_ = new("TNerveTamaNokoThrown", "20TNerveTamaNokoThrown", 8, "", "_ZN20TNerveTamaNokoThrown8theNerveEv", "");
@@ -5542,6 +5930,7 @@ public unsafe partial class TNerveTamaNokoThrown : global::SunNet.Engine.TNerveB
     public static global::SunNet.Engine.TNerveTamaNokoThrown theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTamaNokoThrown>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTamaNokoWait, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveTamaNokoWait7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveTamaNokoWait8theNerveEv\ts\t862\t\t\t4: TNerveTamaNokoAttack.execute, TNerveTamaNokoDown.execute, TNerveTamaNokoHitWater.execute")]
 public unsafe partial class TNerveTamaNokoWait : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTamaNokoWait>
 {
     private static readonly ClassLayout L_ = new("TNerveTamaNokoWait", "18TNerveTamaNokoWait", 8, "", "_ZN18TNerveTamaNokoWait8theNerveEv", "");
@@ -5556,6 +5945,7 @@ public unsafe partial class TNerveTamaNokoWait : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveTamaNokoWait theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTamaNokoWait>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTelesaAttackMario, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK23TNerveTelesaAttackMario7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN23TNerveTelesaAttackMario8theNerveEv\ts\t863\t\t\t5: TTelesa.initAttacker, TTelesa.initItemAttacker, TTelesa.reset")]
 public unsafe partial class TNerveTelesaAttackMario : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTelesaAttackMario>
 {
     private static readonly ClassLayout L_ = new("TNerveTelesaAttackMario", "23TNerveTelesaAttackMario", 8, "", "_ZN23TNerveTelesaAttackMario8theNerveEv", "");
@@ -5570,6 +5960,7 @@ public unsafe partial class TNerveTelesaAttackMario : global::SunNet.Engine.TNer
     public static global::SunNet.Engine.TNerveTelesaAttackMario theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTelesaAttackMario>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTelesaDie, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK15TNerveTelesaDie7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN15TNerveTelesaDie8theNerveEv\ts\t864\t\t\t6: TNerveTelesaDie.execute, TTelesa.bind, TTelesa.calcRootMatrix")]
 public unsafe partial class TNerveTelesaDie : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTelesaDie>
 {
     private static readonly ClassLayout L_ = new("TNerveTelesaDie", "15TNerveTelesaDie", 8, "", "_ZN15TNerveTelesaDie8theNerveEv", "");
@@ -5584,6 +5975,7 @@ public unsafe partial class TNerveTelesaDie : global::SunNet.Engine.TNerveBase_T
     public static global::SunNet.Engine.TNerveTelesaDie theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTelesaDie>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTelesaFreeze, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveTelesaFreeze7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveTelesaFreeze8theNerveEv\ts\t865\t\t\t3: TTelesa.behaveToWater, TTelesa.changeByJuice, TTelesa.changeTevKColor")]
 public unsafe partial class TNerveTelesaFreeze : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTelesaFreeze>
 {
     private static readonly ClassLayout L_ = new("TNerveTelesaFreeze", "18TNerveTelesaFreeze", 8, "", "_ZN18TNerveTelesaFreeze8theNerveEv", "");
@@ -5598,6 +5990,7 @@ public unsafe partial class TNerveTelesaFreeze : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveTelesaFreeze theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTelesaFreeze>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTelesaImitate, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveTelesaImitate7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveTelesaImitate8theNerveEv\ts\t866\t\t\t3: TMarioModokiTelesa.init, TTelesa.behaveToWater, TTelesa.reset")]
 public unsafe partial class TNerveTelesaImitate : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTelesaImitate>
 {
     private static readonly ClassLayout L_ = new("TNerveTelesaImitate", "19TNerveTelesaImitate", 8, "", "_ZN19TNerveTelesaImitate8theNerveEv", "");
@@ -5612,6 +6005,7 @@ public unsafe partial class TNerveTelesaImitate : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveTelesaImitate theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTelesaImitate>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTelesaTrample, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveTelesaTrample7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveTelesaTrample8theNerveEv\ts\t867\t\t\t1: TBoxTelesa.isHitValid")]
 public unsafe partial class TNerveTelesaTrample : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTelesaTrample>
 {
     private static readonly ClassLayout L_ = new("TNerveTelesaTrample", "19TNerveTelesaTrample", 8, "", "_ZN19TNerveTelesaTrample8theNerveEv", "");
@@ -5626,6 +6020,7 @@ public unsafe partial class TNerveTelesaTrample : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveTelesaTrample theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTelesaTrample>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTinKoopaBreak, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveTinKoopaBreak7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveTinKoopaBreak8theNerveEv\ts\t868\t\t\t2: TTinKoopa.emitTinKoopaEffects, TTinKoopa.hitParts")]
 public unsafe partial class TNerveTinKoopaBreak : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTinKoopaBreak>
 {
     private static readonly ClassLayout L_ = new("TNerveTinKoopaBreak", "19TNerveTinKoopaBreak", 8, "", "_ZN19TNerveTinKoopaBreak8theNerveEv", "");
@@ -5640,6 +6035,7 @@ public unsafe partial class TNerveTinKoopaBreak : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveTinKoopaBreak theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTinKoopaBreak>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTinKoopaDamage, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK20TNerveTinKoopaDamage7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN20TNerveTinKoopaDamage8theNerveEv\ts\t869\t\t\t2: TTinKoopa.emitTinKoopaEffects, TTinKoopa.hitParts")]
 public unsafe partial class TNerveTinKoopaDamage : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTinKoopaDamage>
 {
     private static readonly ClassLayout L_ = new("TNerveTinKoopaDamage", "20TNerveTinKoopaDamage", 8, "", "_ZN20TNerveTinKoopaDamage8theNerveEv", "");
@@ -5654,6 +6050,7 @@ public unsafe partial class TNerveTinKoopaDamage : global::SunNet.Engine.TNerveB
     public static global::SunNet.Engine.TNerveTinKoopaDamage theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTinKoopaDamage>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTinKoopaWait, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveTinKoopaWait7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveTinKoopaWait8theNerveEv\ts\t870\t\t\t7: TTinKoopa.checkKillerLaunch, TTinKoopa.checkTinKoopaFirstFlameMessage, TTinKoopa.checkTinKoopaFirstRocketMessage")]
 public unsafe partial class TNerveTinKoopaWait : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTinKoopaWait>
 {
     private static readonly ClassLayout L_ = new("TNerveTinKoopaWait", "18TNerveTinKoopaWait", 8, "", "_ZN18TNerveTinKoopaWait8theNerveEv", "");
@@ -5668,6 +6065,7 @@ public unsafe partial class TNerveTinKoopaWait : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveTinKoopaWait theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTinKoopaWait>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTobiPukuAttack, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK20TNerveTobiPukuAttack7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN20TNerveTobiPukuAttack8theNerveEv\ts\t871\t\t\t1: TTobiPuku.attackToMario")]
 public unsafe partial class TNerveTobiPukuAttack : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTobiPukuAttack>
 {
     private static readonly ClassLayout L_ = new("TNerveTobiPukuAttack", "20TNerveTobiPukuAttack", 8, "", "_ZN20TNerveTobiPukuAttack8theNerveEv", "");
@@ -5682,6 +6080,7 @@ public unsafe partial class TNerveTobiPukuAttack : global::SunNet.Engine.TNerveB
     public static global::SunNet.Engine.TNerveTobiPukuAttack theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTobiPukuAttack>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTobiPukuBound, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK19TNerveTobiPukuBound7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN19TNerveTobiPukuBound8theNerveEv\ts\t872\t\t\t1: TNerveTobiPukuLand.execute")]
 public unsafe partial class TNerveTobiPukuBound : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTobiPukuBound>
 {
     private static readonly ClassLayout L_ = new("TNerveTobiPukuBound", "19TNerveTobiPukuBound", 8, "", "_ZN19TNerveTobiPukuBound8theNerveEv", "");
@@ -5696,6 +6095,7 @@ public unsafe partial class TNerveTobiPukuBound : global::SunNet.Engine.TNerveBa
     public static global::SunNet.Engine.TNerveTobiPukuBound theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTobiPukuBound>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTobiPukuDie, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK17TNerveTobiPukuDie7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN17TNerveTobiPukuDie8theNerveEv\ts\t873\t\t\t4: TNerveTobiPukuFall.execute, TNerveTobiPukuPitiPiti.execute, TTobiPuku.forceKill")]
 public unsafe partial class TNerveTobiPukuDie : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTobiPukuDie>
 {
     private static readonly ClassLayout L_ = new("TNerveTobiPukuDie", "17TNerveTobiPukuDie", 8, "", "_ZN17TNerveTobiPukuDie8theNerveEv", "");
@@ -5710,6 +6110,7 @@ public unsafe partial class TNerveTobiPukuDie : global::SunNet.Engine.TNerveBase
     public static global::SunNet.Engine.TNerveTobiPukuDie theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTobiPukuDie>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTobiPukuFall, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveTobiPukuFall7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveTobiPukuFall8theNerveEv\ts\t874\t\t\t2: TNerveTobiPukuAttack.execute, TNerveTobiPukuHitWater.execute")]
 public unsafe partial class TNerveTobiPukuFall : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTobiPukuFall>
 {
     private static readonly ClassLayout L_ = new("TNerveTobiPukuFall", "18TNerveTobiPukuFall", 8, "", "_ZN18TNerveTobiPukuFall8theNerveEv", "");
@@ -5724,6 +6125,7 @@ public unsafe partial class TNerveTobiPukuFall : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveTobiPukuFall theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTobiPukuFall>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTobiPukuFly, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK17TNerveTobiPukuFly7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN17TNerveTobiPukuFly8theNerveEv\ts\t875\t\t\t4: TMoePuku.calcRootMatrix, TNerveTobiPukuGenerate.execute, TTobiPuku.forceKill")]
 public unsafe partial class TNerveTobiPukuFly : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTobiPukuFly>
 {
     private static readonly ClassLayout L_ = new("TNerveTobiPukuFly", "17TNerveTobiPukuFly", 8, "", "_ZN17TNerveTobiPukuFly8theNerveEv", "");
@@ -5738,6 +6140,7 @@ public unsafe partial class TNerveTobiPukuFly : global::SunNet.Engine.TNerveBase
     public static global::SunNet.Engine.TNerveTobiPukuFly theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTobiPukuFly>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTobiPukuGenerate, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveTobiPukuGenerate7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN22TNerveTobiPukuGenerate8theNerveEv\ts\t876\t\t\t3: TMoePuku.generateEffectColumWater, TTobiPuku.generateEffectColumWater, TTobiPuku.reset")]
 public unsafe partial class TNerveTobiPukuGenerate : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTobiPukuGenerate>
 {
     private static readonly ClassLayout L_ = new("TNerveTobiPukuGenerate", "22TNerveTobiPukuGenerate", 8, "", "_ZN22TNerveTobiPukuGenerate8theNerveEv", "");
@@ -5752,6 +6155,7 @@ public unsafe partial class TNerveTobiPukuGenerate : global::SunNet.Engine.TNerv
     public static global::SunNet.Engine.TNerveTobiPukuGenerate theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTobiPukuGenerate>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTobiPukuHitWater, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveTobiPukuHitWater7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN22TNerveTobiPukuHitWater8theNerveEv\ts\t877\t\t\t1: TTobiPuku.behaveToWater")]
 public unsafe partial class TNerveTobiPukuHitWater : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTobiPukuHitWater>
 {
     private static readonly ClassLayout L_ = new("TNerveTobiPukuHitWater", "22TNerveTobiPukuHitWater", 8, "", "_ZN22TNerveTobiPukuHitWater8theNerveEv", "");
@@ -5766,6 +6170,7 @@ public unsafe partial class TNerveTobiPukuHitWater : global::SunNet.Engine.TNerv
     public static global::SunNet.Engine.TNerveTobiPukuHitWater theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTobiPukuHitWater>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTobiPukuLand, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveTobiPukuLand7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveTobiPukuLand8theNerveEv\ts\t878\t\t\t3: TNerveTobiPukuBound.execute, TNerveTobiPukuFly.execute, TTobiPuku.isRoll")]
 public unsafe partial class TNerveTobiPukuLand : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTobiPukuLand>
 {
     private static readonly ClassLayout L_ = new("TNerveTobiPukuLand", "18TNerveTobiPukuLand", 8, "", "_ZN18TNerveTobiPukuLand8theNerveEv", "");
@@ -5780,6 +6185,7 @@ public unsafe partial class TNerveTobiPukuLand : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveTobiPukuLand theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTobiPukuLand>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTobiPukuPitiPiti, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveTobiPukuPitiPiti7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN22TNerveTobiPukuPitiPiti8theNerveEv\ts\t879\t\t\t1: TNerveTobiPukuLand.execute")]
 public unsafe partial class TNerveTobiPukuPitiPiti : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTobiPukuPitiPiti>
 {
     private static readonly ClassLayout L_ = new("TNerveTobiPukuPitiPiti", "22TNerveTobiPukuPitiPiti", 8, "", "_ZN22TNerveTobiPukuPitiPiti8theNerveEv", "");
@@ -5794,6 +6200,7 @@ public unsafe partial class TNerveTobiPukuPitiPiti : global::SunNet.Engine.TNerv
     public static global::SunNet.Engine.TNerveTobiPukuPitiPiti theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTobiPukuPitiPiti>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTobiPukuPrepareFly, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK24TNerveTobiPukuPrepareFly7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN24TNerveTobiPukuPrepareFly8theNerveEv\ts\t880\t\t\t3: TNerveTobiPukuReturnLaunch.execute, TTobiPuku.forceKill, TTobiPuku.isRoll")]
 public unsafe partial class TNerveTobiPukuPrepareFly : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTobiPukuPrepareFly>
 {
     private static readonly ClassLayout L_ = new("TNerveTobiPukuPrepareFly", "24TNerveTobiPukuPrepareFly", 8, "", "_ZN24TNerveTobiPukuPrepareFly8theNerveEv", "");
@@ -5808,6 +6215,7 @@ public unsafe partial class TNerveTobiPukuPrepareFly : global::SunNet.Engine.TNe
     public static global::SunNet.Engine.TNerveTobiPukuPrepareFly theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTobiPukuPrepareFly>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTobiPukuReturnLaunch, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK26TNerveTobiPukuReturnLaunch7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN26TNerveTobiPukuReturnLaunch8theNerveEv\ts\t881\t\t\t2: TNerveTobiPukuLand.execute, TTobiPuku.isRoll")]
 public unsafe partial class TNerveTobiPukuReturnLaunch : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTobiPukuReturnLaunch>
 {
     private static readonly ClassLayout L_ = new("TNerveTobiPukuReturnLaunch", "26TNerveTobiPukuReturnLaunch", 8, "", "_ZN26TNerveTobiPukuReturnLaunch8theNerveEv", "");
@@ -5822,6 +6230,7 @@ public unsafe partial class TNerveTobiPukuReturnLaunch : global::SunNet.Engine.T
     public static global::SunNet.Engine.TNerveTobiPukuReturnLaunch theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTobiPukuReturnLaunch>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTobiPukuSwimWander, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK24TNerveTobiPukuSwimWander7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN24TNerveTobiPukuSwimWander8theNerveEv\ts\t882\t\t\t5: TNerveTobiPukuPrepareFly.execute, TPukuPuku.init, TPukuPuku.load")]
 public unsafe partial class TNerveTobiPukuSwimWander : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTobiPukuSwimWander>
 {
     private static readonly ClassLayout L_ = new("TNerveTobiPukuSwimWander", "24TNerveTobiPukuSwimWander", 8, "", "_ZN24TNerveTobiPukuSwimWander8theNerveEv", "");
@@ -5836,6 +6245,7 @@ public unsafe partial class TNerveTobiPukuSwimWander : global::SunNet.Engine.TNe
     public static global::SunNet.Engine.TNerveTobiPukuSwimWander theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTobiPukuSwimWander>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveTypicalGraphWander, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK24TNerveTypicalGraphWander7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN24TNerveTypicalGraphWander8theNerveEv\ts\t883\t\t\t2: TNerveTypicalGraphWander.execute, TTypicalEnemy.init")]
 public unsafe partial class TNerveTypicalGraphWander : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveTypicalGraphWander>
 {
     private static readonly ClassLayout L_ = new("TNerveTypicalGraphWander", "24TNerveTypicalGraphWander", 8, "", "_ZN24TNerveTypicalGraphWander8theNerveEv", "");
@@ -5850,6 +6260,7 @@ public unsafe partial class TNerveTypicalGraphWander : global::SunNet.Engine.TNe
     public static global::SunNet.Engine.TNerveTypicalGraphWander theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveTypicalGraphWander>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveWaitForever&lt;TLiveActor&gt;, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK17TNerveWaitForeverI10TLiveActorE7executeEP10TSpineBaseIS0_E\t\t7\t508\t\t")]
 public unsafe partial class TNerveWaitForever_TLiveActor : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveWaitForever_TLiveActor>
 {
     private static readonly ClassLayout L_ = new("TNerveWaitForever<TLiveActor>", "17TNerveWaitForeverI10TLiveActorE", 8, "", "", "");
@@ -5862,6 +6273,7 @@ public unsafe partial class TNerveWaitForever_TLiveActor : global::SunNet.Engine
     public TNerveWaitForever_TLiveActor() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>TNerveWalkerAttack, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveWalkerAttack7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveWalkerAttack8theNerveEv\ts\t884\t\t\t1: TWalkerEnemy.behaveToFindMario")]
 public unsafe partial class TNerveWalkerAttack : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveWalkerAttack>
 {
     private static readonly ClassLayout L_ = new("TNerveWalkerAttack", "18TNerveWalkerAttack", 8, "", "_ZN18TNerveWalkerAttack8theNerveEv", "");
@@ -5876,6 +6288,7 @@ public unsafe partial class TNerveWalkerAttack : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveWalkerAttack theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveWalkerAttack>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveWalkerEscape, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveWalkerEscape7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveWalkerEscape8theNerveEv\ts\t885\t\t\t1: TWalkerEnemy.behaveToFindMario")]
 public unsafe partial class TNerveWalkerEscape : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveWalkerEscape>
 {
     private static readonly ClassLayout L_ = new("TNerveWalkerEscape", "18TNerveWalkerEscape", 8, "", "_ZN18TNerveWalkerEscape8theNerveEv", "");
@@ -5890,6 +6303,7 @@ public unsafe partial class TNerveWalkerEscape : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveWalkerEscape theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveWalkerEscape>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveWalkerGenerate, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK20TNerveWalkerGenerate7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN20TNerveWalkerGenerate8theNerveEv\ts\t886\t\t\t2: TWalkerEnemy.attackToMario, TWalkerEnemy.init")]
 public unsafe partial class TNerveWalkerGenerate : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveWalkerGenerate>
 {
     private static readonly ClassLayout L_ = new("TNerveWalkerGenerate", "20TNerveWalkerGenerate", 8, "", "_ZN20TNerveWalkerGenerate8theNerveEv", "");
@@ -5904,6 +6318,7 @@ public unsafe partial class TNerveWalkerGenerate : global::SunNet.Engine.TNerveB
     public static global::SunNet.Engine.TNerveWalkerGenerate theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveWalkerGenerate>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveWalkerGraphWander, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK23TNerveWalkerGraphWander7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN23TNerveWalkerGraphWander8theNerveEv\ts\t887\t\t\t2: TNerveWalkerGenerate.execute, TWalkerEnemy.behaveToFindMario")]
 public unsafe partial class TNerveWalkerGraphWander : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveWalkerGraphWander>
 {
     private static readonly ClassLayout L_ = new("TNerveWalkerGraphWander", "23TNerveWalkerGraphWander", 8, "", "_ZN23TNerveWalkerGraphWander8theNerveEv", "");
@@ -5918,6 +6333,7 @@ public unsafe partial class TNerveWalkerGraphWander : global::SunNet.Engine.TNer
     public static global::SunNet.Engine.TNerveWalkerGraphWander theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveWalkerGraphWander>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveWalkerPostAttack, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveWalkerPostAttack7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN22TNerveWalkerPostAttack8theNerveEv\ts\t888\t\t\t1: TWalkerEnemy.attackToMario")]
 public unsafe partial class TNerveWalkerPostAttack : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveWalkerPostAttack>
 {
     private static readonly ClassLayout L_ = new("TNerveWalkerPostAttack", "22TNerveWalkerPostAttack", 8, "", "_ZN22TNerveWalkerPostAttack8theNerveEv", "");
@@ -5932,6 +6348,7 @@ public unsafe partial class TNerveWalkerPostAttack : global::SunNet.Engine.TNerv
     public static global::SunNet.Engine.TNerveWalkerPostAttack theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveWalkerPostAttack>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveWalkerTraceMario, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK22TNerveWalkerTraceMario7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN22TNerveWalkerTraceMario8theNerveEv\ts\t889\t\t\t1: TNerveWalkerTraceMario.execute")]
 public unsafe partial class TNerveWalkerTraceMario : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveWalkerTraceMario>
 {
     private static readonly ClassLayout L_ = new("TNerveWalkerTraceMario", "22TNerveWalkerTraceMario", 8, "", "_ZN22TNerveWalkerTraceMario8theNerveEv", "");
@@ -5946,6 +6363,7 @@ public unsafe partial class TNerveWalkerTraceMario : global::SunNet.Engine.TNerv
     public static global::SunNet.Engine.TNerveWalkerTraceMario theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveWalkerTraceMario>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveWireTrapGoWait, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK20TNerveWireTrapGoWait7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN20TNerveWireTrapGoWait8theNerveEv\ts\t890\t\t\t1: TNerveWireTrapOnewayMove.execute")]
 public unsafe partial class TNerveWireTrapGoWait : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveWireTrapGoWait>
 {
     private static readonly ClassLayout L_ = new("TNerveWireTrapGoWait", "20TNerveWireTrapGoWait", 8, "", "_ZN20TNerveWireTrapGoWait8theNerveEv", "");
@@ -5960,6 +6378,7 @@ public unsafe partial class TNerveWireTrapGoWait : global::SunNet.Engine.TNerveB
     public static global::SunNet.Engine.TNerveWireTrapGoWait theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveWireTrapGoWait>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveWireTrapOnewayMove, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK24TNerveWireTrapOnewayMove7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN24TNerveWireTrapOnewayMove8theNerveEv\ts\t891\t\t\t2: TWireTrap.getNerveFromMode, TWireTrap.setMoveMode")]
 public unsafe partial class TNerveWireTrapOnewayMove : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveWireTrapOnewayMove>
 {
     private static readonly ClassLayout L_ = new("TNerveWireTrapOnewayMove", "24TNerveWireTrapOnewayMove", 8, "", "_ZN24TNerveWireTrapOnewayMove8theNerveEv", "");
@@ -5974,6 +6393,7 @@ public unsafe partial class TNerveWireTrapOnewayMove : global::SunNet.Engine.TNe
     public static global::SunNet.Engine.TNerveWireTrapOnewayMove theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveWireTrapOnewayMove>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveWireTrapOnewayMoveEnd, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK27TNerveWireTrapOnewayMoveEnd7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN27TNerveWireTrapOnewayMoveEnd8theNerveEv\ts\t892\t\t\t1: TNerveWireTrapOnewayMove.execute")]
 public unsafe partial class TNerveWireTrapOnewayMoveEnd : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveWireTrapOnewayMoveEnd>
 {
     private static readonly ClassLayout L_ = new("TNerveWireTrapOnewayMoveEnd", "27TNerveWireTrapOnewayMoveEnd", 8, "", "_ZN27TNerveWireTrapOnewayMoveEnd8theNerveEv", "");
@@ -5988,6 +6408,7 @@ public unsafe partial class TNerveWireTrapOnewayMoveEnd : global::SunNet.Engine.
     public static global::SunNet.Engine.TNerveWireTrapOnewayMoveEnd theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveWireTrapOnewayMoveEnd>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveWireTrapOnewayMoveStart, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK29TNerveWireTrapOnewayMoveStart7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN29TNerveWireTrapOnewayMoveStart8theNerveEv\ts\t893\t\t\t1: TNerveWireTrapOnewayMove.execute")]
 public unsafe partial class TNerveWireTrapOnewayMoveStart : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveWireTrapOnewayMoveStart>
 {
     private static readonly ClassLayout L_ = new("TNerveWireTrapOnewayMoveStart", "29TNerveWireTrapOnewayMoveStart", 8, "", "_ZN29TNerveWireTrapOnewayMoveStart8theNerveEv", "");
@@ -6002,6 +6423,7 @@ public unsafe partial class TNerveWireTrapOnewayMoveStart : global::SunNet.Engin
     public static global::SunNet.Engine.TNerveWireTrapOnewayMoveStart theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveWireTrapOnewayMoveStart>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveWireTrapReturnMove, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK24TNerveWireTrapReturnMove7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN24TNerveWireTrapReturnMove8theNerveEv\ts\t894\t\t\t2: TWireTrap.getNerveFromMode, TWireTrap.setMoveMode")]
 public unsafe partial class TNerveWireTrapReturnMove : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveWireTrapReturnMove>
 {
     private static readonly ClassLayout L_ = new("TNerveWireTrapReturnMove", "24TNerveWireTrapReturnMove", 8, "", "_ZN24TNerveWireTrapReturnMove8theNerveEv", "");
@@ -6016,6 +6438,7 @@ public unsafe partial class TNerveWireTrapReturnMove : global::SunNet.Engine.TNe
     public static global::SunNet.Engine.TNerveWireTrapReturnMove theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveWireTrapReturnMove>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveWireTrapSearch, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK20TNerveWireTrapSearch7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN20TNerveWireTrapSearch8theNerveEv\ts\t895\t\t\t2: TWireTrap.getNerveFromMode, TWireTrap.setMoveMode")]
 public unsafe partial class TNerveWireTrapSearch : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveWireTrapSearch>
 {
     private static readonly ClassLayout L_ = new("TNerveWireTrapSearch", "20TNerveWireTrapSearch", 8, "", "_ZN20TNerveWireTrapSearch8theNerveEv", "");
@@ -6030,6 +6453,7 @@ public unsafe partial class TNerveWireTrapSearch : global::SunNet.Engine.TNerveB
     public static global::SunNet.Engine.TNerveWireTrapSearch theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveWireTrapSearch>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveWireTrapWait, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveWireTrapWait7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveWireTrapWait8theNerveEv\ts\t896\t\t\t3: TNerveWireTrapOnewayMove.execute, TNerveWireTrapReturnMove.execute, TWireTrap.behaveHitWireTrap")]
 public unsafe partial class TNerveWireTrapWait : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveWireTrapWait>
 {
     private static readonly ClassLayout L_ = new("TNerveWireTrapWait", "18TNerveWireTrapWait", 8, "", "_ZN18TNerveWireTrapWait8theNerveEv", "");
@@ -6044,6 +6468,7 @@ public unsafe partial class TNerveWireTrapWait : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveWireTrapWait theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveWireTrapWait>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveYumboAppearing, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK20TNerveYumboAppearing7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN20TNerveYumboAppearing8theNerveEv\ts\t897\t\t\t1: TNerveYumboAttack.execute")]
 public unsafe partial class TNerveYumboAppearing : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveYumboAppearing>
 {
     private static readonly ClassLayout L_ = new("TNerveYumboAppearing", "20TNerveYumboAppearing", 8, "", "_ZN20TNerveYumboAppearing8theNerveEv", "");
@@ -6058,6 +6483,7 @@ public unsafe partial class TNerveYumboAppearing : global::SunNet.Engine.TNerveB
     public static global::SunNet.Engine.TNerveYumboAppearing theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveYumboAppearing>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveYumboAttack, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK17TNerveYumboAttack7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN17TNerveYumboAttack8theNerveEv\ts\t898\t\t\t2: TNerveYumboHiding.execute, TYumbo.isWaterproof")]
 public unsafe partial class TNerveYumboAttack : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveYumboAttack>
 {
     private static readonly ClassLayout L_ = new("TNerveYumboAttack", "17TNerveYumboAttack", 8, "", "_ZN17TNerveYumboAttack8theNerveEv", "");
@@ -6072,6 +6498,7 @@ public unsafe partial class TNerveYumboAttack : global::SunNet.Engine.TNerveBase
     public static global::SunNet.Engine.TNerveYumboAttack theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveYumboAttack>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveYumboDancing, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK18TNerveYumboDancing7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN18TNerveYumboDancing8theNerveEv\ts\t899\t\t\t3: TNerveYumboAppearing.execute, TNerveYumboFreeze.execute, TYumbo.init")]
 public unsafe partial class TNerveYumboDancing : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveYumboDancing>
 {
     private static readonly ClassLayout L_ = new("TNerveYumboDancing", "18TNerveYumboDancing", 8, "", "_ZN18TNerveYumboDancing8theNerveEv", "");
@@ -6086,6 +6513,7 @@ public unsafe partial class TNerveYumboDancing : global::SunNet.Engine.TNerveBas
     public static global::SunNet.Engine.TNerveYumboDancing theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveYumboDancing>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveYumboFreeze, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK17TNerveYumboFreeze7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN17TNerveYumboFreeze8theNerveEv\ts\t900\t\t\t8: TYumbo.attackToMario, TYumbo.behaveToWater, TYumbo.doKeepDistance")]
 public unsafe partial class TNerveYumboFreeze : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveYumboFreeze>
 {
     private static readonly ClassLayout L_ = new("TNerveYumboFreeze", "17TNerveYumboFreeze", 8, "", "_ZN17TNerveYumboFreeze8theNerveEv", "");
@@ -6100,6 +6528,7 @@ public unsafe partial class TNerveYumboFreeze : global::SunNet.Engine.TNerveBase
     public static global::SunNet.Engine.TNerveYumboFreeze theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveYumboFreeze>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNerveYumboHiding, 8 bytes. It derives from TNerveBase&lt;TLiveActor&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("execute\t_ZNK17TNerveYumboHiding7executeEP10TSpineBaseI10TLiveActorE\t\t7\t508\t\t\ntheNerve\t_ZN17TNerveYumboHiding8theNerveEv\ts\t901\t\t\t2: TNerveYumboDancing.execute, TYumbo.isWaterproof")]
 public unsafe partial class TNerveYumboHiding : global::SunNet.Engine.TNerveBase_TLiveActor, IGameClass<global::SunNet.Engine.TNerveYumboHiding>
 {
     private static readonly ClassLayout L_ = new("TNerveYumboHiding", "17TNerveYumboHiding", 8, "", "_ZN17TNerveYumboHiding8theNerveEv", "");
@@ -6114,6 +6543,7 @@ public unsafe partial class TNerveYumboHiding : global::SunNet.Engine.TNerveBase
     public static global::SunNet.Engine.TNerveYumboHiding theNerve() { GameClass.CheckThread();  { return GameClass.At<global::SunNet.Engine.TNerveYumboHiding>(((delegate* unmanaged<nint>)L_.Function(0))()); } }
 }
 /// <summary>TNintendo2D, 56 bytes. It derives from JDrama::TViewObj.</summary>
+[global::SunNet.Engine.GameFunctions("perform\t_ZN11TNintendo2D7performEjPN6JDrama9TGraphicsE\t\t0\t18,19\t\t")]
 public unsafe partial class TNintendo2D : global::SunNet.Engine.JDrama.TViewObj, IGameClass<global::SunNet.Engine.TNintendo2D>
 {
     private static readonly ClassLayout L_ = new("TNintendo2D", "11TNintendo2D", 56, "unk10 * 18\nunk14 JUTRect 20\nunk24 JUtility::TColor 30", "", "");
@@ -6132,6 +6562,7 @@ public unsafe partial class TNintendo2D : global::SunNet.Engine.JDrama.TViewObj,
     public GXColor unk24 { get => *(GXColor*)Field(L_.Offset(2)); set => *(GXColor*)Field(L_.Offset(2)) = value; }
 }
 /// <summary>TNormalLift, 456 bytes. It derives from TRailMapObj.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN11TNormalLiftC4EPKc\t\t0\t1\t\t1: TWoodBlock.TWoodBlock\ncontrol\t_ZN11TNormalLift7controlEv\t\t0\t\t\t\ninitMapObj\t_ZN11TNormalLift10initMapObjEv\t\t0\t\t\t1: TRailMapObj.load\nload\t_ZN11TNormalLift4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nperform\t_ZN11TNormalLift7performEjPN6JDrama9TGraphicsE\t\t0\t18,19\t\t\nreadRailFlag\t_ZN11TNormalLift12readRailFlagEv\t\t0\t\t\t\nresetPosition\t_ZN11TNormalLift13resetPositionEv\t\t0\t\t\t2: TRailMapObj.calcRecycle, TWoodBlock.calcRecycle\nsetGroundCollision\t_ZN11TNormalLift18setGroundCollisionEv\t\t0\t\t\t")]
 public unsafe partial class TNormalLift : global::SunNet.Engine.TRailMapObj, IGameClass<global::SunNet.Engine.TNormalLift>
 {
     private static readonly ClassLayout L_ = new("TNormalLift", "11TNormalLift", 456, "unk150 u16 1BA\nunk152 u16 1BC\nunk154 f32 1C0\nunk158 s8 1C4", "_ZN11TNormalLiftC4EPKc", "");
@@ -6152,6 +6583,7 @@ public unsafe partial class TNormalLift : global::SunNet.Engine.TRailMapObj, IGa
     public sbyte unk158 { get => *(sbyte*)Field(L_.Offset(3)); set => *(sbyte*)Field(L_.Offset(3)) = value; }
 }
 /// <summary>TNozzleBase, 1784 bytes.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN11TNozzleBaseC4EPKcS1_P9TWaterGun\t\t0\t1,1,902\t\t4: TNozzleButton.TNozzleButton, TNozzleDeform.TNozzleDeform, TNozzleTrigger.TNozzleTrigger\nanimation\t_ZN11TNozzleBase9animationEi\t\t0\t7\t\t\ncalcGunAngle\t_ZN11TNozzleBase12calcGunAngleERK20TMarioControllerWork\t\t0\t903\t\t2: TNozzleBase.movement, TNozzleTrigger.movement\nemit\t_ZN11TNozzleBase4emitEi\t\t0\t7\t\t\nemitCommon\t_ZN11TNozzleBase10emitCommonEiP14TWaterEmitInfo\t\t0\t7,498\t\t\ngetGunAngle\t_ZN11TNozzleBase11getGunAngleEv\t\t6\t\t\t2: TCameraMarioData.calcAndSetMarioData, _Z13MpCapturePoseP6TMarioP7MpgPose\ngetNozzleKind\t_ZNK11TNozzleBase13getNozzleKindEv\t\t7\t\t\t\ngetWaistAngle\t_ZN11TNozzleBase13getWaistAngleEv\t\t6\t\t\t\ninit\t_ZN11TNozzleBase4initEv\t\t0\t\t\t3: TNozzleDeform.TNozzleDeform, TNozzleTurbo.TNozzleTurbo, TWaterGun.changeNozzle\nisAnmEnd\t_ZNK11TNozzleBase8isAnmEndEv\t\t3\t\t\t3: TNozzleBase.animation, TNozzleDeform.animation, TNozzleTrigger.animation\nmovement\t_ZN11TNozzleBase8movementERK20TMarioControllerWork\t\t0\t903\t\t")]
 public unsafe partial class TNozzleBase : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.TNozzleBase>
 {
     private static readonly ClassLayout L_ = new("TNozzleBase", "11TNozzleBase", 1784, "mEmitParams TNozzleBase::TEmitParams 8\nmFludd * 6D0\nunk36C u16 6D8\nunk36E s16 6DA\nunk370 s16 6DC\nunk372 u16 6DE\nunk374 f32 6E0\nunk378 f32 6E4\nunk37C f32 6E8\nunk380 * 6F0", "_ZN11TNozzleBaseC4EPKcS1_P9TWaterGun\n_ZN11TNozzleBase12calcGunAngleERK20TMarioControllerWork\n_ZNK11TNozzleBase8isAnmEndEv", "_ZN11TNozzleBase4initEv\n_ZNK11TNozzleBase13getNozzleKindEv\n_ZN11TNozzleBase11getGunAngleEv\n_ZN11TNozzleBase13getWaistAngleEv\n_ZN11TNozzleBase8movementERK20TMarioControllerWork\n_ZN11TNozzleBase10emitCommonEiP14TWaterEmitInfo\n_ZN11TNozzleBase4emitEi\n_ZN11TNozzleBase9animationEi");
@@ -6212,6 +6644,7 @@ public unsafe partial class TNozzleBase : global::SunNet.Engine.GameClass, IGame
     /// <summary>bool isAnmEnd()</summary>
     public bool isAnmEnd() { { return ((delegate* unmanaged<nint, byte>)L_.Function(2))(Check()) != 0; } }
     /// <summary>TNozzleBase::TEmitParams, 1736 bytes. It derives from TParams.</summary>
+    [global::SunNet.Engine.GameFunctions(".ctor\t_ZN11TNozzleBase11TEmitParamsC4EPKc\t\t0\t1\t\t")]
     public unsafe partial class TEmitParams : global::SunNet.Engine.TParams, IGameClass<global::SunNet.Engine.TNozzleBase.TEmitParams>
     {
         private static readonly ClassLayout L_ = new("TNozzleBase::TEmitParams", "N11TNozzleBase11TEmitParamsE", 1736, "mRocketType TParamRT<unsigned_char> 10\nmNum TParamRT<float> 38\nmAttack TParamRT<short_int> 60\nmDirTremble TParamRT<float> 88\nmEmitPow TParamRT<float> B0\nmEmitCtrl TParamRT<float> D8\nmPowTremble TParamRT<float> 100\nmSize TParamRT<float> 128\nmSizeTremble TParamRT<float> 150\nmAmountMax TParamRT<int> 178\nmReactionPow TParamRT<float> 1A0\nmReactionY TParamRT<float> 1C8\nmDecRate TParamRT<short_int> 1F0\nmTriggerRate TParamRT<short_int> 218\nmDamageLoss TParamRT<int> 240\nmSuckRate TParamRT<float> 268\nmHitRadius TParamRT<float> 290\nmHitHeight TParamRT<float> 2B8\nmLAngleBase TParamRT<short_int> 2E0\nmLAngleNormal TParamRT<short_int> 308\nmLAngleSquat TParamRT<short_int> 330\nmLAngleMin TParamRT<short_int> 358\nmLAngleMax TParamRT<short_int> 380\nmLAngleChase TParamRT<float> 3A8\nmSizeMinPressure TParamRT<float> 3D0\nmSizeMaxPressure TParamRT<float> 3F8\nmNumMin TParamRT<float> 420\nmAttackMin TParamRT<short_int> 448\nmDirTrembleMin TParamRT<float> 470\nmEmitPowMin TParamRT<float> 498\nmSizeMin TParamRT<float> 4C0\nmMotorPowMin TParamRT<float> 4E8\nmMotorPowMax TParamRT<float> 510\nmReactionPowMin TParamRT<float> 538\nmInsidePressureDec TParamRT<float> 560\nmInsidePressureMax TParamRT<float> 588\nmTriggerTime TParamRT<short_int> 5B0\nmType TParamRT<short_int> 5D8\nmSideAngleMaxSide TParamRT<short_int> 600\nmSideAngleMaxFront TParamRT<short_int> 628\nmSideAngleMaxBack TParamRT<short_int> 650\nmRButtonMult TParamRT<float> 678\nmEmitPowScale TParamRT<float> 6A0", "_ZN11TNozzleBase11TEmitParamsC4EPKc", "");
@@ -6325,6 +6758,7 @@ public unsafe partial class TNozzleBmdData : global::SunNet.Engine.GameClass, IG
     public ObjectArray<global::SunNet.Engine.NozzleData> mNozzles => new((nint)Field(L_.Offset(0)), 6);
 }
 /// <summary>TNozzleBox, 488 bytes. It derives from TMapObjGeneral.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN10TNozzleBoxC4EPKc\t\t0\t1\t\t\nbreaking\t_ZN10TNozzleBox8breakingEv\t\t0\t\t\t\ncontrol\t_ZN10TNozzleBox7controlEv\t\t0\t\t\t\nload\t_ZN10TNozzleBox4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nloadAfter\t_ZN10TNozzleBox9loadAfterEv\t\t0\t\t\t\nmakeModelInvalid\t_ZN10TNozzleBox16makeModelInvalidEv\t\t0\t\t\t\nmakeModelValid\t_ZN10TNozzleBox14makeModelValidEv\t\t0\t\t\t\nreceiveMessage\t_ZN10TNozzleBox14receiveMessageEP9THitActorj\t\t7\t218,18\t\t\ntouchPlayer\t_ZN10TNozzleBox11touchPlayerEP9THitActor\t\t0\t218\t\t")]
 public unsafe partial class TNozzleBox : global::SunNet.Engine.TMapObjGeneral, IGameClass<global::SunNet.Engine.TNozzleBox>
 {
     private static readonly ClassLayout L_ = new("TNozzleBox", "10TNozzleBox", 488, "mContainedNozzleType s32 1B8\nmContainedNozzleItem * 1C0\nunk150 f32 1C8\nunk154 f32 1CC\nmContainedNozzleName * 1D0\nunk15C bool 1D8\nunk15E _GXColorS10 1DA\nunk166 bool 1E2", "_ZN10TNozzleBoxC4EPKc\n_ZN10TNozzleBox16makeModelInvalidEv\n_ZN10TNozzleBox14makeModelValidEv", "");
@@ -6357,6 +6791,7 @@ public unsafe partial class TNozzleBox : global::SunNet.Engine.TMapObjGeneral, I
     public void makeModelValid() { { ((delegate* unmanaged<nint, void>)L_.Function(2))(Check()); } }
 }
 /// <summary>TNozzleButton, 1784 bytes. It derives from TNozzleBase.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN13TNozzleButtonC4EPKcS1_P9TWaterGun\t\t0\t1,1,902\t\t\nanimation\t_ZN13TNozzleButton9animationEi\t\t0\t7\tTNozzleTurbo.animation, TNozzleButton.emit, TWaterGun.getWaterGunAnmID\t\nemit\t_ZN13TNozzleButton4emitEi\t\t0\t7\tTNozzleTurbo.animation, TNozzleButton.animation, TWaterGun.getWaterGunAnmID\t\ngetNozzleKind\t_ZNK13TNozzleButton13getNozzleKindEv\t\t7\t\tTNozzleTurbo.getNozzleKind\t\ninit\t_ZN13TNozzleButton4initEv\t\t0\t\tTWaterGun.entryAll\t\nmovement\t_ZN13TNozzleButton8movementERK20TMarioControllerWork\t\t0\t903\tTNozzleTurbo.movement\t")]
 public unsafe partial class TNozzleButton : global::SunNet.Engine.TNozzleBase, IGameClass<global::SunNet.Engine.TNozzleButton>
 {
     private static readonly ClassLayout L_ = new("TNozzleButton", "13TNozzleButton", 1784, "", "_ZN13TNozzleButtonC4EPKcS1_P9TWaterGun", "");
@@ -6369,6 +6804,7 @@ public unsafe partial class TNozzleButton : global::SunNet.Engine.TNozzleBase, I
     public TNozzleButton(CString a1, CString a2, global::SunNet.Engine.TWaterGun a3) : base(default(GamePointer)) { { { ((delegate* unmanaged<nint, nint, nint, nint, void>)L_.Function(0))(Allocate(), a1.Address, a2.Address, To(a3)); } } Made(); }
 }
 /// <summary>TNozzleDeform, 3584 bytes. It derives from TNozzleBase.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN13TNozzleDeformC4EPKcS1_P9TWaterGun\t\t0\t1,1,902\t\t\nanimation\t_ZN13TNozzleDeform9animationEi\t\t0\t7\t\t\nemit\t_ZN13TNozzleDeform4emitEi\t\t0\t7\t\t\ngetNozzleKind\t_ZNK13TNozzleDeform13getNozzleKindEv\t\t7\t\t\t\nmovement\t_ZN13TNozzleDeform8movementERK20TMarioControllerWork\t\t0\t903\t\t")]
 public unsafe partial class TNozzleDeform : global::SunNet.Engine.TNozzleBase, IGameClass<global::SunNet.Engine.TNozzleDeform>
 {
     private static readonly ClassLayout L_ = new("TNozzleDeform", "13TNozzleDeform", 3584, "mBomb TNozzleTrigger 6F8", "_ZN13TNozzleDeformC4EPKcS1_P9TWaterGun", "");
@@ -6383,6 +6819,7 @@ public unsafe partial class TNozzleDeform : global::SunNet.Engine.TNozzleBase, I
     public global::SunNet.Engine.TNozzleTrigger mBomb => At<global::SunNet.Engine.TNozzleTrigger>((nint)Field(L_.Offset(0)));
 }
 /// <summary>TNozzleTrigger, 1800 bytes. It derives from TNozzleBase.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN14TNozzleTriggerC4EPKcS1_P9TWaterGun\t\t0\t1,1,902\t\t2: TNozzleDeform.TNozzleDeform, TWaterGun.TWaterGun\nanimation\t_ZN14TNozzleTrigger9animationEi\t\t0\t7\t\t\nemit\t_ZN14TNozzleTrigger4emitEi\t\t0\t7\t\t\ngetNozzleKind\t_ZNK14TNozzleTrigger13getNozzleKindEv\t\t7\t\t\t\ninit\t_ZN14TNozzleTrigger4initEv\t\t0\t\t\t1: TWaterGun.changeNozzle\nmovement\t_ZN14TNozzleTrigger8movementERK20TMarioControllerWork\t\t0\t903\t\t")]
 public unsafe partial class TNozzleTrigger : global::SunNet.Engine.TNozzleBase, IGameClass<global::SunNet.Engine.TNozzleTrigger>
 {
     private static readonly ClassLayout L_ = new("TNozzleTrigger", "14TNozzleTrigger", 1800, "unk384 bool 6F8\nunk385 u8 6F9\nunk386 s16 6FA\nunk388 f32 6FC\nunk38C u32 700", "_ZN14TNozzleTriggerC4EPKcS1_P9TWaterGun", "");
@@ -6415,6 +6852,7 @@ public unsafe partial class TNozzleTrigger : global::SunNet.Engine.TNozzleBase, 
     }
 }
 /// <summary>TNozzleTurbo, 3592 bytes. It derives from TNozzleDeform.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN12TNozzleTurboC4EPKcS1_P9TWaterGun\t\t0\t1,1,902\t\t\nanimation\t_ZN12TNozzleTurbo9animationEi\t\t0\t7\tTNozzleButton.animation, TNozzleButton.emit, TWaterGun.getWaterGunAnmID\t\ngetNozzleKind\t_ZNK12TNozzleTurbo13getNozzleKindEv\t\t7\t\tTNozzleButton.getNozzleKind\t\nmovement\t_ZN12TNozzleTurbo8movementERK20TMarioControllerWork\t\t0\t903\tTNozzleButton.movement\t")]
 public unsafe partial class TNozzleTurbo : global::SunNet.Engine.TNozzleDeform, IGameClass<global::SunNet.Engine.TNozzleTurbo>
 {
     private static readonly ClassLayout L_ = new("TNozzleTurbo", "12TNozzleTurbo", 3592, "unk714 f32 E00", "_ZN12TNozzleTurboC4EPKcS1_P9TWaterGun", "");
@@ -6429,6 +6867,7 @@ public unsafe partial class TNozzleTurbo : global::SunNet.Engine.TNozzleDeform, 
     public float unk714 { get => *(float*)Field(L_.Offset(0)); set => *(float*)Field(L_.Offset(0)) = value; }
 }
 /// <summary>TNpcBalloon, 8 bytes.</summary>
+[global::SunNet.Engine.GameFunctions("setNextMessage\t_ZN11TNpcBalloon14setNextMessageEji\t\t0\t18,7\t\t\nupdateBalloon\t_ZN11TNpcBalloon13updateBalloonEv\t\t3\t\t\t")]
 public unsafe partial class TNpcBalloon : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.TNpcBalloon>
 {
     private static readonly ClassLayout L_ = new("TNpcBalloon", "11TNpcBalloon", 8, "unk0 s32 0\nmBalloonAppearTimer s32 4", "_ZN11TNpcBalloon13updateBalloonEv\n_ZN11TNpcBalloon14setNextMessageEji", "");
@@ -6449,6 +6888,7 @@ public unsafe partial class TNpcBalloon : global::SunNet.Engine.GameClass, IGame
     public void setNextMessage(uint a1, int a2) { { ((delegate* unmanaged<nint, uint, int, void>)L_.Function(1))(Check(), a1, a2); } }
 }
 /// <summary>TNpcCoin, 40 bytes.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN8TNpcCoinC4Ei\t\t0\t7\t\t\nexecAppearCoin_\t_ZN8TNpcCoin15execAppearCoin_Ev\t\t0\t\t\t\nrequestAppearCoin\t_ZN8TNpcCoin17requestAppearCoinERK3Vecfi\t\t0\t2,5,7\t\t\nupdateCoin\t_ZN8TNpcCoin10updateCoinEv\t\t0\t\t\t")]
 public unsafe partial class TNpcCoin : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.TNpcCoin>
 {
     private static readonly ClassLayout L_ = new("TNpcCoin", "8TNpcCoin", 40, "unk0 * 0\nunk4 s32 8\nunk8 JGeometry::TVec3<float> C\nunk14 JGeometry::TVec3<float> 18", "_ZN8TNpcCoinC4Ei\n_ZN8TNpcCoin15execAppearCoin_Ev\n_ZN8TNpcCoin17requestAppearCoinERK3Vecfi\n_ZN8TNpcCoin10updateCoinEv", "");
@@ -6475,6 +6915,7 @@ public unsafe partial class TNpcCoin : global::SunNet.Engine.GameClass, IGameCla
     public void updateCoin() { { ((delegate* unmanaged<nint, void>)L_.Function(3))(Check()); } }
 }
 /// <summary>TNpcEvent, 1 bytes.</summary>
+[global::SunNet.Engine.GameFunctions("initDownSunflowerNum\t_ZN9TNpcEvent20initDownSunflowerNumEv\ts\t0\t\t\t\ninitNpcBuiltin\t_ZN9TNpcEvent14initNpcBuiltinEP15TSpcTypedBinaryI13TEventWatcherE\ts\t0\t904\t\t\nreviveOneSunflower\t_ZN9TNpcEvent18reviveOneSunflowerEv\ts\t0\t\t\t")]
 public unsafe partial class TNpcEvent : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.TNpcEvent>
 {
     private static readonly ClassLayout L_ = new("TNpcEvent", "9TNpcEvent", 1, "", "_ZN9TNpcEvent17mDownSunflowerNumE\n_ZN9TNpcEvent18reviveOneSunflowerEv\n_ZN9TNpcEvent20initDownSunflowerNumEv\n_ZN9TNpcEvent14initNpcBuiltinEP15TSpcTypedBinaryI13TEventWatcherE", "");
@@ -6495,6 +6936,7 @@ public unsafe partial class TNpcEvent : global::SunNet.Engine.GameClass, IGameCl
     public static void initNpcBuiltin(global::SunNet.Engine.TSpcTypedBinary_TEventWatcher a1) { GameClass.CheckThread();  { ((delegate* unmanaged<nint, void>)L_.Function(3))(GameClass.To(a1)); } }
 }
 /// <summary>TNpcInbetween, 44 bytes.</summary>
+[global::SunNet.Engine.GameFunctions("execMotionBlend\t_ZN13TNpcInbetween15execMotionBlendEP6MActor\t\t0\t372\t\t\nexecPosInbetween\t_ZN13TNpcInbetween16execPosInbetweenEPN9JGeometry5TVec3IfEE\t\t0\t4\t\t")]
 public unsafe partial class TNpcInbetween : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.TNpcInbetween>
 {
     private static readonly ClassLayout L_ = new("TNpcInbetween", "13TNpcInbetween", 44, "mPosInbetweenFrame s32 0\nmMotionBlendFrame s32 4\nmPosInbetweenTimer s32 8\nmTargetPos JGeometry::TVec3<float> C\nmCurrentPos JGeometry::TVec3<float> 18\nmMotionBlendTimer s32 24\nmForcedBlendRatio f32 28", "_ZN13TNpcInbetween15execMotionBlendEP6MActor\n_ZN13TNpcInbetween16execPosInbetweenEPN9JGeometry5TVec3IfEE", "");
@@ -6607,6 +7049,7 @@ public unsafe partial class TNpcModelData : global::SunNet.Engine.GameClass, IGa
     public byte unk2B { get => *(byte*)Field(L_.Offset(5)); set => *(byte*)Field(L_.Offset(5)) = value; }
 }
 /// <summary>TNpcParams, 248 bytes.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN10TNpcParamsC4Ev\t\t0\t\t\t")]
 public unsafe partial class TNpcParams : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.TNpcParams>
 {
     private static readonly ClassLayout L_ = new("TNpcParams", "10TNpcParams", 248, "unk0 * 0\nunk4 * 8\nunk8 *[29] 10", "_ZN10TNpcParamsC4Ev", "");
@@ -6625,6 +7068,7 @@ public unsafe partial class TNpcParams : global::SunNet.Engine.GameClass, IGameC
     public PointerArray<global::SunNet.Engine.TNpcSaveIndividual> unk8 => new((nint)Field(L_.Offset(2)), 29);
 }
 /// <summary>TNpcParts, 200 bytes.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN9TNpcPartsC4EjPK13J3DGXColorS10P8TBaseNPC\t\t0\t18,66,17\t\t\naddJellyFishParts\t_ZN9TNpcParts17addJellyFishPartsEf\t\t0\t5\t\t\ngetPartsMActor\t_ZN9TNpcParts14getPartsMActorEii\t\t372\t7,7\t\t1: TNpcParts.setPartsAnmFrame\npartsFrameUpdate\t_ZN9TNpcParts16partsFrameUpdateEv\t\t0\t\t\t\npartsPerform\t_ZN9TNpcParts12partsPerformEjPN6JDrama9TGraphicsE\t\t0\t18,19\t\t\nsetPartsAnmFrame\t_ZN9TNpcParts16setPartsAnmFrameEf\t\t0\t5\t\t")]
 public unsafe partial class TNpcParts : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.TNpcParts>
 {
     private static readonly ClassLayout L_ = new("TNpcParts", "9TNpcParts", 200, "unk0 *[2][12] 0\nunk60 * C0", "_ZN9TNpcPartsC4EjPK13J3DGXColorS10P8TBaseNPC\n_ZN9TNpcParts17addJellyFishPartsEf\n_ZN9TNpcParts16setPartsAnmFrameEf\n_ZN9TNpcParts14getPartsMActorEii\n_ZN9TNpcParts16partsFrameUpdateEv\n_ZN9TNpcParts12partsPerformEjPN6JDrama9TGraphicsE", "");
@@ -6651,6 +7095,7 @@ public unsafe partial class TNpcParts : global::SunNet.Engine.GameClass, IGameCl
     public void partsPerform(uint a1, global::SunNet.Engine.JDrama.TGraphics a2) { { ((delegate* unmanaged<nint, uint, nint, void>)L_.Function(5))(Check(), a1, To(a2)); } }
 }
 /// <summary>TNpcSaveIndividual, 1816 bytes. It derives from TParams.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN18TNpcSaveIndividualC4EPKc\t\t0\t1\t\t")]
 public unsafe partial class TNpcSaveIndividual : global::SunNet.Engine.TParams, IGameClass<global::SunNet.Engine.TNpcSaveIndividual>
 {
     private static readonly ClassLayout L_ = new("TNpcSaveIndividual", "18TNpcSaveIndividual", 1816, "mSLBodyHeight TParamRT<float> 10\nmSLCursorHeight TParamRT<float> 38\nmSLLookatHeight TParamRT<float> 60\nmCircleShadowSize TParamRT<float> 88\nmSLDamageRadiusSmall TParamRT<float> B0\nmSLMinWalkAnmRate TParamRT<float> D8\nmSLMaxWalkAnmRate TParamRT<float> 100\nmSLMaxRunAnmRate TParamRT<float> 128\nmSLMinMarchSpeed TParamRT<float> 150\nmMaxMarchSpeed TParamRT<float> 178\nmSLMaxRunSpeed TParamRT<float> 1A0\nmSLRunAccel TParamRT<float> 1C8\nmMarchAccel TParamRT<float> 1F0\nmMarchDecrease TParamRT<float> 218\nmWalkTurnSpeed TParamRT<float> 240\nmWaitTurnSpeed TParamRT<float> 268\nmTurnAnmMinRate TParamRT<float> 290\nmTurnAnmMaxRate TParamRT<float> 2B8\nmTurnAnmRate TParamRT<float> 2E0\nmWaitAnmOffDist0 TParamRT<float> 308\nmWaitAnmOffDist1 TParamRT<float> 330\nmLodChangeDist TParamRT<float> 358\nmAllDLLockDist TParamRT<float> 380\nmNeckTurnSearchDist TParamRT<float> 3A8\nmNeckTurnSearchHeight TParamRT<float> 3D0\nmBodyTurnSearchDist TParamRT<float> 3F8\nmBodyTurnSearchHeight TParamRT<float> 420\nmBodyTurnSearchDegree TParamRT<float> 448\nmBodyTurnSearchAware TParamRT<float> 470\nmMadSearchDist TParamRT<float> 498\nmMadSearchHeight TParamRT<float> 4C0\nmMadSearchDegree TParamRT<float> 4E8\nmMadSearchAware TParamRT<float> 510\nmMadTurnSpeed TParamRT<float> 538\nmFirstStateTurnSpeed TParamRT<float> 560\nmUTurnSpeed TParamRT<float> 588\nmSinkSpeed TParamRT<float> 5B0\nmSinkHeight TParamRT<float> 5D8\nmPollutionMax TParamRT<unsigned_char> 600\nmPollutionCleanSpeed TParamRT<float> 628\nmNeckMinAngleX TParamRT<short_int> 650\nmNeckMaxAngleX TParamRT<short_int> 678\nmNeckMaxAngleY TParamRT<short_int> 6A0\nmNeckAngleXSpeed TParamRT<short_int> 6C8\nmNeckAngleYSpeed TParamRT<short_int> 6F0", "_ZN18TNpcSaveIndividualC4EPKc", "");
@@ -6753,6 +7198,7 @@ public unsafe partial class TNpcSaveIndividual : global::SunNet.Engine.TParams, 
     public global::SunNet.Engine.TParamRT_s16 mNeckAngleYSpeed => At<global::SunNet.Engine.TParamRT_s16>((nint)Field(L_.Offset(44)));
 }
 /// <summary>TNpcSaveNormal, 1296 bytes. It derives from TParams.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN14TNpcSaveNormalC4Ev\t\t0\t\t\t")]
 public unsafe partial class TNpcSaveNormal : global::SunNet.Engine.TParams, IGameClass<global::SunNet.Engine.TNpcSaveNormal>
 {
     private static readonly ClassLayout L_ = new("TNpcSaveNormal", "14TNpcSaveNormal", 1296, "mSLMarioTalkAcceptDegree TParamRT<float> 10\nmTalkAcceptDist TParamRT<float> 38\nmTalkAcceptHeight TParamRT<float> 60\nmTalkAcceptDegree TParamRT<float> 88\nmSLSitTalkAcceptDegree TParamRT<float> B0\nmSLSunflowerLTalkDist TParamRT<float> D8\nmSLThrowTalkAcceptDist TParamRT<float> 100\nmSLThrowTalkAcceptHeight TParamRT<float> 128\nmSLThrowStartFrame TParamRT<short_int> 150\nmSLTrampleShakeFrames TParamRT<short_int> 178\nmSLTrampleAmplitude TParamRT<float> 1A0\nmSLTrampleVelocity TParamRT<short_int> 1C8\nmSLTrampleToMadFrames TParamRT<short_int> 1F0\nmSLHeadHeightNormal TParamRT<float> 218\nmSLHeadHeightSandBomb TParamRT<float> 240\nmSLBlownVelocity TParamRT<float> 268\nmGravityY TParamRT<float> 290\nmMoveWalkAnmRateChase TParamRT<float> 2B8\nmStopWalkAnmRateChase TParamRT<float> 2E0\nmStopWalkAnmRateFrame TParamRT<int> 308\nmMotionBlendFrame TParamRT<int> 330\nmSLDanceAnmOffDist TParamRT<float> 358\nmThrowSpeedXZ TParamRT<float> 380\nmThrowSpeedY TParamRT<float> 3A8\nmPosInbetweenFrame TParamRT<int> 3D0\nmSLGraphWanderMinFrame TParamRT<short_int> 3F8\nmSLGraphWanderMaxFrame TParamRT<short_int> 420\nmSLGraphWaitMinFrame TParamRT<short_int> 448\nmSLGraphWaitMaxFrame TParamRT<short_int> 470\nmSLCleanEffectScale TParamRT<float> 498\nmSLSmokeRunMagnif TParamRT<float> 4C0\nmSLFireDecSpeed TParamRT<float> 4E8", "_ZN14TNpcSaveNormalC4Ev", "");
@@ -6829,6 +7275,7 @@ public unsafe partial class TNpcSaveNormal : global::SunNet.Engine.TParams, IGam
     public global::SunNet.Engine.TParamRT_f32 mSLFireDecSpeed => At<global::SunNet.Engine.TParamRT_f32>((nint)Field(L_.Offset(31)));
 }
 /// <summary>TNpcSaveStageFarClip, 536 bytes. It derives from TParams.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN20TNpcSaveStageFarClipC4Ev\t\t0\t\t\t")]
 public unsafe partial class TNpcSaveStageFarClip : global::SunNet.Engine.TParams, IGameClass<global::SunNet.Engine.TNpcSaveStageFarClip>
 {
     private static readonly ClassLayout L_ = new("TNpcSaveStageFarClip", "20TNpcSaveStageFarClip", 536, "mSLFarAirport TParamRT<float> 10\nmSLFarDolpicTown TParamRT<float> 38\nmSLFarBiancoHills TParamRT<float> 60\nmSLFarRiccoHarbor TParamRT<float> 88\nmSLFarMammaBeach TParamRT<float> B0\nmSLFarPinnaBeach TParamRT<float> D8\nmSLFarPinnaParco TParamRT<float> 100\nmSLFarSirenaBeach TParamRT<float> 128\nmSLFarHotelDelfino TParamRT<float> 150\nmSLFarMareVillage TParamRT<float> 178\nmSLFarMonteVillage TParamRT<float> 1A0\nmSLFarCoronaMountain TParamRT<float> 1C8\nmSLFarOthers TParamRT<float> 1F0", "_ZN20TNpcSaveStageFarClipC4Ev", "");
@@ -6883,6 +7330,7 @@ public unsafe partial class TNpcTakeData : global::SunNet.Engine.GameClass, IGam
     public CString unk4 { get => *(CString*)Field(L_.Offset(1)); set => *(CString*)Field(L_.Offset(1)) = value; }
 }
 /// <summary>TNpcThrow, 8 bytes.</summary>
+[global::SunNet.Engine.GameFunctions("throwMario\t_ZN9TNpcThrow10throwMarioEP9THitActor\t\t0\t218\t\t")]
 public unsafe partial class TNpcThrow : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.TNpcThrow>
 {
     private static readonly ClassLayout L_ = new("TNpcThrow", "9TNpcThrow", 8, "unk0 f32 0\nunk4 f32 4", "_ZN9TNpcThrow10throwMarioEP9THitActor", "");
@@ -6901,6 +7349,7 @@ public unsafe partial class TNpcThrow : global::SunNet.Engine.GameClass, IGameCl
     public void throwMario(global::SunNet.Engine.THitActor a1) { { ((delegate* unmanaged<nint, nint, void>)L_.Function(0))(Check(), To(a1)); } }
 }
 /// <summary>TNpcTrample, 8 bytes.</summary>
+[global::SunNet.Engine.GameFunctions("startTrample\t_ZN11TNpcTrample12startTrampleEv\t\t0\t\t\t\nupdateTrample\t_ZN11TNpcTrample13updateTrampleEfPf\t\t3\t5,8\t\t")]
 public unsafe partial class TNpcTrample : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.TNpcTrample>
 {
     private static readonly ClassLayout L_ = new("TNpcTrample", "11TNpcTrample", 8, "unk0 f32 0\nunk4 s16 4\nunk6 s16 6", "_ZN11TNpcTrample13msAmpDecreaseE\n_ZN11TNpcTrample12startTrampleEv\n_ZN11TNpcTrample13updateTrampleEfPf", "");

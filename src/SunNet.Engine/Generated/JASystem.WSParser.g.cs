@@ -275,6 +275,7 @@ public static unsafe class JASystemWSParserGlobals
     public static uint sUsedHeapSize { get => *(uint*)GameClass.StaticField(L_.Function(0)); set => *(uint*)GameClass.StaticField(L_.Function(0)) = value; }
 }
 /// <summary>The functions of the game that no class has.</summary>
+[global::SunNet.Engine.GameFunctions("createBasicWaveBank\t_ZN8JASystem8WSParser19createBasicWaveBankEPv\ts\t1078\t53\t\t\ncreateSimpleWaveBank\t_ZN8JASystem8WSParser20createSimpleWaveBankEPv\ts\t1078\t53\t\t\ngetGroupCount\t_ZN8JASystem8WSParser13getGroupCountEPv\ts\t18\t53\t\t\ngetUsedHeapSize\t_ZN8JASystem8WSParser15getUsedHeapSizeEv\ts\t18\t\t\t")]
 public static unsafe class JASystemWSParserFunctions
 {
     private static readonly ClassLayout L_ = new("", "", 0, "", "_ZN8JASystem8WSParser19createBasicWaveBankEPv\n_ZN8JASystem8WSParser20createSimpleWaveBankEPv\n_ZN8JASystem8WSParser13getGroupCountEPv\n_ZN8JASystem8WSParser15getUsedHeapSizeEv", "");

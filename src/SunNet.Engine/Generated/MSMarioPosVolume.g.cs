@@ -8,6 +8,7 @@ using System.Runtime.InteropServices;
 namespace SunNet.Engine.MSMarioPosVolume;
 
 /// <summary>The functions of the game that no class has.</summary>
+[global::SunNet.Engine.GameFunctions("getDistFromMario\t_ZN16MSMarioPosVolume16getDistFromMarioERK3Vec\ts\t5\t2\t\t")]
 public static unsafe class MSMarioPosVolumeFunctions
 {
     private static readonly ClassLayout L_ = new("", "", 0, "", "_ZN16MSMarioPosVolume16getDistFromMarioERK3Vec", "");

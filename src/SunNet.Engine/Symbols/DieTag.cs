@@ -18,6 +18,7 @@ internal enum DieTag
     UnionType = 0x17,
     UnspecifiedParameters = 0x18,
     Inheritance = 0x1C,
+    InlinedSubroutine = 0x1D,
     PointerToMemberType = 0x1F,
     SubrangeType = 0x21,
     BaseType = 0x24,

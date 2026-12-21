@@ -5,7 +5,7 @@ using SunNet.Engine.Symbols;
 namespace SunNet.EngineBindings;
 
 /// <summary>Writes the C# class of one of the game's, with those inside of it.</summary>
-internal sealed class ClassWriter(Catalog catalog, TypeMap types)
+internal sealed class ClassWriter(Catalog catalog, TypeMap types, FunctionWriter functions, HookTable hooks)
 {
     // What the base of all has: a member of this name in the game gets a line under it.
     private static readonly string[] Reserved =
@@ -15,7 +15,7 @@ internal sealed class ClassWriter(Catalog catalog, TypeMap types)
         "Finalize", "Items", "ReferenceEquals", "SunNet", "System",
     ];
 
-    private readonly FunctionWriter _functions = new(types);
+    private readonly FunctionWriter _functions = functions;
 
     /// <summary>The classes and enums inside of others, by the C# name of the one they are in.</summary>
     public ILookup<string, string> Inside { get; init; } = Array.Empty<string>().ToLookup(n => n);
@@ -61,6 +61,7 @@ internal sealed class ClassWriter(Catalog catalog, TypeMap types)
         var text = new StringBuilder();
         string bases = model.Bases.Count > 0 ? $" It derives from {Xml(string.Join(", ", model.Bases.Select(b => b.Name)))}." : "";
         _ = text.Append(indent).AppendLine($"/// <summary>{Xml(model.Name)}, {model.Size} bytes.{bases}</summary>")
+            .Append(hooks.Write(model, indent).ReplaceLineEndings())
             .Append(indent).AppendLine($"public unsafe partial class {name} : {(parent is null ? "global::SunNet.Engine.GameClass" : types.Class(parent.Name))}, IGameClass<{layout}>")
             .Append(indent).AppendLine("{")
             .Append(inner).AppendLine($"private static readonly ClassLayout L_ = new(\"{model.Name}\", \"{Mangling.Find(model)}\", {model.Size}, {fields}, {functions}, {slots});")
@@ -101,7 +102,7 @@ internal sealed class ClassWriter(Catalog catalog, TypeMap types)
 
         return body.Length == 0 ? "" : $$"""
             /// <summary>{{summary}}</summary>
-            public static unsafe class {{name}}
+            {{hooks.Write(methods.Select(m => m with { Name = Names.Split(m.Name)[^1] }), "")}}public static unsafe class {{name}}
             {
                 private static readonly ClassLayout L_ = new("", "", 0, "", {{functions}}, "");
             {{body}}}

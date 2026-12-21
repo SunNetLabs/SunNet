@@ -101,9 +101,8 @@ internal sealed class FunctionWriter(TypeMap types)
 
     public string? ReturnType(MethodModel method) => types.Return(method.Returns)?.Type;
 
-    private static string Put(string text, string name) => text.Replace("$", name, StringComparison.Ordinal);
-
-    private List<(string Name, Passing Way)>? Pass(MethodModel method)
+    /// <summary>The parameters, or null when C# cannot give one.</summary>
+    public List<(string Name, Passing Way)>? Pass(MethodModel method)
     {
         var all = new List<(string, Passing)>();
         var names = new HashSet<string>(StringComparer.Ordinal);
@@ -120,4 +119,6 @@ internal sealed class FunctionWriter(TypeMap types)
 
         return all;
     }
+
+    private static string Put(string text, string name) => text.Replace("$", name, StringComparison.Ordinal);
 }

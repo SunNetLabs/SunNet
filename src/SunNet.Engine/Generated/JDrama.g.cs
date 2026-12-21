@@ -8,6 +8,7 @@ using System.Runtime.InteropServices;
 namespace SunNet.Engine.JDrama;
 
 /// <summary>JDrama::TActor, 88 bytes. It derives from JDrama::TPlacement, JStage::TActor.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN6JDrama6TActorC4EPKc\t\t0\t1\t\t10: JDrama.TNameRefGen.getNameRef, TBGPolDrop.TBGPolDrop, THideObjInfo.THideObjInfo\nJSGGetRotation\t_ZNK6JDrama6TActor14JSGGetRotationEP3Vec\t\t0\t4\t\t\nJSGGetScaling\t_ZNK6JDrama6TActor13JSGGetScalingEP3Vec\t\t0\t4\t\t\nJSGGetTranslation\t_ZNK6JDrama6TActor17JSGGetTranslationEP3Vec\t\t0\t4\t\t\nJSGSetRotation\t_ZN6JDrama6TActor14JSGSetRotationERK3Vec\t\t0\t2\t\t\nJSGSetScaling\t_ZN6JDrama6TActor13JSGSetScalingERK3Vec\t\t0\t2\t\t\nJSGSetTranslation\t_ZN6JDrama6TActor17JSGSetTranslationERK3Vec\t\t0\t2\t\t\ngetType\t_ZNK6JDrama6TActor7getTypeEv\t\t7\t\t\t\nissueGXLight\t_ZN6JDrama6TActor12issueGXLightEjPNS_9TGraphicsE\t\t0\t18,19\t\t1: JDrama.TActor.perform\nload\t_ZN6JDrama6TActor4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nperform\t_ZN6JDrama6TActor7performEjPNS_9TGraphicsE\t\t0\t18,19\t\t1: JDrama.TActor.issueGXLight")]
 public unsafe partial class TActor : global::SunNet.Engine.JDrama.TPlacement, IGameClass<global::SunNet.Engine.JDrama.TActor>
 {
     private static readonly ClassLayout L_ = new("JDrama::TActor", "N6JDrama6TActorE", 88, "mScaling JGeometry::TVec3<float> 30\nmRotation JGeometry::TVec3<float> 3C\nunk3C * 48\nunk40 * 50", "_ZN6JDrama6TActorC4EPKc\n_ZN6JDrama6TActor12issueGXLightEjPNS_9TGraphicsE", "_ZNK6JDrama6TActor17JSGGetTranslationEP3Vec\n_ZN6JDrama6TActor17JSGSetTranslationERK3Vec\n_ZNK6JDrama6TActor13JSGGetScalingEP3Vec\n_ZN6JDrama6TActor13JSGSetScalingERK3Vec\n_ZNK6JDrama6TActor14JSGGetRotationEP3Vec\n_ZN6JDrama6TActor14JSGSetRotationERK3Vec");
@@ -51,6 +52,7 @@ public unsafe partial class TActor : global::SunNet.Engine.JDrama.TPlacement, IG
     [UnmanagedCallersOnly] private static void JSGSetRotation_238(nint self_, nint a1) { try { Called<global::SunNet.Engine.JDrama.TActor>(self_).JSGSetRotation(*(Vector3*)a1); } catch (Exception e_) { Failed(self_, "JSGSetRotation", e_); } }
 }
 /// <summary>JDrama::TAmbAry, 40 bytes. It derives from JDrama::TViewObj.</summary>
+[global::SunNet.Engine.GameFunctions("load\t_ZN6JDrama7TAmbAry4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nperform\t_ZN6JDrama7TAmbAry7performEjPNS_9TGraphicsE\t\t0\t18,19\t\t\nsearchF\t_ZN6JDrama7TAmbAry7searchFEtPKc\t\t201\t26,1\t\t\nsetAmbNum\t_ZN6JDrama7TAmbAry9setAmbNumEi\t\t0\t7\t\t")]
 public unsafe partial class TAmbAry : global::SunNet.Engine.JDrama.TViewObj, IGameClass<global::SunNet.Engine.JDrama.TAmbAry>
 {
     private static readonly ClassLayout L_ = new("JDrama::TAmbAry", "N6JDrama7TAmbAryE", 40, "mAmbColors * 18\nmAmbColorCount s32 20", "_ZN6JDrama7TAmbAry9setAmbNumEi", "");
@@ -69,6 +71,7 @@ public unsafe partial class TAmbAry : global::SunNet.Engine.JDrama.TViewObj, IGa
     public void setAmbNum(int a1) { { ((delegate* unmanaged<nint, int, void>)L_.Function(0))(Check(), a1); } }
 }
 /// <summary>JDrama::TAmbColor, 40 bytes. It derives from JDrama::TViewObj, JStage::TAmbientLight.</summary>
+[global::SunNet.Engine.GameFunctions("JSGGetColor\t_ZNK6JDrama9TAmbColor11JSGGetColorEv\t\t24\t\t\t\nJSGSetColor\t_ZN6JDrama9TAmbColor11JSGSetColorE8_GXColor\t\t0\t24\t\t\nload\t_ZN6JDrama9TAmbColor4loadER20JSUMemoryInputStream\t\t0\t200\t\t1: JDrama.TAmbAry.load\nperform\t_ZN6JDrama9TAmbColor7performEjPNS_9TGraphicsE\t\t0\t18,19\t\t")]
 public unsafe partial class TAmbColor : global::SunNet.Engine.JDrama.TViewObj, IGameClass<global::SunNet.Engine.JDrama.TAmbColor>
 {
     private static readonly ClassLayout L_ = new("JDrama::TAmbColor", "N6JDrama9TAmbColorE", 40, "mColor JUtility::TColor 20", "", "_ZNK6JDrama9TAmbColor11JSGGetColorEv\n_ZN6JDrama9TAmbColor11JSGSetColorE8_GXColor");
@@ -92,6 +95,7 @@ public unsafe partial class TAmbColor : global::SunNet.Engine.JDrama.TViewObj, I
     [UnmanagedCallersOnly] private static void JSGSetColor_240(nint self_, uint a1) { try { Called<global::SunNet.Engine.JDrama.TAmbColor>(self_).JSGSetColor(*(GXColor*)&a1); } catch (Exception e_) { Failed(self_, "JSGSetColor", e_); } }
 }
 /// <summary>JDrama::TCamera, 64 bytes. It derives from JDrama::TPlacement, JStage::TCamera.</summary>
+[global::SunNet.Engine.GameFunctions("JSGGetFlag\t_ZNK6JDrama7TCamera10JSGGetFlagEv\t\t18\t\t\t\nJSGGetProjectionFar\t_ZNK6JDrama7TCamera19JSGGetProjectionFarEv\t\t5\t\t\t\nJSGGetProjectionNear\t_ZNK6JDrama7TCamera20JSGGetProjectionNearEv\t\t5\t\t\t\nJSGSetFlag\t_ZN6JDrama7TCamera10JSGSetFlagEj\t\t0\t18\t\t\nJSGSetProjectionFar\t_ZN6JDrama7TCamera19JSGSetProjectionFarEf\t\t0\t5\t\t\nJSGSetProjectionNear\t_ZN6JDrama7TCamera20JSGSetProjectionNearEf\t\t0\t5\t\t\ngetType\t_ZNK6JDrama7TCamera7getTypeEv\t\t7\t\t\t")]
 public unsafe partial class TCamera : global::SunNet.Engine.JDrama.TPlacement, IGameClass<global::SunNet.Engine.JDrama.TCamera>
 {
     private static readonly ClassLayout L_ = new("JDrama::TCamera", "N6JDrama7TCameraE", 64, "mFlag JDrama::TFlagT<short_unsigned_int> 30\nmNear f32 34\nmFar f32 38", "", "_ZNK6JDrama7TCamera10JSGGetFlagEv\n_ZN6JDrama7TCamera10JSGSetFlagEj\n_ZNK6JDrama7TCamera20JSGGetProjectionNearEv\n_ZN6JDrama7TCamera20JSGSetProjectionNearEf\n_ZNK6JDrama7TCamera19JSGGetProjectionFarEv\n_ZN6JDrama7TCamera19JSGSetProjectionFarEf");
@@ -147,6 +151,7 @@ public unsafe partial class TCharacter : global::SunNet.Engine.JDrama.TNameRef, 
     [UnmanagedCallersOnly] private static nint getRes_247(nint self_, nint a1) { try { return Called<global::SunNet.Engine.JDrama.TCharacter>(self_).getRes(new CString(a1)); } catch (Exception e_) { Failed(self_, "getRes", e_); return default; } }
 }
 /// <summary>JDrama::TDStageDisp, 48 bytes. It derives from JDrama::TViewConnecter.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN6JDrama11TDStageDispC4EPKcNS_6TFlagTItEE\t\t0\t1,202\t\t\ngetEfbCtrlDisp\t_ZNK6JDrama11TDStageDisp14getEfbCtrlDispEv\t\t203\t\t\t\ngetEfbCtrlDisp\t_ZN6JDrama11TDStageDisp14getEfbCtrlDispEv\t\t203\t\t\t")]
 public unsafe partial class TDStageDisp : global::SunNet.Engine.JDrama.TViewConnecter, IGameClass<global::SunNet.Engine.JDrama.TDStageDisp>
 {
     private static readonly ClassLayout L_ = new("JDrama::TDStageDisp", "N6JDrama11TDStageDispE", 48, "", "_ZN6JDrama11TDStageDispC4EPKcNS_6TFlagTItEE\n_ZNK6JDrama11TDStageDisp14getEfbCtrlDispEv", "");
@@ -161,6 +166,7 @@ public unsafe partial class TDStageDisp : global::SunNet.Engine.JDrama.TViewConn
     public global::SunNet.Engine.JDrama.TEfbCtrlDisp getEfbCtrlDisp() { { return At<global::SunNet.Engine.JDrama.TEfbCtrlDisp>(((delegate* unmanaged<nint, nint>)L_.Function(1))(Check())); } }
 }
 /// <summary>JDrama::TDStageGroup, 80 bytes. It derives from JDrama::TViewObjPtrListT&lt;JDrama::TViewObj, JDrama::TViewObj&gt;.</summary>
+[global::SunNet.Engine.GameFunctions("perform\t_ZN6JDrama12TDStageGroup7performEjPNS_9TGraphicsE\t\t0\t18,19\t\t")]
 public unsafe partial class TDStageGroup : global::SunNet.Engine.JDrama.TViewObjPtrListT_TViewObj_TViewObj, IGameClass<global::SunNet.Engine.JDrama.TDStageGroup>
 {
     private static readonly ClassLayout L_ = new("JDrama::TDStageGroup", "N6JDrama12TDStageGroupE", 80, "unk20 JDrama::TFrmGXSet 30", "", "");
@@ -175,6 +181,7 @@ public unsafe partial class TDStageGroup : global::SunNet.Engine.JDrama.TViewObj
     public global::SunNet.Engine.JDrama.TFrmGXSet unk20 => At<global::SunNet.Engine.JDrama.TFrmGXSet>((nint)Field(L_.Offset(0)));
 }
 /// <summary>JDrama::TDStageTex, 24 bytes. It derives from JDrama::TViewObj.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN6JDrama10TDStageTexC4EPKcNS_6TFlagTItEE\t\t0\t1,202\t\t\ngetClearColor\t_ZN6JDrama10TDStageTex13getClearColorEv\t\t0\t\t\t\ngetClearZ\t_ZN6JDrama10TDStageTex9getClearZEv\t\t0\t\t\t\ngetDstSize\t_ZNK6JDrama10TDStageTex10getDstSizeEv\t\t0\t\t\t\ngetImgPtr\t_ZNK6JDrama10TDStageTex9getImgPtrEv\t\t0\t\t\t\ngetSrcRect\t_ZNK6JDrama10TDStageTex10getSrcRectEv\t\t0\t\t\t\ngetTexFmt\t_ZNK6JDrama10TDStageTex9getTexFmtEv\t\t0\t\t\t\nsetClearColor\t_ZN6JDrama10TDStageTex13setClearColorEN8JUtility6TColorE\t\t0\t24\t\t\nsetClearZ\t_ZN6JDrama10TDStageTex9setClearZEj\t\t0\t18\t\t\nsetDstSize\t_ZN6JDrama10TDStageTex10setDstSizeERKNS_5TSizeE\t\t0\t204\t\t\nsetImgPtr\t_ZN6JDrama10TDStageTex9setImgPtrEPv\t\t0\t53\t\t\nsetSrcRect\t_ZN6JDrama10TDStageTex10setSrcRectERKNS_5TRectE\t\t0\t205\t\t\nsetTexAttb\t_ZN6JDrama10TDStageTex10setTexAttbERK9_GXTexObj\t\t0\t206\t\t\nsetTexFmt\t_ZN6JDrama10TDStageTex9setTexFmtE9_GXTexFmt\t\t0\t207\t\t")]
 public unsafe partial class TDStageTex : global::SunNet.Engine.JDrama.TViewObj, IGameClass<global::SunNet.Engine.JDrama.TDStageTex>
 {
     private static readonly ClassLayout L_ = new("JDrama::TDStageTex", "N6JDrama10TDStageTexE", 24, "", "_ZN6JDrama10TDStageTexC4EPKcNS_6TFlagTItEE\n_ZN6JDrama10TDStageTex13getClearColorEv\n_ZN6JDrama10TDStageTex13setClearColorEN8JUtility6TColorE\n_ZN6JDrama10TDStageTex9getClearZEv\n_ZN6JDrama10TDStageTex9setClearZEj\n_ZNK6JDrama10TDStageTex10getSrcRectEv\n_ZN6JDrama10TDStageTex10setSrcRectERKNS_5TRectE\n_ZNK6JDrama10TDStageTex9getImgPtrEv\n_ZN6JDrama10TDStageTex9setImgPtrEPv\n_ZNK6JDrama10TDStageTex9getTexFmtEv\n_ZN6JDrama10TDStageTex9setTexFmtE9_GXTexFmt\n_ZNK6JDrama10TDStageTex10getDstSizeEv\n_ZN6JDrama10TDStageTex10setDstSizeERKNS_5TSizeE\n_ZN6JDrama10TDStageTex10setTexAttbERK9_GXTexObj", "");
@@ -213,6 +220,7 @@ public unsafe partial class TDStageTex : global::SunNet.Engine.JDrama.TViewObj, 
     public void setTexAttb(global::SunNet.Engine._GXTexObj a1) { { ((delegate* unmanaged<nint, nint, void>)L_.Function(13))(Check(), To(a1)); } }
 }
 /// <summary>JDrama::TDirector, 48 bytes. It derives from JDrama::TNameRef, JStage::TSystem.</summary>
+[global::SunNet.Engine.GameFunctions("JSGFindObject\t_ZNK6JDrama9TDirector13JSGFindObjectEPKcN6JStage8TEObjectE\t\t208\t1,209\t\t\ndirect\t_ZN6JDrama9TDirector6directEv\t\t7\t\t\t\nsearchF\t_ZN6JDrama9TDirector7searchFEtPKc\t\t201\t26,1\t\t")]
 public unsafe partial class TDirector : global::SunNet.Engine.JDrama.TNameRef, IGameClass<global::SunNet.Engine.JDrama.TDirector>
 {
     private static readonly ClassLayout L_ = new("JDrama::TDirector", "N6JDrama9TDirectorE", 48, "unk10 * 20\nunk14 * 28", "", "_ZN6JDrama9TDirector6directEv\n_ZNK6JDrama9TDirector13JSGFindObjectEPKcN6JStage8TEObjectE");
@@ -238,6 +246,7 @@ public unsafe partial class TDirector : global::SunNet.Engine.JDrama.TNameRef, I
     [UnmanagedCallersOnly] private static nint JSGFindObject_249(nint self_, nint a1, uint a2) { try { return To(Called<global::SunNet.Engine.JDrama.TDirector>(self_).JSGFindObject(new CString(a1), (global::SunNet.Engine.JStage.TEObject)a2)); } catch (Exception e_) { Failed(self_, "JSGFindObject", e_); return default; } }
 }
 /// <summary>JDrama::TDisplay, 128 bytes.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN6JDrama8TDisplayC4EtPvS1_RK16_GXRenderModeObj\t\t0\t26,53,53,210\t\t\nendRendering\t_ZN6JDrama8TDisplay12endRenderingEv\t\t0\t\t\t\nstartRendering\t_ZN6JDrama8TDisplay14startRenderingEv\t\t0\t\t\t")]
 public unsafe partial class TDisplay : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.JDrama.TDisplay>
 {
     private static readonly ClassLayout L_ = new("JDrama::TDisplay", "N6JDrama8TDisplayE", 128, "unk4 *[2] 8\nunkC u16 18\nunk10 _GXRenderModeObj 1C\nunk4C u16 58\nunk50 enum 5C\nunk54 enum 60\nmFrameBufferClearColor JUtility::TColor 64\nmFrameBufferClearZ u32 68\nunk60 * 70\nunk64 JDrama::TFlagT<short_unsigned_int> 78", "_ZN6JDrama8TDisplayC4EtPvS1_RK16_GXRenderModeObj", "_ZN6JDrama8TDisplay14startRenderingEv\n_ZN6JDrama8TDisplay12endRenderingEv");
@@ -277,6 +286,7 @@ public unsafe partial class TDisplay : global::SunNet.Engine.GameClass, IGameCla
     [UnmanagedCallersOnly] private static void endRendering_251(nint self_) { try { Called<global::SunNet.Engine.JDrama.TDisplay>(self_).endRendering(); } catch (Exception e_) { Failed(self_, "endRendering", e_); } }
 }
 /// <summary>JDrama::TDrawBufObj, 40 bytes. It derives from JDrama::TViewObj.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN6JDrama11TDrawBufObjC4Ev\t\t0\t\t\t\n.ctor\t_ZN6JDrama11TDrawBufObjC4EjjPKc\t\t0\t18,18,1\t\t\nload\t_ZN6JDrama11TDrawBufObj4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nperform\t_ZN6JDrama11TDrawBufObj7performEjPNS_9TGraphicsE\t\t0\t18,19\t\t")]
 public unsafe partial class TDrawBufObj : global::SunNet.Engine.JDrama.TViewObj, IGameClass<global::SunNet.Engine.JDrama.TDrawBufObj>
 {
     private static readonly ClassLayout L_ = new("JDrama::TDrawBufObj", "N6JDrama11TDrawBufObjE", 40, "mDrawBuffer * 18\nmDrawBufferSize u32 20\nunk18 u32 24", "_ZN6JDrama11TDrawBufObjC4Ev\n_ZN6JDrama11TDrawBufObjC4EjjPKc", "");
@@ -297,6 +307,7 @@ public unsafe partial class TDrawBufObj : global::SunNet.Engine.JDrama.TViewObj,
     public uint unk18 { get => *(uint*)Field(L_.Offset(2)); set => *(uint*)Field(L_.Offset(2)) = value; }
 }
 /// <summary>JDrama::TEfbCtrl, 40 bytes. It derives from JDrama::TViewObj.</summary>
+[global::SunNet.Engine.GameFunctions("perform\t_ZN6JDrama8TEfbCtrl7performEjPNS_9TGraphicsE\t\t0\t18,19\t\t2: JDrama.TEfbCtrlDisp.perform, JDrama.TEfbCtrlTex.perform\nsetSrcRect\t_ZN6JDrama8TEfbCtrl10setSrcRectERKNS_5TRectE\t\t0\t205\t\t")]
 public unsafe partial class TEfbCtrl : global::SunNet.Engine.JDrama.TViewObj, IGameClass<global::SunNet.Engine.JDrama.TEfbCtrl>
 {
     private static readonly ClassLayout L_ = new("JDrama::TEfbCtrl", "N6JDrama8TEfbCtrlE", 40, "unk10 JDrama::TRect 14\nunk20 JDrama::TFlagT<short_unsigned_int> 24", "_ZN6JDrama8TEfbCtrl10setSrcRectERKNS_5TRectE", "");
@@ -315,6 +326,7 @@ public unsafe partial class TEfbCtrl : global::SunNet.Engine.JDrama.TViewObj, IG
     public void setSrcRect(global::SunNet.Engine.JDrama.TRect a1) { { ((delegate* unmanaged<nint, nint, void>)L_.Function(0))(Check(), To(a1)); } }
 }
 /// <summary>JDrama::TEfbCtrlDisp, 40 bytes. It derives from JDrama::TEfbCtrl.</summary>
+[global::SunNet.Engine.GameFunctions("perform\t_ZN6JDrama12TEfbCtrlDisp7performEjPNS_9TGraphicsE\t\t0\t18,19\t\t\nsetSrcRect\t_ZN6JDrama12TEfbCtrlDisp10setSrcRectERK16_GXRenderModeObj\t\t0\t210\t\t")]
 public unsafe partial class TEfbCtrlDisp : global::SunNet.Engine.JDrama.TEfbCtrl, IGameClass<global::SunNet.Engine.JDrama.TEfbCtrlDisp>
 {
     private static readonly ClassLayout L_ = new("JDrama::TEfbCtrlDisp", "N6JDrama12TEfbCtrlDispE", 40, "", "_ZN6JDrama12TEfbCtrlDisp10setSrcRectERK16_GXRenderModeObj", "");
@@ -329,6 +341,7 @@ public unsafe partial class TEfbCtrlDisp : global::SunNet.Engine.JDrama.TEfbCtrl
     public void setSrcRect(global::SunNet.Engine._GXRenderModeObj a1) { { ((delegate* unmanaged<nint, nint, void>)L_.Function(0))(Check(), To(a1)); } }
 }
 /// <summary>JDrama::TEfbCtrlTex, 88 bytes. It derives from JDrama::TEfbCtrl.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN6JDrama11TEfbCtrlTexC4EPKcNS_6TFlagTItEE\t\t0\t1,202\t\t\nperform\t_ZN6JDrama11TEfbCtrlTex7performEjPNS_9TGraphicsE\t\t0\t18,19\t\t\nsetTexAttb\t_ZN6JDrama11TEfbCtrlTex10setTexAttbERK9_GXTexObj\t\t0\t206\t\t")]
 public unsafe partial class TEfbCtrlTex : global::SunNet.Engine.JDrama.TEfbCtrl, IGameClass<global::SunNet.Engine.JDrama.TEfbCtrlTex>
 {
     private static readonly ClassLayout L_ = new("JDrama::TEfbCtrlTex", "N6JDrama11TEfbCtrlTexE", 88, "mSize JDrama::TSize 28\nmImagePtr * 30\nmTexFmt enum 38\nmFbClamp enum 3C\nmClearColor JUtility::TColor 40\nmClearZ u32 44\nmSamplePattern * 48\nmVFilter * 50", "_ZN6JDrama11TEfbCtrlTexC4EPKcNS_6TFlagTItEE\n_ZN6JDrama11TEfbCtrlTex10setTexAttbERK9_GXTexObj", "");
@@ -387,6 +400,7 @@ public unsafe partial class TFlagT_u32 : global::SunNet.Engine.GameClass, IGameC
     public uint mValue { get => *(uint*)Field(L_.Offset(0)); set => *(uint*)Field(L_.Offset(0)) = value; }
 }
 /// <summary>JDrama::TFrmGXSet, 32 bytes. It derives from JDrama::TViewObj.</summary>
+[global::SunNet.Engine.GameFunctions("perform\t_ZN6JDrama9TFrmGXSet7performEjPNS_9TGraphicsE\t\t0\t18,19\t\t")]
 public unsafe partial class TFrmGXSet : global::SunNet.Engine.JDrama.TViewObj, IGameClass<global::SunNet.Engine.JDrama.TFrmGXSet>
 {
     private static readonly ClassLayout L_ = new("JDrama::TFrmGXSet", "N6JDrama9TFrmGXSetE", 32, "unk10 * 18", "", "");
@@ -401,6 +415,7 @@ public unsafe partial class TFrmGXSet : global::SunNet.Engine.JDrama.TViewObj, I
     public global::SunNet.Engine.JDrama.TDisplay unk10 { get => At<global::SunNet.Engine.JDrama.TDisplay>(*(nint*)Field(L_.Offset(0))); set => *(nint*)Field(L_.Offset(0)) = To(value); }
 }
 /// <summary>JDrama::TGraphics, 264 bytes.</summary>
+[global::SunNet.Engine.GameFunctions("setViewport\t_ZN6JDrama9TGraphics11setViewportERKNS_5TRectEff\t\t0\t205,5,5\t\t")]
 public unsafe partial class TGraphics : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.JDrama.TGraphics>
 {
     private static readonly ClassLayout L_ = new("JDrama::TGraphics", "N6JDrama9TGraphicsE", 264, "unk0 u16 0\nunk2 u16 2\nmFrameBuffer * 8\nmRenderMode _GXRenderModeObj 10\nmDisplayRect JDrama::TRect 4C\nmViewportRect JDrama::TRect 5C\nmScissorRect JDrama::TRect 6C\nmProjMtx JGeometry::TProjection3<JGeometry::TMatrix44<JGeometry::SMatrix44C<float>_>_> 7C\nmViewMtx JGeometry::TPosition3<JGeometry::TMatrix34<JGeometry::SMatrix34C<float>_>_> BC\nunkE4 u32 EC\nmNearPlane f32 F0\nmFarPlane f32 F4\nmFBClamp enum F8\nmClearColor JUtility::TColor FC\nmClearZ u32 100\nunkFC JDrama::TFlagT<short_unsigned_int> 104\nunkFE u16 106", "_ZN6JDrama9TGraphics11setViewportERKNS_5TRectEff", "");
@@ -463,6 +478,7 @@ public unsafe partial class TIdxLight : global::SunNet.Engine.JDrama.TLight, IGa
     public uint unk68 { get => *(uint*)Field(L_.Offset(0)); set => *(uint*)Field(L_.Offset(0)) = value; }
 }
 /// <summary>JDrama::TLight, 120 bytes. It derives from JDrama::TPlacement, JStage::TLight.</summary>
+[global::SunNet.Engine.GameFunctions("JSGGetColor\t_ZNK6JDrama6TLight11JSGGetColorEv\t\t24\t\t\t\nJSGGetLightType\t_ZNK6JDrama6TLight15JSGGetLightTypeEv\t\t211\t\t\t\nJSGGetPosition\t_ZNK6JDrama6TLight14JSGGetPositionEP3Vec\t\t0\t4\t\t\nJSGSetColor\t_ZN6JDrama6TLight11JSGSetColorE8_GXColor\t\t0\t24\t\t\nJSGSetLightType\t_ZN6JDrama6TLight15JSGSetLightTypeEN6JStage7TELightE\t\t0\t211\t\t\nJSGSetPosition\t_ZN6JDrama6TLight14JSGSetPositionERK3Vec\t\t0\t2\t\t\ncorrect\t_ZNK6JDrama6TLight7correctEPNS_9TGraphicsE\t\t0\t19\t\t2: JDrama.TLight.perform, JDrama.TLightAry.perform\nload\t_ZN6JDrama6TLight4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nperform\t_ZN6JDrama6TLight7performEjPNS_9TGraphicsE\t\t0\t18,19\t\t")]
 public unsafe partial class TLight : global::SunNet.Engine.JDrama.TPlacement, IGameClass<global::SunNet.Engine.JDrama.TLight>
 {
     private static readonly ClassLayout L_ = new("JDrama::TLight", "N6JDrama6TLightE", 120, "unk24 _GXLightObj 30\nmLightType enum 70", "_ZNK6JDrama6TLight7correctEPNS_9TGraphicsE", "_ZNK6JDrama6TLight15JSGGetLightTypeEv\n_ZN6JDrama6TLight15JSGSetLightTypeEN6JStage7TELightE\n_ZNK6JDrama6TLight14JSGGetPositionEP3Vec\n_ZN6JDrama6TLight14JSGSetPositionERK3Vec\n_ZNK6JDrama6TLight11JSGGetColorEv\n_ZN6JDrama6TLight11JSGSetColorE8_GXColor");
@@ -502,6 +518,7 @@ public unsafe partial class TLight : global::SunNet.Engine.JDrama.TPlacement, IG
     public void correct(global::SunNet.Engine.JDrama.TGraphics a1) { { ((delegate* unmanaged<nint, nint, void>)L_.Function(0))(Check(), To(a1)); } }
 }
 /// <summary>JDrama::TLightAry, 40 bytes. It derives from JDrama::TViewObj.</summary>
+[global::SunNet.Engine.GameFunctions("load\t_ZN6JDrama9TLightAry4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nperform\t_ZN6JDrama9TLightAry7performEjPNS_9TGraphicsE\t\t0\t18,19\t\t\nsearchF\t_ZN6JDrama9TLightAry7searchFEtPKc\t\t201\t26,1\t\t\nsetLightNum\t_ZN6JDrama9TLightAry11setLightNumEi\t\t0\t7\t\t")]
 public unsafe partial class TLightAry : global::SunNet.Engine.JDrama.TViewObj, IGameClass<global::SunNet.Engine.JDrama.TLightAry>
 {
     private static readonly ClassLayout L_ = new("JDrama::TLightAry", "N6JDrama9TLightAryE", 40, "mLights * 18\nmLightCount s32 20", "_ZN6JDrama9TLightAry11setLightNumEi", "");
@@ -520,6 +537,7 @@ public unsafe partial class TLightAry : global::SunNet.Engine.JDrama.TViewObj, I
     public void setLightNum(int a1) { { ((delegate* unmanaged<nint, int, void>)L_.Function(0))(Check(), a1); } }
 }
 /// <summary>JDrama::TLightMap, 32 bytes. It derives from JDrama::TViewObj.</summary>
+[global::SunNet.Engine.GameFunctions("load\t_ZN6JDrama9TLightMap4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nperform\t_ZN6JDrama9TLightMap7performEjPNS_9TGraphicsE\t\t0\t18,19\t\t")]
 public unsafe partial class TLightMap : global::SunNet.Engine.JDrama.TViewObj, IGameClass<global::SunNet.Engine.JDrama.TLightMap>
 {
     private static readonly ClassLayout L_ = new("JDrama::TLightMap", "N6JDrama9TLightMapE", 32, "mLightInfoCount s32 14\nmLightInfos * 18", "", "");
@@ -552,6 +570,7 @@ public unsafe partial class TLightMap : global::SunNet.Engine.JDrama.TViewObj, I
     }
 }
 /// <summary>JDrama::TLookAtCamera, 96 bytes. It derives from JDrama::TCamera.</summary>
+[global::SunNet.Engine.GameFunctions("JSGGetProjectionAspect\t_ZNK6JDrama13TLookAtCamera22JSGGetProjectionAspectEv\t\t5\t\t\t\nJSGGetProjectionFovy\t_ZNK6JDrama13TLookAtCamera20JSGGetProjectionFovyEv\t\t5\t\t\t\nJSGGetProjectionType\t_ZNK6JDrama13TLookAtCamera20JSGGetProjectionTypeEv\t\t212\t\tJDrama.TPolarCamera.JSGGetProjectionType, JDrama.TOrthoProj.JSGGetProjectionType\t\nJSGGetViewPosition\t_ZNK6JDrama13TLookAtCamera18JSGGetViewPositionEP3Vec\t\t0\t4\t\t\nJSGGetViewTargetPosition\t_ZNK6JDrama13TLookAtCamera24JSGGetViewTargetPositionEP3Vec\t\t0\t4\t\t\nJSGGetViewUpVector\t_ZNK6JDrama13TLookAtCamera18JSGGetViewUpVectorEP3Vec\t\t0\t4\t\t\nJSGSetProjectionAspect\t_ZN6JDrama13TLookAtCamera22JSGSetProjectionAspectEf\t\t0\t5\t\t\nJSGSetProjectionFovy\t_ZN6JDrama13TLookAtCamera20JSGSetProjectionFovyEf\t\t0\t5\t\t\nJSGSetProjectionType\t_ZN6JDrama13TLookAtCamera20JSGSetProjectionTypeEN6JStage18TECameraProjectionE\t\t0\t212\tJDrama.TPolarCamera.JSGSetProjectionType, JDrama.TOrthoProj.JSGSetProjectionType\t\nJSGSetViewPosition\t_ZN6JDrama13TLookAtCamera18JSGSetViewPositionERK3Vec\t\t0\t2\t\t\nJSGSetViewTargetPosition\t_ZN6JDrama13TLookAtCamera24JSGSetViewTargetPositionERK3Vec\t\t0\t2\t\t\nJSGSetViewUpVector\t_ZN6JDrama13TLookAtCamera18JSGSetViewUpVectorERK3Vec\t\t0\t2\t\t\nperform\t_ZN6JDrama13TLookAtCamera7performEjPNS_9TGraphicsE\t\t0\t18,19\t\t")]
 public unsafe partial class TLookAtCamera : global::SunNet.Engine.JDrama.TCamera, IGameClass<global::SunNet.Engine.JDrama.TLookAtCamera>
 {
     private static readonly ClassLayout L_ = new("JDrama::TLookAtCamera", "N6JDrama13TLookAtCameraE", 96, "mUp JGeometry::TVec3<float> 3C\nmTarget JGeometry::TVec3<float> 48\nmFovy f32 54\nmAspect f32 58", "", "_ZNK6JDrama13TLookAtCamera20JSGGetProjectionTypeEv\n_ZN6JDrama13TLookAtCamera20JSGSetProjectionTypeEN6JStage18TECameraProjectionE\n_ZNK6JDrama13TLookAtCamera20JSGGetProjectionFovyEv\n_ZN6JDrama13TLookAtCamera20JSGSetProjectionFovyEf\n_ZNK6JDrama13TLookAtCamera22JSGGetProjectionAspectEv\n_ZN6JDrama13TLookAtCamera22JSGSetProjectionAspectEf\n_ZNK6JDrama13TLookAtCamera18JSGGetViewPositionEP3Vec\n_ZN6JDrama13TLookAtCamera18JSGSetViewPositionERK3Vec\n_ZNK6JDrama13TLookAtCamera18JSGGetViewUpVectorEP3Vec\n_ZN6JDrama13TLookAtCamera18JSGSetViewUpVectorERK3Vec\n_ZNK6JDrama13TLookAtCamera24JSGGetViewTargetPositionEP3Vec\n_ZN6JDrama13TLookAtCamera24JSGSetViewTargetPositionERK3Vec");
@@ -609,6 +628,7 @@ public unsafe partial class TLookAtCamera : global::SunNet.Engine.JDrama.TCamera
     [UnmanagedCallersOnly] private static void JSGSetViewTargetPosition_269(nint self_, nint a1) { try { Called<global::SunNet.Engine.JDrama.TLookAtCamera>(self_).JSGSetViewTargetPosition(*(Vector3*)a1); } catch (Exception e_) { Failed(self_, "JSGSetViewTargetPosition", e_); } }
 }
 /// <summary>JDrama::TNameRef, 24 bytes.</summary>
+[global::SunNet.Engine.GameFunctions("calcKeyCode\t_ZN6JDrama8TNameRef11calcKeyCodeEPKc\ts\t26\t1\t\t\ngenObject\t_ZN6JDrama8TNameRef9genObjectER20JSUMemoryInputStreamS2_\ts\t201\t200,200\t\t\ngetType\t_ZN6JDrama8TNameRef7getTypeER20JSUMemoryInputStreamS2_\ts\t1\t200,200\t\t\ngetType\t_ZNK6JDrama8TNameRef7getTypeEv\t\t7\t\t\t\nload\t_ZN6JDrama8TNameRef4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nloadAfter\t_ZN6JDrama8TNameRef9loadAfterEv\t\t0\t\t\t\nsave\t_ZN6JDrama8TNameRef4saveER21JSUMemoryOutputStream\t\t0\t213\t\t\nsearchF\t_ZN6JDrama8TNameRef7searchFEtPKc\t\t201\t26,1\t\t")]
 public unsafe partial class TNameRef : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.JDrama.TNameRef>
 {
     private static readonly ClassLayout L_ = new("JDrama::TNameRef", "N6JDrama8TNameRefE", 24, "mName * 8\nmKeyCode u16 10", "_ZN6JDrama8TNameRef11calcKeyCodeEPKc\n_ZN6JDrama8TNameRef7getTypeER20JSUMemoryInputStreamS2_\n_ZN6JDrama8TNameRef9genObjectER20JSUMemoryInputStreamS2_", "_ZNK6JDrama8TNameRef7getTypeEv\n_ZN6JDrama8TNameRef4loadER20JSUMemoryInputStream\n_ZN6JDrama8TNameRef4saveER21JSUMemoryOutputStream\n_ZN6JDrama8TNameRef9loadAfterEv\n_ZN6JDrama8TNameRef7searchFEtPKc");
@@ -647,6 +667,7 @@ public unsafe partial class TNameRef : global::SunNet.Engine.GameClass, IGameCla
     [UnmanagedCallersOnly] private static nint searchF_274(nint self_, ushort a1, nint a2) { try { return To(Called<global::SunNet.Engine.JDrama.TNameRef>(self_).searchF(a1, new CString(a2))); } catch (Exception e_) { Failed(self_, "searchF", e_); return default; } }
 }
 /// <summary>JDrama::TNameRefGen, 16 bytes.</summary>
+[global::SunNet.Engine.GameFunctions("getNameRef\t_ZNK6JDrama11TNameRefGen10getNameRefEPKc\t\t201\t1\t\t\nload\t_ZN6JDrama11TNameRefGen4loadER20JSUMemoryInputStream\t\t201\t200\t\t")]
 public unsafe partial class TNameRefGen : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.JDrama.TNameRefGen>
 {
     private static readonly ClassLayout L_ = new("JDrama::TNameRefGen", "N6JDrama11TNameRefGenE", 16, "mRootNameRef * 8", "_ZN6JDrama11TNameRefGen8instanceE", "_ZN6JDrama11TNameRefGen4loadER20JSUMemoryInputStream\n_ZNK6JDrama11TNameRefGen10getNameRefEPKc");
@@ -670,6 +691,7 @@ public unsafe partial class TNameRefGen : global::SunNet.Engine.GameClass, IGame
     [UnmanagedCallersOnly] private static nint getNameRef_276(nint self_, nint a1) { try { return To(Called<global::SunNet.Engine.JDrama.TNameRefGen>(self_).getNameRef(new CString(a1))); } catch (Exception e_) { Failed(self_, "getNameRef", e_); return default; } }
 }
 /// <summary>JDrama::TNameRefPtrListT&lt;JDrama::TNameRef, JDrama::TNameRef&gt;, 48 bytes. It derives from JDrama::TNameRef, JGadget::TList_pointer&lt;JDrama::TNameRef*&gt;.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN6JDrama16TNameRefPtrListTINS_8TNameRefES1_EC4EPKc\t\t0\t1\t\t1: JDrama.TNameRefGen.getNameRef\ngetChildren\t_ZN6JDrama16TNameRefPtrListTINS_8TNameRefES1_E11getChildrenEv\t\t214\t\t\t\ninsert\t_ZN6JDrama16TNameRefPtrListTINS_8TNameRefES1_E6insertEPS1_\t\t0\t201\t\t\nload\t_ZN6JDrama16TNameRefPtrListTINS_8TNameRefES1_E4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nloadAfter\t_ZN6JDrama16TNameRefPtrListTINS_8TNameRefES1_E9loadAfterEv\t\t0\t\t\t\nsearchF\t_ZN6JDrama16TNameRefPtrListTINS_8TNameRefES1_E7searchFEtPKc\t\t201\t26,1\t\t")]
 public unsafe partial class TNameRefPtrListT_TNameRef_TNameRef : global::SunNet.Engine.JDrama.TNameRef, IGameClass<global::SunNet.Engine.JDrama.TNameRefPtrListT_TNameRef_TNameRef>
 {
     private static readonly ClassLayout L_ = new("JDrama::TNameRefPtrListT<JDrama::TNameRef, JDrama::TNameRef>", "N6JDrama16TNameRefPtrListTINS_8TNameRefES1_EE", 48, "", "_ZN6JDrama16TNameRefPtrListTINS_8TNameRefES1_EC4EPKc\n_ZN6JDrama16TNameRefPtrListTINS_8TNameRefES1_E6insertEPS1_\n_ZN6JDrama16TNameRefPtrListTINS_8TNameRefES1_E11getChildrenEv", "");
@@ -690,6 +712,7 @@ public unsafe partial class TNameRefPtrListT_TNameRef_TNameRef : global::SunNet.
     public global::SunNet.Engine.JGadget.TList_pointer_TNameRefPtr getChildren() { { return At<global::SunNet.Engine.JGadget.TList_pointer_TNameRefPtr>(((delegate* unmanaged<nint, nint>)L_.Function(2))(Check())); } }
 }
 /// <summary>JDrama::TOrthoProj, 80 bytes. It derives from JDrama::TCamera.</summary>
+[global::SunNet.Engine.GameFunctions("JSGGetProjectionField\t_ZNK6JDrama10TOrthoProj21JSGGetProjectionFieldEPf\t\t0\t8\t\t\nJSGGetProjectionType\t_ZNK6JDrama10TOrthoProj20JSGGetProjectionTypeEv\t\t212\t\tJDrama.TPolarCamera.JSGGetProjectionType, JDrama.TLookAtCamera.JSGGetProjectionType\t\nJSGSetProjectionField\t_ZN6JDrama10TOrthoProj21JSGSetProjectionFieldEPKf\t\t0\t8\t\t\nJSGSetProjectionType\t_ZN6JDrama10TOrthoProj20JSGSetProjectionTypeEN6JStage18TECameraProjectionE\t\t0\t212\tJDrama.TPolarCamera.JSGSetProjectionType, JDrama.TLookAtCamera.JSGSetProjectionType\t\nload\t_ZN6JDrama10TOrthoProj4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nperform\t_ZN6JDrama10TOrthoProj7performEjPNS_9TGraphicsE\t\t0\t18,19\t\t")]
 public unsafe partial class TOrthoProj : global::SunNet.Engine.JDrama.TCamera, IGameClass<global::SunNet.Engine.JDrama.TOrthoProj>
 {
     private static readonly ClassLayout L_ = new("JDrama::TOrthoProj", "N6JDrama10TOrthoProjE", 80, "mField f32[4] 3C", "", "_ZNK6JDrama10TOrthoProj20JSGGetProjectionTypeEv\n_ZN6JDrama10TOrthoProj20JSGSetProjectionTypeEN6JStage18TECameraProjectionE\n_ZNK6JDrama10TOrthoProj21JSGGetProjectionFieldEPf\n_ZN6JDrama10TOrthoProj21JSGSetProjectionFieldEPKf");
@@ -717,6 +740,7 @@ public unsafe partial class TOrthoProj : global::SunNet.Engine.JDrama.TCamera, I
     [UnmanagedCallersOnly] private static void JSGSetProjectionField_280(nint self_, nint a1) { try { Called<global::SunNet.Engine.JDrama.TOrthoProj>(self_).JSGSetProjectionField((float*)a1); } catch (Exception e_) { Failed(self_, "JSGSetProjectionField", e_); } }
 }
 /// <summary>JDrama::TPlacement, 40 bytes. It derives from JDrama::TViewObj.</summary>
+[global::SunNet.Engine.GameFunctions("load\t_ZN6JDrama10TPlacement4loadER20JSUMemoryInputStream\t\t0\t200\t\t")]
 public unsafe partial class TPlacement : global::SunNet.Engine.JDrama.TViewObj, IGameClass<global::SunNet.Engine.JDrama.TPlacement>
 {
     private static readonly ClassLayout L_ = new("JDrama::TPlacement", "N6JDrama10TPlacementE", 40, "mPosition JGeometry::TVec3<float> 14\nunk1C u16 20", "", "");
@@ -733,6 +757,7 @@ public unsafe partial class TPlacement : global::SunNet.Engine.JDrama.TViewObj, 
     public ushort unk1C { get => *(ushort*)Field(L_.Offset(1)); set => *(ushort*)Field(L_.Offset(1)) = value; }
 }
 /// <summary>JDrama::TPolarCamera, 88 bytes. It derives from JDrama::TCamera.</summary>
+[global::SunNet.Engine.GameFunctions("JSGGetProjectionAspect\t_ZNK6JDrama12TPolarCamera22JSGGetProjectionAspectEv\t\t5\t\t\t\nJSGGetProjectionFovy\t_ZNK6JDrama12TPolarCamera20JSGGetProjectionFovyEv\t\t5\t\t\t\nJSGGetProjectionType\t_ZNK6JDrama12TPolarCamera20JSGGetProjectionTypeEv\t\t212\t\tJDrama.TLookAtCamera.JSGGetProjectionType, JDrama.TOrthoProj.JSGGetProjectionType\t\nJSGSetProjectionAspect\t_ZN6JDrama12TPolarCamera22JSGSetProjectionAspectEf\t\t0\t5\t\t\nJSGSetProjectionFovy\t_ZN6JDrama12TPolarCamera20JSGSetProjectionFovyEf\t\t0\t5\t\t\nJSGSetProjectionType\t_ZN6JDrama12TPolarCamera20JSGSetProjectionTypeEN6JStage18TECameraProjectionE\t\t0\t212\tJDrama.TLookAtCamera.JSGSetProjectionType, JDrama.TOrthoProj.JSGSetProjectionType\t\nload\t_ZN6JDrama12TPolarCamera4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nperform\t_ZN6JDrama12TPolarCamera7performEjPNS_9TGraphicsE\t\t0\t18,19\t\t")]
 public unsafe partial class TPolarCamera : global::SunNet.Engine.JDrama.TCamera, IGameClass<global::SunNet.Engine.JDrama.TPolarCamera>
 {
     private static readonly ClassLayout L_ = new("JDrama::TPolarCamera", "N6JDrama12TPolarCameraE", 88, "mFovy f32 3C\nmAspect f32 40\nunk38 f32 44\nunk3C f32 48\nunk40 f32 4C\nunk44 f32 50", "", "_ZNK6JDrama12TPolarCamera20JSGGetProjectionTypeEv\n_ZN6JDrama12TPolarCamera20JSGSetProjectionTypeEN6JStage18TECameraProjectionE\n_ZNK6JDrama12TPolarCamera20JSGGetProjectionFovyEv\n_ZN6JDrama12TPolarCamera20JSGSetProjectionFovyEf\n_ZNK6JDrama12TPolarCamera22JSGGetProjectionAspectEv\n_ZN6JDrama12TPolarCamera22JSGSetProjectionAspectEf");
@@ -788,6 +813,7 @@ public unsafe partial class TRect : global::SunNet.Engine.JUTRect, IGameClass<gl
     public TRect() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>JDrama::TScreen, 48 bytes. It derives from JDrama::TViewConnecter.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN6JDrama7TScreenC4ERKNS_5TRectEPKc\t\t0\t205,1\t\t\nassignCamera\t_ZN6JDrama7TScreen12assignCameraEPNS_8TViewObjE\t\t0\t215\t\t\nassignViewObj\t_ZN6JDrama7TScreen13assignViewObjEPNS_8TViewObjE\t\t0\t215\t\t\ngetCamera\t_ZNK6JDrama7TScreen9getCameraEv\t\t215\t\t\t\ngetViewObj\t_ZNK6JDrama7TScreen10getViewObjEv\t\t215\t\t\t\nisScissor\t_ZNK6JDrama7TScreen9isScissorEv\t\t0\t\t\t")]
 public unsafe partial class TScreen : global::SunNet.Engine.JDrama.TViewConnecter, IGameClass<global::SunNet.Engine.JDrama.TScreen>
 {
     private static readonly ClassLayout L_ = new("JDrama::TScreen", "N6JDrama7TScreenE", 48, "", "_ZN6JDrama7TScreenC4ERKNS_5TRectEPKc\n_ZNK6JDrama7TScreen9isScissorEv\n_ZNK6JDrama7TScreen9getCameraEv\n_ZN6JDrama7TScreen12assignCameraEPNS_8TViewObjE\n_ZNK6JDrama7TScreen10getViewObjEv\n_ZN6JDrama7TScreen13assignViewObjEPNS_8TViewObjE", "");
@@ -826,6 +852,7 @@ public unsafe partial class TSize : global::SunNet.Engine.GameClass, IGameClass<
     public uint mHeight { get => *(uint*)Field(L_.Offset(1)); set => *(uint*)Field(L_.Offset(1)) = value; }
 }
 /// <summary>JDrama::TSmJ3DAct, 128 bytes. It derives from JDrama::TActor.</summary>
+[global::SunNet.Engine.GameFunctions("initModDat\t_ZN6JDrama9TSmJ3DAct10initModDatEv\t\t0\t\t\t\nload\t_ZN6JDrama9TSmJ3DAct4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nperform\t_ZN6JDrama9TSmJ3DAct7performEjPNS_9TGraphicsE\t\t0\t18,19\t\t")]
 public unsafe partial class TSmJ3DAct : global::SunNet.Engine.JDrama.TActor, IGameClass<global::SunNet.Engine.JDrama.TSmJ3DAct>
 {
     private static readonly ClassLayout L_ = new("JDrama::TSmJ3DAct", "N6JDrama9TSmJ3DActE", 128, "unk44 * 58\nunk48 * 60\nunk4C * 68\nunk50 * 70\nunk54 * 78", "_ZN6JDrama9TSmJ3DAct10initModDatEv", "");
@@ -850,6 +877,7 @@ public unsafe partial class TSmJ3DAct : global::SunNet.Engine.JDrama.TActor, IGa
     public void initModDat() { { ((delegate* unmanaged<nint, void>)L_.Function(0))(Check()); } }
 }
 /// <summary>JDrama::TSmJ3DScn, 72 bytes. It derives from JDrama::TViewObjPtrListT&lt;JDrama::TViewObj, JDrama::TViewObj&gt;.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN6JDrama9TSmJ3DScnC4EPKci\t\t0\t1,7\t\t\nloadSuper\t_ZN6JDrama9TSmJ3DScn9loadSuperER20JSUMemoryInputStream\t\t0\t200\t\t\nperform\t_ZN6JDrama9TSmJ3DScn7performEjPNS_9TGraphicsE\t\t0\t18,19\t\t")]
 public unsafe partial class TSmJ3DScn : global::SunNet.Engine.JDrama.TViewObjPtrListT_TViewObj_TViewObj, IGameClass<global::SunNet.Engine.JDrama.TSmJ3DScn>
 {
     private static readonly ClassLayout L_ = new("JDrama::TSmJ3DScn", "N6JDrama9TSmJ3DScnE", 72, "mLightMap * 30\nmDrawBuffers * 38\nmDrawBufferCount s32 40", "_ZN6JDrama9TSmJ3DScnC4EPKci", "");
@@ -868,6 +896,7 @@ public unsafe partial class TSmJ3DScn : global::SunNet.Engine.JDrama.TViewObjPtr
     public int mDrawBufferCount { get => *(int*)Field(L_.Offset(2)); set => *(int*)Field(L_.Offset(2)) = value; }
 }
 /// <summary>JDrama::TSmplChara, 32 bytes. It derives from JDrama::TCharacter.</summary>
+[global::SunNet.Engine.GameFunctions("getRes\t_ZNK6JDrama10TSmplChara6getResEPKc\t\t53\t1\t\t\nload\t_ZN6JDrama10TSmplChara4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nmountArc\t_ZN6JDrama10TSmplChara8mountArcEPKc\t\t0\t1\t\t1: JDrama.TSmplChara.load")]
 public unsafe partial class TSmplChara : global::SunNet.Engine.JDrama.TCharacter, IGameClass<global::SunNet.Engine.JDrama.TSmplChara>
 {
     private static readonly ClassLayout L_ = new("JDrama::TSmplChara", "N6JDrama10TSmplCharaE", 32, "mArchive * 18", "_ZN6JDrama10TSmplChara8mountArcEPKc", "");
@@ -884,6 +913,7 @@ public unsafe partial class TSmplChara : global::SunNet.Engine.JDrama.TCharacter
     public void mountArc(CString a1) { { ((delegate* unmanaged<nint, nint, void>)L_.Function(0))(Check(), a1.Address); } }
 }
 /// <summary>JDrama::TVideo, 144 bytes.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN6JDrama6TVideoC4Ev\t\t0\t\t\t\nsetNextXFB\t_ZN6JDrama6TVideo10setNextXFBEPKv\t\t0\t53\t\t\nwaitForRetrace\t_ZN6JDrama6TVideo14waitForRetraceEt\t\t0\t26\t\t")]
 public unsafe partial class TVideo : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.JDrama.TVideo>
 {
     private static readonly ClassLayout L_ = new("JDrama::TVideo", "N6JDrama6TVideoE", 144, "mCurRenderMode _GXRenderModeObj 0\nmNextRenderMode _GXRenderModeObj 3C\nmCurFrameBuffer * 78\nmNextFrameBuffer * 80\nmLastRetraceTime s32 88\nmNextRetraceIndex s32 8C", "_ZN6JDrama6TVideoC4Ev\n_ZN6JDrama6TVideo10setNextXFBEPKv\n_ZN6JDrama6TVideo14waitForRetraceEt", "");
@@ -912,6 +942,7 @@ public unsafe partial class TVideo : global::SunNet.Engine.GameClass, IGameClass
     public void waitForRetrace(ushort a1) { { ((delegate* unmanaged<nint, ushort, void>)L_.Function(2))(Check(), a1); } }
 }
 /// <summary>JDrama::TViewConnecter, 48 bytes. It derives from JDrama::TViewObj.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN6JDrama14TViewConnecterC4EPNS_8TViewObjES2_NS_6TFlagTItEEPKc\t\t0\t215,215,202,1\t\t\nperform\t_ZN6JDrama14TViewConnecter7performEjPNS_9TGraphicsE\t\t0\t18,19\t\t")]
 public unsafe partial class TViewConnecter : global::SunNet.Engine.JDrama.TViewObj, IGameClass<global::SunNet.Engine.JDrama.TViewConnecter>
 {
     private static readonly ClassLayout L_ = new("JDrama::TViewConnecter", "N6JDrama14TViewConnecterE", 48, "unk10 * 18\nunk14 * 20\nunk18 JDrama::TFlagT<short_unsigned_int> 28", "_ZN6JDrama14TViewConnecterC4EPNS_8TViewObjES2_NS_6TFlagTItEEPKc", "");
@@ -930,6 +961,7 @@ public unsafe partial class TViewConnecter : global::SunNet.Engine.JDrama.TViewO
     public global::SunNet.Engine.JDrama.TFlagT_u16 unk18 => At<global::SunNet.Engine.JDrama.TFlagT_u16>((nint)Field(L_.Offset(2)));
 }
 /// <summary>JDrama::TViewObj, 24 bytes. It derives from JDrama::TNameRef.</summary>
+[global::SunNet.Engine.GameFunctions("testPerform\t_ZN6JDrama8TViewObj11testPerformEjPNS_9TGraphicsE\t\t0\t18,19\t\t")]
 public unsafe partial class TViewObj : global::SunNet.Engine.JDrama.TNameRef, IGameClass<global::SunNet.Engine.JDrama.TViewObj>
 {
     private static readonly ClassLayout L_ = new("JDrama::TViewObj", "N6JDrama8TViewObjE", 24, "unkC JDrama::TFlagT<short_unsigned_int> 12", "_ZN6JDrama8TViewObj11testPerformEjPNS_9TGraphicsE", "_ZN6JDrama8TViewObj7performEjPNS_9TGraphicsE");
@@ -950,6 +982,7 @@ public unsafe partial class TViewObj : global::SunNet.Engine.JDrama.TNameRef, IG
     public void testPerform(uint a1, global::SunNet.Engine.JDrama.TGraphics a2) { { ((delegate* unmanaged<nint, uint, nint, void>)L_.Function(0))(Check(), a1, To(a2)); } }
 }
 /// <summary>JDrama::TViewObjPtrListT&lt;JDrama::TViewObj, JDrama::TViewObj&gt;, 48 bytes. It derives from JDrama::TViewObj, JGadget::TList_pointer&lt;JDrama::TViewObj*&gt;.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN6JDrama16TViewObjPtrListTINS_8TViewObjES1_EC4EPKc\t\t0\t1\t\t10: JDrama.TDStageDisp.TDStageDisp, JDrama.TNameRefGen.getNameRef, JDrama.TSmJ3DScn.TSmJ3DScn\ngetChildren\t_ZN6JDrama16TViewObjPtrListTINS_8TViewObjES1_E11getChildrenEv\t\t216\t\t\t\ninsert\t_ZN6JDrama16TViewObjPtrListTINS_8TViewObjES1_E6insertEPS1_\t\t0\t215\t\t6: TLightWithDBSet.addChildGroupObj, TMarDirector.initECDisp, TMarDirector.initECTGft\nload\t_ZN6JDrama16TViewObjPtrListTINS_8TViewObjES1_E4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nloadAfter\t_ZN6JDrama16TViewObjPtrListTINS_8TViewObjES1_E9loadAfterEv\t\t0\t\t\t\nloadAfterSuper\t_ZN6JDrama16TViewObjPtrListTINS_8TViewObjES1_E14loadAfterSuperEv\t\t0\t\t\t1: JDrama.TViewObjPtrListT<JDrama.TViewObj, JDrama.TViewObj>.loadAfter\nloadSuper\t_ZN6JDrama16TViewObjPtrListTINS_8TViewObjES1_E9loadSuperER20JSUMemoryInputStream\t\t0\t200\t\t1: JDrama.TViewObjPtrListT<JDrama.TViewObj, JDrama.TViewObj>.load\nperform\t_ZN6JDrama16TViewObjPtrListTINS_8TViewObjES1_E7performEjPNS_9TGraphicsE\t\t0\t18,19\t\t\nsearchF\t_ZN6JDrama16TViewObjPtrListTINS_8TViewObjES1_E7searchFEtPKc\t\t201\t26,1\t\t")]
 public unsafe partial class TViewObjPtrListT_TViewObj_TViewObj : global::SunNet.Engine.JDrama.TViewObj, IGameClass<global::SunNet.Engine.JDrama.TViewObjPtrListT_TViewObj_TViewObj>
 {
     private static readonly ClassLayout L_ = new("JDrama::TViewObjPtrListT<JDrama::TViewObj, JDrama::TViewObj>", "N6JDrama16TViewObjPtrListTINS_8TViewObjES1_EE", 48, "", "_ZN6JDrama16TViewObjPtrListTINS_8TViewObjES1_EC4EPKc\n_ZN6JDrama16TViewObjPtrListTINS_8TViewObjES1_E11getChildrenEv\n_ZN6JDrama16TViewObjPtrListTINS_8TViewObjES1_E6insertEPS1_", "_ZN6JDrama16TViewObjPtrListTINS_8TViewObjES1_E9loadSuperER20JSUMemoryInputStream\n_ZN6JDrama16TViewObjPtrListTINS_8TViewObjES1_E14loadAfterSuperEv");
@@ -977,6 +1010,7 @@ public unsafe partial class TViewObjPtrListT_TViewObj_TViewObj : global::SunNet.
     public void insert(global::SunNet.Engine.JDrama.TViewObj a1) { { ((delegate* unmanaged<nint, nint, void>)L_.Function(2))(Check(), To(a1)); } }
 }
 /// <summary>JDrama::TViewObjPtrListT&lt;THitActor, JDrama::TViewObj&gt;, 48 bytes. It derives from JDrama::TViewObj, JGadget::TList_pointer&lt;THitActor*&gt;.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN6JDrama16TViewObjPtrListTI9THitActorNS_8TViewObjEEC4EPKc\t\t0\t1\t\t\ngetChildren\t_ZN6JDrama16TViewObjPtrListTI9THitActorNS_8TViewObjEE11getChildrenEv\t\t217\t\t\t21: TAmiHit.TAmiHit, TBEelTearsDrop.TBEelTearsDrop, TBGAttackHit.TBGAttackHit\ninsert\t_ZN6JDrama16TViewObjPtrListTI9THitActorNS_8TViewObjEE6insertEPS1_\t\t0\t218\t\t\nload\t_ZN6JDrama16TViewObjPtrListTI9THitActorNS_8TViewObjEE4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nloadAfter\t_ZN6JDrama16TViewObjPtrListTI9THitActorNS_8TViewObjEE9loadAfterEv\t\t0\t\t\t\nloadAfterSuper\t_ZN6JDrama16TViewObjPtrListTI9THitActorNS_8TViewObjEE14loadAfterSuperEv\t\t0\t\t\t1: JDrama.TViewObjPtrListT<THitActor, JDrama.TViewObj>.loadAfter\nloadSuper\t_ZN6JDrama16TViewObjPtrListTI9THitActorNS_8TViewObjEE9loadSuperER20JSUMemoryInputStream\t\t0\t200\t\t1: JDrama.TViewObjPtrListT<THitActor, JDrama.TViewObj>.load\nperform\t_ZN6JDrama16TViewObjPtrListTI9THitActorNS_8TViewObjEE7performEjPNS_9TGraphicsE\t\t0\t18,19\t\t\nsearchF\t_ZN6JDrama16TViewObjPtrListTI9THitActorNS_8TViewObjEE7searchFEtPKc\t\t201\t26,1\t\t")]
 public unsafe partial class TViewObjPtrListT_THitActor_TViewObj : global::SunNet.Engine.JDrama.TViewObj, IGameClass<global::SunNet.Engine.JDrama.TViewObjPtrListT_THitActor_TViewObj>
 {
     private static readonly ClassLayout L_ = new("JDrama::TViewObjPtrListT<THitActor, JDrama::TViewObj>", "N6JDrama16TViewObjPtrListTI9THitActorNS_8TViewObjEEE", 48, "", "_ZN6JDrama16TViewObjPtrListTI9THitActorNS_8TViewObjEEC4EPKc\n_ZN6JDrama16TViewObjPtrListTI9THitActorNS_8TViewObjEE11getChildrenEv\n_ZN6JDrama16TViewObjPtrListTI9THitActorNS_8TViewObjEE6insertEPS1_", "_ZN6JDrama16TViewObjPtrListTI9THitActorNS_8TViewObjEE9loadSuperER20JSUMemoryInputStream\n_ZN6JDrama16TViewObjPtrListTI9THitActorNS_8TViewObjEE14loadAfterSuperEv");
@@ -1004,6 +1038,7 @@ public unsafe partial class TViewObjPtrListT_THitActor_TViewObj : global::SunNet
     public void insert(global::SunNet.Engine.THitActor a1) { { ((delegate* unmanaged<nint, nint, void>)L_.Function(2))(Check(), To(a1)); } }
 }
 /// <summary>JDrama::TViewport, 40 bytes. It derives from JDrama::TViewObj.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN6JDrama9TViewportC4ERKNS_5TRectEPKc\t\t0\t205,1\t\t\nload\t_ZN6JDrama9TViewport4loadER20JSUMemoryInputStream\t\t0\t200\t\t\nperform\t_ZN6JDrama9TViewport7performEjPNS_9TGraphicsE\t\t0\t18,19\t\t")]
 public unsafe partial class TViewport : global::SunNet.Engine.JDrama.TViewObj, IGameClass<global::SunNet.Engine.JDrama.TViewport>
 {
     private static readonly ClassLayout L_ = new("JDrama::TViewport", "N6JDrama9TViewportE", 40, "unk10 JDrama::TRect 14\nunk20 u16 24", "_ZN6JDrama9TViewportC4ERKNS_5TRectEPKc", "");
@@ -1020,6 +1055,7 @@ public unsafe partial class TViewport : global::SunNet.Engine.JDrama.TViewObj, I
     public ushort unk20 { get => *(ushort*)Field(L_.Offset(1)); set => *(ushort*)Field(L_.Offset(1)) = value; }
 }
 /// <summary>The functions of the game that no class has.</summary>
+[global::SunNet.Engine.GameFunctions("CalcRenderModeVIXOrigin\t_ZN6JDrama23CalcRenderModeVIXOriginEP16_GXRenderModeObj\ts\t0\t210\t\t\nCalcRenderModeVIYOrigin\t_ZN6JDrama23CalcRenderModeVIYOriginEP16_GXRenderModeObj\ts\t0\t210\t\t\nCalcRenderModeXFBHeight\t_ZN6JDrama23CalcRenderModeXFBHeightEP16_GXRenderModeObjt\ts\t0\t210,26\t\t\nCopyRenderModeSamplePattern\t_ZN6JDrama27CopyRenderModeSamplePatternEP16_GXRenderModeObjPA2_Kh\ts\t0\t210,53\t\t\nCopyRenderModeVFilter\t_ZN6JDrama21CopyRenderModeVFilterEP16_GXRenderModeObjPKh\ts\t0\t210,41\t\t\nDecidePixelFmt\t_ZN6JDrama14DecidePixelFmtEbb\ts\t1011\t3,3\t\t2: JDrama.IssueGXPixelFormatSetting, JDrama.IssueGXPixelFormatSetting\nGetRenderModeYScale\t_ZN6JDrama19GetRenderModeYScaleERK16_GXRenderModeObj\ts\t5\t210\t\t\nGetVIHeightMax\t_ZN6JDrama14GetVIHeightMaxEv\ts\t26\t\t\t\nGetVIWidthMax\t_ZN6JDrama13GetVIWidthMaxEv\ts\t26\t\t\t\nIsCanEnableDither\t_ZN6JDrama17IsCanEnableDitherE11_GXPixelFmt\ts\t3\t1011\t\t\nIsEqualRenderModeVIParams\t_ZN6JDrama25IsEqualRenderModeVIParamsERK16_GXRenderModeObjS2_\ts\t3\t210,210\t\t\nIsRenderModeAA2Times\t_ZN6JDrama20IsRenderModeAA2TimesERK16_GXRenderModeObj\ts\t3\t210\t\t2: JDrama.CalcRenderModeXFBHeight, JDrama.GetRenderModeYScale\nIsRenderModeHalfAspectRatio\t_ZN6JDrama27IsRenderModeHalfAspectRatioERK16_GXRenderModeObj\ts\t3\t210\t\t\nIssueGXCopyDisp\t_ZN6JDrama15IssueGXCopyDispEPvRKNS_5TRectERK16_GXRenderModeObjN8JUtility6TColorEj10_GXFBClampt\ts\t0\t53,205,210,24,18,1002,26\t\t\nIssueGXPixelFormatSetting\t_ZN6JDrama25IssueGXPixelFormatSettingERK16_GXRenderModeObjbb\ts\t0\t210,3,3\t\t\nIssueGXPixelFormatSetting\t_ZN6JDrama25IssueGXPixelFormatSettingEbbbbb\ts\t0\t3,3,3,3,3\t\t1: JDrama.IssueGXPixelFormatSetting\nIssueGXSetCopyClear\t_ZN6JDrama19IssueGXSetCopyClearEN8JUtility6TColorEjt\ts\t3\t24,18,26\t\t\nIssueGXSetCopyFilter\t_ZN6JDrama20IssueGXSetCopyFilterEbPA2_KhbPS0_\ts\t0\t3,53,3,41\t\t")]
 public static unsafe class JDramaFunctions
 {
     private static readonly ClassLayout L_ = new("", "", 0, "", "_ZN6JDrama23CalcRenderModeVIXOriginEP16_GXRenderModeObj\n_ZN6JDrama23CalcRenderModeVIYOriginEP16_GXRenderModeObj\n_ZN6JDrama23CalcRenderModeXFBHeightEP16_GXRenderModeObjt\n_ZN6JDrama27CopyRenderModeSamplePatternEP16_GXRenderModeObjPA2_Kh\n_ZN6JDrama21CopyRenderModeVFilterEP16_GXRenderModeObjPKh\n_ZN6JDrama14DecidePixelFmtEbb\n_ZN6JDrama19GetRenderModeYScaleERK16_GXRenderModeObj\n_ZN6JDrama14GetVIHeightMaxEv\n_ZN6JDrama13GetVIWidthMaxEv\n_ZN6JDrama17IsCanEnableDitherE11_GXPixelFmt\n_ZN6JDrama25IsEqualRenderModeVIParamsERK16_GXRenderModeObjS2_\n_ZN6JDrama20IsRenderModeAA2TimesERK16_GXRenderModeObj\n_ZN6JDrama27IsRenderModeHalfAspectRatioERK16_GXRenderModeObj\n_ZN6JDrama15IssueGXCopyDispEPvRKNS_5TRectERK16_GXRenderModeObjN8JUtility6TColorEj10_GXFBClampt\n_ZN6JDrama25IssueGXPixelFormatSettingERK16_GXRenderModeObjbb\n_ZN6JDrama25IssueGXPixelFormatSettingEbbbbb\n_ZN6JDrama19IssueGXSetCopyClearEN8JUtility6TColorEjt\n_ZN6JDrama20IssueGXSetCopyFilterEbPA2_KhbPS0_", "");

@@ -35,7 +35,7 @@ public sealed unsafe class GameProgram
         Environment.ProcessPath ?? throw new EngineException("The game's file cannot be found."), NativeLibrary.GetMainProgramHandle());
 
     /// <summary>The address of a function or a variable of the game, or 0 when it has none of this name.</summary>
-    /// <param name="symbol">Its name for the linker, as "_ZN6TMario8checkHotEv".</param>
+    /// <param name="symbol">Its name for the linker, as "_ZN6TMario5decHPEi".</param>
     public nint FindSymbol(string symbol)
     {
         ArgumentNullException.ThrowIfNull(symbol);

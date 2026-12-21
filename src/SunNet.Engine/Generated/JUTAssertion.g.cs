@@ -8,6 +8,7 @@ using System.Runtime.InteropServices;
 namespace SunNet.Engine.JUTAssertion;
 
 /// <summary>The functions of the game that no class has.</summary>
+[global::SunNet.Engine.GameFunctions("create\t_ZN12JUTAssertion6createEv\ts\t0\t\t\t\nflushMessage\t_ZN12JUTAssertion12flushMessageEv\ts\t0\t\t\t\nflush_subroutine\t_ZN12JUTAssertion16flush_subroutineEv\ts\t18\t\t\t1: JUTAssertion.flushMessage")]
 public static unsafe class JUTAssertionFunctions
 {
     private static readonly ClassLayout L_ = new("", "", 0, "", "_ZN12JUTAssertion6createEv\n_ZN12JUTAssertion12flushMessageEv\n_ZN12JUTAssertion16flush_subroutineEv", "");

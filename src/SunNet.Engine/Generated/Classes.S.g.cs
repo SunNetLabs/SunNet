@@ -24,6 +24,7 @@ public unsafe partial class SDLDrawBufToken : global::SunNet.Engine.GameClass, I
     public global::SunNet.Engine.SDLModel mHead { get => At<global::SunNet.Engine.SDLModel>(*(nint*)Field(L_.Offset(1))); set => *(nint*)Field(L_.Offset(1)) = To(value); }
 }
 /// <summary>SDLMatPacket, 128 bytes. It derives from J3DMatPacket.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN12SDLMatPacketC4Ev\t\t0\t\t\t1: SDLModel.entryModelDataSDL\nbeParasiteDL\t_ZN12SDLMatPacket12beParasiteDLEP12J3DMatPacket\t\t0\t78\t\t1: SDLModel.entryModelDataSDL\nnewSingleDL\t_ZN12SDLMatPacket11newSingleDLEj\t\t0\t18\t\t")]
 public unsafe partial class SDLMatPacket : global::SunNet.Engine.J3DMatPacket, IGameClass<global::SunNet.Engine.SDLMatPacket>
 {
     private static readonly ClassLayout L_ = new("SDLMatPacket", "12SDLMatPacket", 128, "", "_ZN12SDLMatPacketC4Ev\n_ZN12SDLMatPacket11newSingleDLEj\n_ZN12SDLMatPacket12beParasiteDLEP12J3DMatPacket", "");
@@ -40,6 +41,7 @@ public unsafe partial class SDLMatPacket : global::SunNet.Engine.J3DMatPacket, I
     public void beParasiteDL(global::SunNet.Engine.J3DMatPacket a1) { { ((delegate* unmanaged<nint, nint, void>)L_.Function(2))(Check(), To(a1)); } }
 }
 /// <summary>SDLModel, 272 bytes. It derives from J3DModel.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN8SDLModelC4EP12J3DModelDataj\t\t0\t51,18\t\t\n.ctor\t_ZN8SDLModelC4EP12SDLModelDatajj\t\t0\t338,18,18\t\t\nentry\t_ZN8SDLModel5entryEv\t\t0\t\t\t\nentryModelDataSDL\t_ZN8SDLModel17entryModelDataSDLEP12SDLModelDatajj\t\t0\t338,18,18\t\t\nviewCalcSimple\t_ZN8SDLModel14viewCalcSimpleEv\t\t0\t\t\t")]
 public unsafe partial class SDLModel : global::SunNet.Engine.J3DModel, IGameClass<global::SunNet.Engine.SDLModel>
 {
     private static readonly ClassLayout L_ = new("SDLModel", "8SDLModel", 272, "mSdlModelData * F8\nmNextSameMat * 100\nmSdlFlags u32 108", "_ZN8SDLModelC4EP12J3DModelDataj\n_ZN8SDLModelC4EP12SDLModelDatajj\n_ZN8SDLModel17entryModelDataSDLEP12SDLModelDatajj", "_ZN8SDLModel14viewCalcSimpleEv");
@@ -66,6 +68,7 @@ public unsafe partial class SDLModel : global::SunNet.Engine.J3DModel, IGameClas
     public void entryModelDataSDL(global::SunNet.Engine.SDLModelData a1, uint a2, uint a3) { { ((delegate* unmanaged<nint, nint, uint, uint, void>)L_.Function(2))(Check(), To(a1), a2, a3); } }
 }
 /// <summary>SDLModelData, 48 bytes.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN12SDLModelDataC4EP12J3DModelData\t\t0\t51\t\t1: SDLModel.SDLModel\nentryNode\t_ZN12SDLModelData9entryNodeEP7J3DNodeP15SDLDrawBufToken\t\t0\t121,339\t\t2: SDLModelData.entrySDLModels, SDLModelData.recursiveEntry\nentrySDLModels\t_ZN12SDLModelData14entrySDLModelsEv\t\t0\t\t\t\nentrySameMat\t_ZN12SDLModelData12entrySameMatEP11J3DMaterialP15SDLDrawBufToken\t\t0\t88,339\t\t\nrecursiveEntry\t_ZN12SDLModelData14recursiveEntryEP7J3DNodeP15SDLDrawBufToken\t\t0\t121,339\t\t1: SDLModelData.entrySDLModels\nregisterSDLModel\t_ZN12SDLModelData16registerSDLModelEP8SDLModel\t\t0\t340\t\t")]
 public unsafe partial class SDLModelData : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.SDLModelData>
 {
     private static readonly ClassLayout L_ = new("SDLModelData", "12SDLModelData", 48, "unk0 * 0\nmDlHost * 8\nmDbTokenList JGadget::TList<SDLDrawBufToken*,_JGadget::TAllocator<SDLDrawBufToken*>_> 10\nunk18 u32 28", "_ZN12SDLModelDataC4EP12J3DModelData\n_ZN12SDLModelData14entrySDLModelsEv\n_ZN12SDLModelData16registerSDLModelEP8SDLModel\n_ZN12SDLModelData14recursiveEntryEP7J3DNodeP15SDLDrawBufToken\n_ZN12SDLModelData9entryNodeEP7J3DNodeP15SDLDrawBufToken\n_ZN12SDLModelData12entrySameMatEP11J3DMaterialP15SDLDrawBufToken", "");
@@ -162,6 +165,7 @@ public unsafe partial class SYaz0Header : global::SunNet.Engine.GameClass, IGame
     public uint length { get => *(uint*)Field(L_.Offset(1)); set => *(uint*)Field(L_.Offset(1)) = value; }
 }
 /// <summary>SampleCtrlJoint, 80 bytes.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN15SampleCtrlJointC4EP8J3DJoint\t\t0\t90\t\t")]
 public unsafe partial class SampleCtrlJoint : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.SampleCtrlJoint>
 {
     private static readonly ClassLayout L_ = new("SampleCtrlJoint", "15SampleCtrlJoint", 80, "unk4 * 8\nunk8 * 10\nmChild * 18\nmYounger * 20\nunk14 * 28\nmRadius f32 30\nmMin JGeometry::TVec3<float> 34\nmMax JGeometry::TVec3<float> 40", "_ZN15SampleCtrlJointC4EP8J3DJoint", "");
@@ -190,6 +194,7 @@ public unsafe partial class SampleCtrlJoint : global::SunNet.Engine.GameClass, I
     public Vector3 mMax { get => *(Vector3*)Field(L_.Offset(7)); set => *(Vector3*)Field(L_.Offset(7)) = value; }
 }
 /// <summary>SampleCtrlMaterial, 400 bytes.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN18SampleCtrlMaterialC4EP11J3DMaterial\t\t0\t88\t\t")]
 public unsafe partial class SampleCtrlMaterial : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.SampleCtrlMaterial>
 {
     private static readonly ClassLayout L_ = new("SampleCtrlMaterial", "18SampleCtrlMaterial", 400, "unk4 * 8\nunk8 * 10\nunkC u32 18\nunk10 * 20\nunk14 _GXColor 28\nunk18 J3DColorChanInfo[4] 2C\nunk38 J3DTevOrderInfo 4C\nunk3C J3DTevStageInfo[16] 50", "_ZN18SampleCtrlMaterialC4EP11J3DMaterial", "");
@@ -218,6 +223,7 @@ public unsafe partial class SampleCtrlMaterial : global::SunNet.Engine.GameClass
     public ObjectArray<global::SunNet.Engine.J3DTevStageInfo> unk3C => new((nint)Field(L_.Offset(7)), 16);
 }
 /// <summary>SampleCtrlModel, 8 bytes.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN15SampleCtrlModelC4EP8J3DModel\t\t0\t75\t\t")]
 public unsafe partial class SampleCtrlModel : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.SampleCtrlModel>
 {
     private static readonly ClassLayout L_ = new("SampleCtrlModel", "15SampleCtrlModel", 8, "", "_ZN15SampleCtrlModelC4EP8J3DModel", "");
@@ -230,6 +236,7 @@ public unsafe partial class SampleCtrlModel : global::SunNet.Engine.GameClass, I
     public SampleCtrlModel(global::SunNet.Engine.J3DModel a1) : base(default(GamePointer)) { { { ((delegate* unmanaged<nint, nint, void>)L_.Function(0))(Allocate(), To(a1)); } } Made(); }
 }
 /// <summary>SampleCtrlModelData, 56 bytes.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN19SampleCtrlModelDataC4EP12J3DModelData\t\t0\t51\t\t\nmakeHierarchy\t_ZN19SampleCtrlModelData13makeHierarchyEP8J3DJoint\t\t341\t90\t\t")]
 public unsafe partial class SampleCtrlModelData : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.SampleCtrlModelData>
 {
     private static readonly ClassLayout L_ = new("SampleCtrlModelData", "19SampleCtrlModelData", 56, "unk4 * 8\nmJoints * 10\nmMaterials * 18\nmShapes * 20\nmRootJoint * 28\nunk18 u16 30\nunk1A u16 32\nunk1C u16 34\nunk1E u16 36", "_ZN19SampleCtrlModelDataC4EP12J3DModelData\n_ZN19SampleCtrlModelData13makeHierarchyEP8J3DJoint", "");
@@ -262,6 +269,7 @@ public unsafe partial class SampleCtrlModelData : global::SunNet.Engine.GameClas
     public global::SunNet.Engine.SampleCtrlJoint makeHierarchy(global::SunNet.Engine.J3DJoint a1) { { return At<global::SunNet.Engine.SampleCtrlJoint>(((delegate* unmanaged<nint, nint, nint>)L_.Function(1))(Check(), To(a1))); } }
 }
 /// <summary>SampleCtrlShape, 24 bytes.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN15SampleCtrlShapeC4EP8J3DShape\t\t0\t93\t\t")]
 public unsafe partial class SampleCtrlShape : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.SampleCtrlShape>
 {
     private static readonly ClassLayout L_ = new("SampleCtrlShape", "15SampleCtrlShape", 24, "unk4 * 8\nunk8 u8 10", "_ZN15SampleCtrlShapeC4EP8J3DShape", "");

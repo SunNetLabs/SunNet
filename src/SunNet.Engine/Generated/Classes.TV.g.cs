@@ -8,6 +8,7 @@ using System.Runtime.InteropServices;
 namespace SunNet.Engine;
 
 /// <summary>TViking, 448 bytes. It derives from THorizontalViking.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN7TVikingC4EPKc\t\t0\t1\t\t\ncontrol\t_ZN7TViking7controlEv\t\t0\t\t\t\ninitMapObj\t_ZN7TViking10initMapObjEv\t\t0\t\t\t\nloadAfter\t_ZN7TViking9loadAfterEv\t\t0\t\t\t\nreset\t_ZN7TViking5resetEv\t\t0\t\t\t1: TViking.loadAfter\nroll\t_ZN7TViking4rollEv\t\t0\t\t\t")]
 public unsafe partial class TViking : global::SunNet.Engine.THorizontalViking, IGameClass<global::SunNet.Engine.TViking>
 {
     private static readonly ClassLayout L_ = new("TViking", "7TViking", 448, "mMode s32 1B0\nmSwingSpeedMin f32 1B4\nmSpeedGainFwd f32 1B8\nmSpeedGainBack f32 1BC", "_ZN7TVikingC4EPKc\n_ZN7TViking4rollEv", "");

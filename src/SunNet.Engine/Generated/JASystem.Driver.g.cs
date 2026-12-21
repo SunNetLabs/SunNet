@@ -80,6 +80,7 @@ public enum CalcStyle : uint
     CALC_WEIGHT = 2,
 }
 /// <summary>The functions of the game that no class has.</summary>
+[global::SunNet.Engine.GameFunctions("getMixerLevel\t_ZN8JASystem6Driver13getMixerLevelEv\ts\t26\t\t\t\ngetOutputMode\t_ZN8JASystem6Driver13getOutputModeEv\ts\t18\t\t\t\ngetUpdateInterval\t_ZN8JASystem6Driver17getUpdateIntervalEv\ts\t12\t\t\t\ninit\t_ZN8JASystem6Driver4initEv\ts\t0\t\t\t\nsetDSPQueueNum\t_ZN8JASystem6Driver14setDSPQueueNumEj\ts\t0\t18\t\t\nsetMixerLevel\t_ZN8JASystem6Driver13setMixerLevelEff\ts\t0\t5,5\t\t\nsetOutputMode\t_ZN8JASystem6Driver13setOutputModeEj\ts\t0\t18\t\t\nsetUpdateInterval\t_ZN8JASystem6Driver17setUpdateIntervalEh\ts\t0\t12\t\t\nupdatecallDSPChannel\t_ZN8JASystem6Driver20updatecallDSPChannelEPNS_11TDSPChannelEj\ts\t7\t192,18\t\t")]
 public static unsafe class JASystemDriverFunctions
 {
     private static readonly ClassLayout L_ = new("", "", 0, "", "_ZN8JASystem6Driver13getMixerLevelEv\n_ZN8JASystem6Driver13getOutputModeEv\n_ZN8JASystem6Driver17getUpdateIntervalEv\n_ZN8JASystem6Driver4initEv\n_ZN8JASystem6Driver14setDSPQueueNumEj\n_ZN8JASystem6Driver13setMixerLevelEff\n_ZN8JASystem6Driver13setOutputModeEj\n_ZN8JASystem6Driver17setUpdateIntervalEh\n_ZN8JASystem6Driver20updatecallDSPChannelEPNS_11TDSPChannelEj", "");

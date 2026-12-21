@@ -8,6 +8,7 @@ using System.Runtime.InteropServices;
 namespace SunNet.Engine.JASystem.ChGlobal;
 
 /// <summary>The functions of the game that no class has.</summary>
+[global::SunNet.Engine.GameFunctions("alloc\t_ZN8JASystem8ChGlobal5allocEPNS_11TChannelMgrEj\ts\t18\t191,18\t\t\ngetChannelHandle\t_ZN8JASystem8ChGlobal16getChannelHandleEj\ts\t190\t18\t\t\ngetGlobalHandle\t_ZN8JASystem8ChGlobal15getGlobalHandleEv\ts\t18\t\t\t\ninit\t_ZN8JASystem8ChGlobal4initEv\ts\t0\t\t\t\nrelease\t_ZN8JASystem8ChGlobal7releaseEPNS_8TChannelE\ts\t7\t190\t\t\nreleaseAll\t_ZN8JASystem8ChGlobal10releaseAllEPNS_11TChannelMgrE\ts\t7\t191\t\t")]
 public static unsafe class JASystemChGlobalFunctions
 {
     private static readonly ClassLayout L_ = new("", "", 0, "", "_ZN8JASystem8ChGlobal5allocEPNS_11TChannelMgrEj\n_ZN8JASystem8ChGlobal16getChannelHandleEj\n_ZN8JASystem8ChGlobal15getGlobalHandleEv\n_ZN8JASystem8ChGlobal4initEv\n_ZN8JASystem8ChGlobal7releaseEPNS_8TChannelE\n_ZN8JASystem8ChGlobal10releaseAllEPNS_11TChannelMgrE", "");

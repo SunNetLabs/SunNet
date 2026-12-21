@@ -20,6 +20,7 @@ public unsafe partial class TRandom__TRandom_fast_ : global::SunNet.Engine.JMath
     public TRandom__TRandom_fast_() : base(default(GamePointer)) => AllocateBare();
 }
 /// <summary>JMath::TRandom_enough_, 136 bytes.</summary>
+[global::SunNet.Engine.GameFunctions("setSeed\t_ZN5JMath15TRandom_enough_7setSeedEj\t\t0\t18\t\t")]
 public unsafe partial class TRandom_enough_ : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.JMath.TRandom_enough_>
 {
     private static readonly ClassLayout L_ = new("JMath::TRandom_enough_", "N5JMath15TRandom_enough_E", 136, "unk0 u32 0\nunk4 u32 4\nunk8 u32[32] 8", "_ZN5JMath15TRandom_enough_7setSeedEj", "");
@@ -40,6 +41,7 @@ public unsafe partial class TRandom_enough_ : global::SunNet.Engine.GameClass, I
     public void setSeed(uint a1) { { ((delegate* unmanaged<nint, uint, void>)L_.Function(0))(Check(), a1); } }
 }
 /// <summary>JMath::TRandom_fast_, 4 bytes.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN5JMath13TRandom_fast_C4Ej\t\t0\t18\t\t")]
 public unsafe partial class TRandom_fast_ : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.JMath.TRandom_fast_>
 {
     private static readonly ClassLayout L_ = new("JMath::TRandom_fast_", "N5JMath13TRandom_fast_E", 4, "value u32 0", "_ZN5JMath13TRandom_fast_C4Ej", "");

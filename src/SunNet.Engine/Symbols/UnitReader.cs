@@ -93,6 +93,8 @@ internal sealed unsafe class UnitReader
                 case 0x03: die.Name = text; break;
                 case 0x0B: die.Size = (int)value; break;
                 case 0x0D: die.Bits = (int)value; break;
+                case 0x11 or 0x55: die.HasCode = true; break;
+                case 0x31: die.Origin = value; break;
                 case 0x1C: die.Value = value; break;
                 case 0x34: die.IsArtificial = value != 0; break;
                 case 0x38: die.Location = (int)value; break;

@@ -8,6 +8,7 @@ using System.Runtime.InteropServices;
 namespace SunNet.Engine.MSLoadWave;
 
 /// <summary>The functions of the game that no class has.</summary>
+[global::SunNet.Engine.GameFunctions("loadWaveBackword\t_ZN10MSLoadWave16loadWaveBackwordEii\ts\t3\t7,7\t\t")]
 public static unsafe class MSLoadWaveFunctions
 {
     private static readonly ClassLayout L_ = new("", "", 0, "", "_ZN10MSLoadWave16loadWaveBackwordEii", "");

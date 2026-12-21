@@ -342,6 +342,7 @@ public unsafe partial class TList_MActorSubAnmInfo_TAllocator_MActorSubAnmInfo :
     }
 }
 /// <summary>JGadget::TList&lt;SDLDrawBufToken*, JGadget::TAllocator&lt;SDLDrawBufToken*&gt; &gt;, 24 bytes.</summary>
+[global::SunNet.Engine.GameFunctions("clear\t_ZN7JGadget5TListIP15SDLDrawBufTokenNS_10TAllocatorIS2_EEE5clearEv\t\t0\t\t\t1: SDLModel.SDLModel")]
 public unsafe partial class TList_SDLDrawBufTokenPtr_TAllocator_SDLDrawBufTokenPtr : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.JGadget.TList_SDLDrawBufTokenPtr_TAllocator_SDLDrawBufTokenPtr>
 {
     private static readonly ClassLayout L_ = new("JGadget::TList<SDLDrawBufToken*, JGadget::TAllocator<SDLDrawBufToken*> >", "N7JGadget5TListIP15SDLDrawBufTokenNS_10TAllocatorIS2_EEEE", 24, "mAllocator JGadget::TAllocator<SDLDrawBufToken*> 0\nmSize u32 4\noEnd_ JGadget::TList<SDLDrawBufToken*,_JGadget::TAllocator<SDLDrawBufToken*>_>::TNode_ 8", "_ZN7JGadget5TListIP15SDLDrawBufTokenNS_10TAllocatorIS2_EEE5clearEv", "");
@@ -1010,6 +1011,7 @@ public unsafe partial class TList_pointer_THitActorPtr : global::SunNet.Engine.J
     }
 }
 /// <summary>JGadget::TList_pointer_void, 24 bytes. It derives from JGadget::TList&lt;void*, JGadget::TAllocator&lt;void*&gt; &gt;.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN7JGadget18TList_pointer_voidC4ERKNS_10TAllocatorIPvEE\t\t0\t219\t\t\ninsert\t_ZN7JGadget18TList_pointer_void6insertENS_5TListIPvNS_10TAllocatorIS2_EEE8iteratorERKS2_\t\t220\t220,29\t\t")]
 public unsafe partial class TList_pointer_void : global::SunNet.Engine.JGadget.TList_voidPtr_TAllocator_voidPtr, IGameClass<global::SunNet.Engine.JGadget.TList_pointer_void>
 {
     private static readonly ClassLayout L_ = new("JGadget::TList_pointer_void", "N7JGadget18TList_pointer_voidE", 24, "", "_ZN7JGadget18TList_pointer_voidC4ERKNS_10TAllocatorIPvEE\n_ZN7JGadget18TList_pointer_void6insertENS_5TListIPvNS_10TAllocatorIS2_EEE8iteratorERKS2_", "");
@@ -1024,6 +1026,7 @@ public unsafe partial class TList_pointer_void : global::SunNet.Engine.JGadget.T
     public global::SunNet.Engine.JGadget.TList_voidPtr_TAllocator_voidPtr.iterator insert(global::SunNet.Engine.JGadget.TList_voidPtr_TAllocator_voidPtr.iterator a1, nint* a2) { { ulong result_ = ((delegate* unmanaged<nint, ulong, nint, ulong>)L_.Function(1))(Check(), *(ulong*)a1.Check(), (nint)a2); return Copy<global::SunNet.Engine.JGadget.TList_voidPtr_TAllocator_voidPtr.iterator>((nint)(&result_)); } }
 }
 /// <summary>JGadget::TNodeLinkList, 24 bytes.</summary>
+[global::SunNet.Engine.GameFunctions("Erase\t_ZN7JGadget13TNodeLinkList5EraseEPNS_13TLinkListNodeE\t\t221\t222\t\t4: JGadget.TNodeLinkList.Remove, JGadget.TNodeLinkList.erase, JGadget.TNodeLinkList.erase\nInsert\t_ZN7JGadget13TNodeLinkList6InsertENS0_8iteratorEPNS_13TLinkListNodeE\t\t221\t221,222\t\t2: JGadget.TNodeLinkList.Remove, JGadget.TNodeLinkList.splice\nRemove\t_ZN7JGadget13TNodeLinkList6RemoveEPNS_13TLinkListNodeE\t\t0\t222\t\t\nerase\t_ZN7JGadget13TNodeLinkList5eraseENS0_8iteratorES1_\t\t221\t221,221\t\t1: JGadget.TNodeLinkList.erase\nerase\t_ZN7JGadget13TNodeLinkList5eraseENS0_8iteratorE\t\t221\t221\t\t\nsplice\t_ZN7JGadget13TNodeLinkList6spliceENS0_8iteratorERS0_S1_\t\t0\t221,223,221\t\t1: JGadget.TNodeLinkList.Remove")]
 public unsafe partial class TNodeLinkList : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.JGadget.TNodeLinkList>
 {
     private static readonly ClassLayout L_ = new("JGadget::TNodeLinkList", "N7JGadget13TNodeLinkListE", 24, "count u32 0\nocObject_ JGadget::TLinkListNode 8", "_ZN7JGadget13TNodeLinkList5eraseENS0_8iteratorES1_\n_ZN7JGadget13TNodeLinkList5eraseENS0_8iteratorE\n_ZN7JGadget13TNodeLinkList6spliceENS0_8iteratorERS0_S1_\n_ZN7JGadget13TNodeLinkList6InsertENS0_8iteratorEPNS_13TLinkListNodeE\n_ZN7JGadget13TNodeLinkList5EraseEPNS_13TLinkListNodeE\n_ZN7JGadget13TNodeLinkList6RemoveEPNS_13TLinkListNodeE", "");
@@ -1156,6 +1159,7 @@ public unsafe partial class TSingleLinkListNode : global::SunNet.Engine.GameClas
     public global::SunNet.Engine.JGadget.TSingleLinkListNode mNext { get => At<global::SunNet.Engine.JGadget.TSingleLinkListNode>(*(nint*)Field(L_.Offset(0))); set => *(nint*)Field(L_.Offset(0)) = To(value); }
 }
 /// <summary>JGadget::TSingleNodeLinkList, 24 bytes.</summary>
+[global::SunNet.Engine.GameFunctions("Find\t_ZN7JGadget19TSingleNodeLinkList4FindEPKNS_19TSingleLinkListNodeE\t\t0\t224\t\t\nInsert\t_ZN7JGadget19TSingleNodeLinkList6InsertENS0_8iteratorEPNS_19TSingleLinkListNodeE\t\t225\t225,224\t\t\nRemove\t_ZN7JGadget19TSingleNodeLinkList6RemoveEPNS_19TSingleLinkListNodeE\t\t0\t224\t\t\nclear\t_ZN7JGadget19TSingleNodeLinkList5clearEv\t\t0\t\t\t\nerase\t_ZN7JGadget19TSingleNodeLinkList5eraseENS0_8iteratorES1_\t\t0\t225,225\t\t\nerase\t_ZN7JGadget19TSingleNodeLinkList5eraseENS0_8iteratorE\t\t0\t225\t\t\nreverse\t_ZN7JGadget19TSingleNodeLinkList7reverseEv\t\t0\t\t\t\nsplice\t_ZN7JGadget19TSingleNodeLinkList6spliceENS0_8iteratorERS0_S1_S1_\t\t0\t225,226,225,225\t\t\nsplice\t_ZN7JGadget19TSingleNodeLinkList6spliceENS0_8iteratorERS0_S1_\t\t0\t225,226,225\t\t\nsplice\t_ZN7JGadget19TSingleNodeLinkList6spliceENS0_8iteratorERS0_\t\t0\t225,226\t\t\nswap\t_ZN7JGadget19TSingleNodeLinkList4swapERS0_\t\t0\t226\t\t")]
 public unsafe partial class TSingleNodeLinkList : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.JGadget.TSingleNodeLinkList>
 {
     private static readonly ClassLayout L_ = new("JGadget::TSingleNodeLinkList", "N7JGadget19TSingleNodeLinkListE", 24, "count s32 0\nmHead * 8\nmTail * 10", "_ZN7JGadget19TSingleNodeLinkList6RemoveEPNS_19TSingleLinkListNodeE\n_ZN7JGadget19TSingleNodeLinkList6InsertENS0_8iteratorEPNS_19TSingleLinkListNodeE\n_ZN7JGadget19TSingleNodeLinkList4FindEPKNS_19TSingleLinkListNodeE\n_ZN7JGadget19TSingleNodeLinkList7reverseEv\n_ZN7JGadget19TSingleNodeLinkList4swapERS0_\n_ZN7JGadget19TSingleNodeLinkList6spliceENS0_8iteratorERS0_S1_S1_\n_ZN7JGadget19TSingleNodeLinkList6spliceENS0_8iteratorERS0_S1_\n_ZN7JGadget19TSingleNodeLinkList6spliceENS0_8iteratorERS0_\n_ZN7JGadget19TSingleNodeLinkList5clearEv\n_ZN7JGadget19TSingleNodeLinkList5eraseENS0_8iteratorES1_\n_ZN7JGadget19TSingleNodeLinkList5eraseENS0_8iteratorE", "");
@@ -1210,6 +1214,7 @@ public unsafe partial class TSingleNodeLinkList : global::SunNet.Engine.GameClas
     }
 }
 /// <summary>JGadget::TVector&lt;TCameraMapTool, JGadget::TAllocator&lt;TCameraMapTool&gt; &gt;, 48 bytes.</summary>
+[global::SunNet.Engine.GameFunctions("InsertRaw\t_ZN7JGadget7TVectorI14TCameraMapToolNS_10TAllocatorIS1_EEE9InsertRawEPS1_y\t\t10\t10,193\t\t")]
 public unsafe partial class TVector_TCameraMapTool_TAllocator_TCameraMapTool : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.JGadget.TVector_TCameraMapTool_TAllocator_TCameraMapTool>
 {
     private static readonly ClassLayout L_ = new("JGadget::TVector<TCameraMapTool, JGadget::TAllocator<TCameraMapTool> >", "N7JGadget7TVectorI14TCameraMapToolNS_10TAllocatorIS1_EEEE", 48, "mAllocator JGadget::TAllocator<TCameraMapTool> 0\npBegin_ * 8\npEnd_ * 10\nmCapacity u64 18\nmGrowthMul f32 20\nmGrowthAdd u64 28", "_ZN7JGadget7TVectorI14TCameraMapToolNS_10TAllocatorIS1_EEE9InsertRawEPS1_y", "");
@@ -1292,6 +1297,7 @@ public unsafe partial class TVector_TDrawSyncTokenRange_TAllocator_TDrawSyncToke
     }
 }
 /// <summary>JGadget::TVector&lt;TScenarioArchiveName, JGadget::TAllocator&lt;TScenarioArchiveName&gt; &gt;, 48 bytes.</summary>
+[global::SunNet.Engine.GameFunctions("InsertRaw\t_ZN7JGadget7TVectorI20TScenarioArchiveNameNS_10TAllocatorIS1_EEE9InsertRawEPS1_y\t\t227\t227,193\t\t")]
 public unsafe partial class TVector_TScenarioArchiveName_TAllocator_TScenarioArchiveName : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.JGadget.TVector_TScenarioArchiveName_TAllocator_TScenarioArchiveName>
 {
     private static readonly ClassLayout L_ = new("JGadget::TVector<TScenarioArchiveName, JGadget::TAllocator<TScenarioArchiveName> >", "N7JGadget7TVectorI20TScenarioArchiveNameNS_10TAllocatorIS1_EEEE", 48, "mAllocator JGadget::TAllocator<TScenarioArchiveName> 0\npBegin_ * 8\npEnd_ * 10\nmCapacity u64 18\nmGrowthMul f32 20\nmGrowthAdd u64 28", "_ZN7JGadget7TVectorI20TScenarioArchiveNameNS_10TAllocatorIS1_EEE9InsertRawEPS1_y", "");
@@ -1334,6 +1340,7 @@ public unsafe partial class TVector_TScenarioArchiveName_TAllocator_TScenarioArc
     }
 }
 /// <summary>JGadget::TVector&lt;TStageEventInfo, JGadget::TAllocator&lt;TStageEventInfo&gt; &gt;, 48 bytes.</summary>
+[global::SunNet.Engine.GameFunctions("InsertRaw\t_ZN7JGadget7TVectorI15TStageEventInfoNS_10TAllocatorIS1_EEE9InsertRawEPS1_y\t\t228\t228,193\t\t")]
 public unsafe partial class TVector_TStageEventInfo_TAllocator_TStageEventInfo : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.JGadget.TVector_TStageEventInfo_TAllocator_TStageEventInfo>
 {
     private static readonly ClassLayout L_ = new("JGadget::TVector<TStageEventInfo, JGadget::TAllocator<TStageEventInfo> >", "N7JGadget7TVectorI15TStageEventInfoNS_10TAllocatorIS1_EEEE", 48, "mAllocator JGadget::TAllocator<TStageEventInfo> 0\npBegin_ * 8\npEnd_ * 10\nmCapacity u64 18\nmGrowthMul f32 20\nmGrowthAdd u64 28", "_ZN7JGadget7TVectorI15TStageEventInfoNS_10TAllocatorIS1_EEE9InsertRawEPS1_y", "");
@@ -1376,6 +1383,7 @@ public unsafe partial class TVector_TStageEventInfo_TAllocator_TStageEventInfo :
     }
 }
 /// <summary>JGadget::TVector&lt;TStagePositionInfo, JGadget::TAllocator&lt;TStagePositionInfo&gt; &gt;, 48 bytes.</summary>
+[global::SunNet.Engine.GameFunctions("InsertRaw\t_ZN7JGadget7TVectorI18TStagePositionInfoNS_10TAllocatorIS1_EEE9InsertRawEPS1_y\t\t229\t229,193\t\t")]
 public unsafe partial class TVector_TStagePositionInfo_TAllocator_TStagePositionInfo : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.JGadget.TVector_TStagePositionInfo_TAllocator_TStagePositionInfo>
 {
     private static readonly ClassLayout L_ = new("JGadget::TVector<TStagePositionInfo, JGadget::TAllocator<TStagePositionInfo> >", "N7JGadget7TVectorI18TStagePositionInfoNS_10TAllocatorIS1_EEEE", 48, "mAllocator JGadget::TAllocator<TStagePositionInfo> 0\npBegin_ * 8\npEnd_ * 10\nmCapacity u64 18\nmGrowthMul f32 20\nmGrowthAdd u64 28", "_ZN7JGadget7TVectorI18TStagePositionInfoNS_10TAllocatorIS1_EEE9InsertRawEPS1_y", "");
@@ -1418,6 +1426,7 @@ public unsafe partial class TVector_TStagePositionInfo_TAllocator_TStagePosition
     }
 }
 /// <summary>JGadget::TVector&lt;void*, JGadget::TAllocator&lt;void*&gt; &gt;, 48 bytes.</summary>
+[global::SunNet.Engine.GameFunctions("InsertRaw\t_ZN7JGadget7TVectorIPvNS_10TAllocatorIS1_EEE9InsertRawEPS1_y\t\t29\t29,193\t\t1: JGadget.TVector_pointer_void.InsertRaw")]
 public unsafe partial class TVector_voidPtr_TAllocator_voidPtr : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.JGadget.TVector_voidPtr_TAllocator_voidPtr>
 {
     private static readonly ClassLayout L_ = new("JGadget::TVector<void*, JGadget::TAllocator<void*> >", "N7JGadget7TVectorIPvNS_10TAllocatorIS1_EEEE", 48, "mAllocator JGadget::TAllocator<void*> 0\npBegin_ * 8\npEnd_ * 10\nmCapacity u64 18\nmGrowthMul f32 20\nmGrowthAdd u64 28", "_ZN7JGadget7TVectorIPvNS_10TAllocatorIS1_EEE9InsertRawEPS1_y", "");
@@ -1530,6 +1539,7 @@ public unsafe partial class TVector_pointer_TStageEventInfoPtr : global::SunNet.
     public GameItems<global::SunNet.Engine.TStageEventInfo> Items => new(this);
 }
 /// <summary>JGadget::TVector_pointer_void, 48 bytes. It derives from JGadget::TVector&lt;void*, JGadget::TAllocator&lt;void*&gt; &gt;.</summary>
+[global::SunNet.Engine.GameFunctions(".ctor\t_ZN7JGadget20TVector_pointer_voidC4ERKNS_10TAllocatorIPvEE\t\t0\t219\t\t\n.ctor\t_ZN7JGadget20TVector_pointer_voidC4EyRKPvRKNS_10TAllocatorIS1_EE\t\t0\t193,29,219\t\t\nInsertRaw\t_ZN7JGadget20TVector_pointer_void9InsertRawEPPvy\t\t29\t29,193\t\t\nResizeRaw\t_ZN7JGadget20TVector_pointer_void9ResizeRawEy\t\t29\t193\t\t\nassign\t_ZN7JGadget20TVector_pointer_void6assignEyRKPv\t\t0\t193,29\t\t\nerase\t_ZN7JGadget20TVector_pointer_void5eraseEPPv\t\t29\t29\t\t\nerase\t_ZN7JGadget20TVector_pointer_void5eraseEPPvS2_\t\t29\t29,29\t\t\ninsert\t_ZN7JGadget20TVector_pointer_void6insertEPPvRKS1_\t\t29\t29,29\t\t\ninsert\t_ZN7JGadget20TVector_pointer_void6insertEPPvyRKS1_\t\t0\t29,193,29\t\t\nreserve\t_ZN7JGadget20TVector_pointer_void7reserveEy\t\t0\t193\t\t\nresize\t_ZN7JGadget20TVector_pointer_void6resizeEyRKPv\t\t0\t193,29\t\t")]
 public unsafe partial class TVector_pointer_void : global::SunNet.Engine.JGadget.TVector_voidPtr_TAllocator_voidPtr, IGameClass<global::SunNet.Engine.JGadget.TVector_pointer_void>
 {
     private static readonly ClassLayout L_ = new("JGadget::TVector_pointer_void", "N7JGadget20TVector_pointer_voidE", 48, "", "_ZN7JGadget20TVector_pointer_voidC4ERKNS_10TAllocatorIPvEE\n_ZN7JGadget20TVector_pointer_voidC4EyRKPvRKNS_10TAllocatorIS1_EE\n_ZN7JGadget20TVector_pointer_void6insertEPPvRKS1_\n_ZN7JGadget20TVector_pointer_void6insertEPPvyRKS1_\n_ZN7JGadget20TVector_pointer_void5eraseEPPv\n_ZN7JGadget20TVector_pointer_void5eraseEPPvS2_\n_ZN7JGadget20TVector_pointer_void6assignEyRKPv\n_ZN7JGadget20TVector_pointer_void6resizeEyRKPv\n_ZN7JGadget20TVector_pointer_void7reserveEy\n_ZN7JGadget20TVector_pointer_void9InsertRawEPPvy\n_ZN7JGadget20TVector_pointer_void9ResizeRawEy", "");

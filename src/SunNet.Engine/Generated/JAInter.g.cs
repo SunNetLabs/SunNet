@@ -8,6 +8,7 @@ using System.Runtime.InteropServices;
 namespace SunNet.Engine.JAInter;
 
 /// <summary>JAInter::TAsnData, 1 bytes.</summary>
+[global::SunNet.Engine.GameFunctions("readAsnFile\t_ZN7JAInter8TAsnData11readAsnFileEv\t\t0\t\t\t")]
 public unsafe partial class TAsnData : global::SunNet.Engine.GameClass, IGameClass<global::SunNet.Engine.JAInter.TAsnData>
 {
     private static readonly ClassLayout L_ = new("JAInter::TAsnData", "N7JAInter8TAsnDataE", 1, "", "_ZN7JAInter8TAsnData7asnDataE\n_ZN7JAInter8TAsnData11asnFileNameE\n_ZN7JAInter8TAsnData11readAsnFileEv", "");

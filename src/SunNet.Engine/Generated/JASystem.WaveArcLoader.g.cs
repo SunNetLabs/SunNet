@@ -30,6 +30,7 @@ public unsafe partial class TObject : global::SunNet.Engine.GameClass, IGameClas
     [UnmanagedCallersOnly] private static nint getHeap_232(nint self_) { try { return To(Called<global::SunNet.Engine.JASystem.WaveArcLoader.TObject>(self_).getHeap()); } catch (Exception e_) { Failed(self_, "getHeap", e_); return default; } }
 }
 /// <summary>The functions of the game that no class has.</summary>
+[global::SunNet.Engine.GameFunctions("eraseWave\t_ZN8JASystem13WaveArcLoader9eraseWaveEPNS0_7TObjectE\ts\t3\t1079\t\t\ngetCurrentDir\t_ZN8JASystem13WaveArcLoader13getCurrentDirEv\ts\t1\t\t\t\ngetRootHeap\t_ZN8JASystem13WaveArcLoader11getRootHeapEv\ts\t176\t\t\t\ninit\t_ZN8JASystem13WaveArcLoader4initEj\ts\t0\t18\t\t\ninit\t_ZN8JASystem13WaveArcLoader4initEv\ts\t3\t\t\t\nloadWave\t_ZN8JASystem13WaveArcLoader8loadWaveEPNS0_7TObjectE\ts\t3\t1079\t\t\nsetCurrentDir\t_ZN8JASystem13WaveArcLoader13setCurrentDirEPKc\ts\t0\t1\t\t")]
 public static unsafe class JASystemWaveArcLoaderFunctions
 {
     private static readonly ClassLayout L_ = new("", "", 0, "", "_ZN8JASystem13WaveArcLoader9eraseWaveEPNS0_7TObjectE\n_ZN8JASystem13WaveArcLoader13getCurrentDirEv\n_ZN8JASystem13WaveArcLoader11getRootHeapEv\n_ZN8JASystem13WaveArcLoader4initEj\n_ZN8JASystem13WaveArcLoader4initEv\n_ZN8JASystem13WaveArcLoader8loadWaveEPNS0_7TObjectE\n_ZN8JASystem13WaveArcLoader13setCurrentDirEPKc", "");
