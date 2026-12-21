@@ -52,7 +52,7 @@ Things to know:
 dotnet run --project tools/SunNet.Bindings       # after a change of the header or of the generator
 dotnet test --project tests/SunNet.Tests
 dotnet publish tests/SunNet.SmokeMod -c Release
-dotnet run --project tools/SunNet.GameRunner -- <the folder publish names>
+dotnet run --project tools/SunNet.GameRunner -- <the folder publish names> --expect "SMOKE PASSED"
 ```
 
 The runner needs `SUNNET_DISC_IMAGE`, the path of your disc image of the game.

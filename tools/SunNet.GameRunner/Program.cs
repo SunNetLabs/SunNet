@@ -3,7 +3,7 @@ using SunNet.GameRunner;
 if (args.Length == 0)
 {
     Console.Error.WriteLine("""
-        usage: SunNet.GameRunner <mod folder>... [--seconds 40] [--stage 1,1] [--shots 600,900] [--out artifacts/game]
+        usage: SunNet.GameRunner <mod folder>... [--seconds 40] [--stage 1,1] [--shots 600,900] [--expect "text of the log"] [--out artifacts/game]
         SUNNET_DISC_IMAGE names the disc image of the game; SUNNET_GAME its sms.exe, the launcher's by default.
         """);
     return 2;
@@ -11,7 +11,7 @@ if (args.Length == 0)
 
 var mods = new List<string>();
 int seconds = 40;
-string stage = "1,1", shots = "", output = Path.Combine("artifacts", "game");
+string stage = "1,1", shots = "", expected = "", output = Path.Combine("artifacts", "game");
 for (int i = 0; i < args.Length; i++)
 {
     switch (args[i])
@@ -19,6 +19,7 @@ for (int i = 0; i < args.Length; i++)
         case "--seconds": seconds = int.Parse(args[++i]); break;
         case "--stage": stage = args[++i]; break;
         case "--shots": shots = args[++i]; break;
+        case "--expect": expected = args[++i]; break;
         case "--out": output = args[++i]; break;
         default: mods.Add(args[i]); break;
     }
@@ -82,13 +83,12 @@ foreach (string line in lines.Where(l => mods.Any(m => l.Contains(Path.GetFileNa
     Console.WriteLine(line);
 }
 
-string[] refused = [.. mods.Select(m => Path.GetFileName(Path.TrimEndingDirectorySeparator(m))).Where(m => !lines.Any(l => l.Contains($"[mod:{m}] loaded ", StringComparison.Ordinal)))];
-foreach (string mod in refused)
+bool missing = expected.Length > 0 && !lines.Any(l => l.Contains(expected, StringComparison.Ordinal));
+if (missing)
 {
-    Console.WriteLine($"{mod} was not loaded.");
+    Console.WriteLine($"The log does not have: {expected}");
 }
 
-bool failed = refused.Length > 0 || lines.Any(l => l.Contains("SMOKE FAILED", StringComparison.Ordinal));
 Console.WriteLine(ended is null ? $"The game ran for {seconds} s and was stopped." : $"The game ended by itself with 0x{ended:X8}.");
 Console.WriteLine($"Log: {log}");
-return failed || ended is not null ? 1 : 0;
+return missing || ended is not null ? 1 : 0;

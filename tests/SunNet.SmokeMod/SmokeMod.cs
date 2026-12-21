@@ -5,6 +5,12 @@ namespace SunNet.SmokeMod;
 /// <summary>Checks the tables of functions, the events, exceptions and the way back to the game's thread.</summary>
 public sealed class SmokeMod : Mod
 {
+    // 17 sizes, 16 tables without a missing function, 2 awaits, 3 nozzle changes.
+    private const int Checks = 38;
+
+    private static int _passed;
+    private static int _failed;
+
     private int _frames;
     private int _ticks;
     private IDisposable? _nozzle;
@@ -55,10 +61,12 @@ public sealed class SmokeMod : Mod
     {
         if (actual == expected)
         {
+            _passed++;
             Log.Info($"SMOKE ok {what}: {actual}");
         }
         else
         {
+            _failed++;
             Log.Error($"SMOKE FAILED {what}: {actual}, expected {expected}");
         }
     }
@@ -120,7 +128,8 @@ public sealed class SmokeMod : Mod
     {
         if (++_frames % 300 == 0)
         {
-            Log.Info($"SMOKE frame {_frames}, {Seen.Count} kinds of events, {_ticks} ticks");
+            // Said again and again: the game's log may lose a line when two of its threads write at once.
+            Log.Info($"SMOKE {(_failed == 0 && _passed == Checks ? "PASSED" : "so far")}: {_passed} of {Checks} checks, {_failed} failed, frame {_frames}, {Seen.Count} kinds of events, {_ticks} ticks");
         }
     }
 

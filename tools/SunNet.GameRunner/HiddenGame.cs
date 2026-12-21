@@ -1,4 +1,5 @@
 using System.ComponentModel;
+using System.IO.Pipes;
 using System.Runtime.InteropServices;
 
 namespace SunNet.GameRunner;
@@ -18,12 +19,20 @@ internal static unsafe partial class HiddenGame
         }
 
         nint desktop = Check(CreateDesktop(Desktop, 0, 0, 0, 0x10000000 /* GENERIC_ALL */, 0));
-        using var output = new FileStream(log, FileMode.Create, FileAccess.Write, FileShare.ReadWrite | FileShare.Inheritable);
-        nint handle = output.SafeFileHandle.DangerousGetHandle();
+
+        // A pipe, not the file itself: the game writes from several threads, whose lines would overwrite each other there.
+        using var output = new AnonymousPipeServerStream(PipeDirection.In, HandleInheritability.Inheritable);
+        nint handle = output.ClientSafePipeHandle.DangerousGetHandle();
         fixed (char* name = Desktop)
         {
             var startup = new StartupInfo { Size = sizeof(StartupInfo), Desktop = name, Flags = 0x100 /* STARTF_USESTDHANDLES */, Output = handle, Error = handle };
             _ = Check(CreateProcess(game, 0, 0, 0, 1, 0x08000000 /* CREATE_NO_WINDOW */, 0, null, &startup, out ProcessInformation process));
+            output.DisposeLocalCopyOfClientHandle();
+            Task copy = Task.Run(() =>
+            {
+                using FileStream file = File.Create(log);
+                output.CopyTo(file);
+            });
             try
             {
                 if (WaitForSingleObject(process.Process, (uint)time.TotalMilliseconds) != 0)
@@ -38,6 +47,7 @@ internal static unsafe partial class HiddenGame
             }
             finally
             {
+                copy.Wait();
                 _ = CloseHandle(process.Thread);
                 _ = CloseHandle(process.Process);
                 _ = CloseDesktop(desktop);
