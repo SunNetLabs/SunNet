@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Writes src/SunNet.Engine/Generated from the debug information of the game: the launcher's, or the one SUNNET_GAME names.
+       Run from the root of the repository: dotnet run (project) tools/SunNet.EngineBindings
+       It has the sources of the reader and not the library, so that a wrong generation never prevents the next one. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../src/SunNet.Engine/Symbols/*.cs" LinkBase="Symbols" />
+    <Compile Include="../../src/SunNet.Engine/EngineException.cs" LinkBase="Symbols" />
+  </ItemGroup>
+</Project>
