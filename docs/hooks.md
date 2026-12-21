@@ -97,9 +97,31 @@ A script that is saved again keeps its turn.
 
   When it does not matter to your mod, write `#pragma warning disable SUNNET008` at the top of the file.
 - **Tell functions that are one.** When two functions have the very same code, the game may keep one for both. The build warns you of that too (`SUNNET009`).
-- **Change the middle of a function.** A hook is before, after, or in place of the whole. Take what it calls, or write it again in C#.
+- **Change the middle of a function.** A hook is before, after, or in place of the whole. Take what it calls, write it again in C#, or see whether [a mod for the GameCube](#bring-a-mod-from-the-gamecube) changes it at a place that the port knows.
 - **Change a field behind its caller's back, always.** The compiler knows what each function leaves alone, and the caller may go on with the value it had read before. If a change seems not to be seen, make it in a hook of the caller.
 - **Hook what the build does not have**: a function that is only there as copies (`SUNNET005`).
+
+## Bring a mod from the GameCube
+
+A mod for the GameCube, made with Kuribo or BetterSunshineEngine, writes over the instructions of the game at their addresses. The port has other instructions, but it asks at the addresses that Super Mario Eclipse and the mods in it use whether something is to be done there. A mod of yours may answer:
+
+```csharp
+// SMS_PATCH_BL(0x80254534, onJump), with SMS_FROM_GPR(30, mario) in onJump
+[GameCubeHook(0x80254534)]
+private void OnJump([Register(30)] TMario mario) => mario.mVel = mario.mVel with { Y = 60 };
+
+// SMS_WRITE_32(0x8024BC10, 0x48000068)
+GameCubePatch.Word(0x8024BC10, 0x48000068);
+```
+
+- **The game's own code does not run there.** There is no `original`: do what it did, if you still want it.
+- **Take and return what the port has there.** Search [its source](https://github.com/chasem-dev/sms-pc-port) for the address: `SMS_MOD_CALLM(0x8024C394, TMario, onYoshi, …)` takes the object, then what the function takes. Nothing checks it, and the game crashes when it is wrong.
+- **An address that the port does not ask about does nothing.** `GameCubePatch.IsReached` tells whether the game came there.
+- **The addresses are those of the American game**, GMSE01, whatever the disc of the player.
+- **An exception stays out of the game.** The log says so, and the game's own code is back at that place.
+- **A `Word` replaces one instruction by another**, and may be switched as the mod runs, by its `IsOn`. The port understands those that known mods write there.
+
+One method may have several addresses. When two mods answer at one, the last loaded counts.
 
 ## By hand
 
