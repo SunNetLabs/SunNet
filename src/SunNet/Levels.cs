@@ -7,6 +7,8 @@ namespace SunNet;
 /// <summary>The levels the player added to the game. Their Shines never count among the game's own. Mod API 1.9: on an older game each member throws <see cref="NotSupportedException"/>.</summary>
 public static unsafe class Levels
 {
+    private static bool _listed;
+
     /// <summary>All of them, by name. Read again each time.</summary>
     public static CustomLevel[] All
     {
@@ -32,6 +34,14 @@ public static unsafe class Levels
         get
         {
             Need(Table->Levels);
+
+            // The game looks for the one it is in among those it listed, and lists them only when it is asked how many there are.
+            if (!_listed)
+            {
+                _ = Table->Levels->Count();
+                _listed = true;
+            }
+
             return Table->Levels->Current() is >= 0 and int index ? Read(index) : null;
         }
     }
