@@ -1,4 +1,5 @@
 using System.Numerics;
+using SunNet.Hosting;
 using static SunNet.Native.NativeApi;
 
 namespace SunNet;
@@ -25,5 +26,28 @@ public static unsafe class Sound
         {
             return Table->Audio->PlayClip(samples, clip.Samples.Length, clip.Rate, volume) != 0;
         }
+    }
+
+    /// <summary>Plays music of the mod's own in place of the game's, over and over, until <see cref="StopMusic"/>. It waits while the game is paused. Mod API 1.9.</summary>
+    /// <param name="clip">The music. The same again goes on where it is, at the new volume.</param>
+    /// <param name="volume">How loud: 1 as recorded.</param>
+    /// <exception cref="NotSupportedException">The game is older.</exception>
+    public static bool PlayMusic(MusicClip clip, float volume = 1)
+    {
+        ArgumentNullException.ThrowIfNull(clip);
+        Need(Table->Audio, &Table->Audio->PlayMusic);
+        Undo.Note(nameof(PlayMusic), StopMusic);
+        fixed (short* samples = clip.Samples.Span)
+        {
+            return Table->Audio->PlayMusic(samples, clip.Samples.Length / MusicClip.Channels, clip.Rate, clip.LoopStart, volume) != 0;
+        }
+    }
+
+    /// <summary>Stops the music of a mod: the game's own is heard again. Mod API 1.9.</summary>
+    /// <exception cref="NotSupportedException">The game is older.</exception>
+    public static void StopMusic()
+    {
+        Need(Table->Audio, &Table->Audio->PlayMusic);
+        _ = Table->Audio->PlayMusic(null, 0, 0, 0, 0);
     }
 }

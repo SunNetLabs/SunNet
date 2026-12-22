@@ -7,7 +7,7 @@ internal static class EventCatalog
 {
     /// <summary>
     /// The answers are those the game acts on (cancellable and consumable in the port's mod_runtime.cpp). The header also calls
-    /// WATER_LAND cancellable, but API 1.8 ignores the answer.
+    /// WATER_LAND cancellable, but API 1.9 ignores the answer.
     /// </summary>
     public static IReadOnlyList<EventSpec> All { get; } =
     [
@@ -61,7 +61,7 @@ internal static class EventCatalog
         new("FLAG_CHANGED", "SmsEvFlag", Cancel, "value"),
         new("SOUND", "SmsEvSound", Cancel, "id"),
         new("MUSIC", "SmsEvMusic", Cancel, "id"),
-        new("TALK", "SmsEvTalk", None, "message"),
+        new("TALK", "SmsEvTalk", None, "message", "text"),
         new("PAUSE", "SmsEvPause"),
         new("MODE_CHANGED", "SmsEvMode"),
         new("CUTSCENE_END", "SmsEvCutsceneEnd"),
@@ -178,6 +178,19 @@ internal static class EventCatalog
         ["SmsEvNetPlayer.character"] = "NetCharacter",
         ["SmsEvWaterLand.wall"] = "bool IsWall",
         ["SmsEvWaterLand.on"] = "= LandedOn",
+    };
+
+    /// <summary>The fields that payloads without a size got after API 1.8, and the table of the game's that came with them: without it, they are not there.</summary>
+    public static IReadOnlyDictionary<string, string> CameWith { get; } = new Dictionary<string, string>
+    {
+        ["SmsEvTalk.text"] = "Parts",
+    };
+
+    /// <summary>What a property's documentation says, when the header's own is for C.</summary>
+    public static IReadOnlyDictionary<string, string> Docs { get; } = new Dictionary<string, string>
+    {
+        ["SmsEvTalk.text"] = "What the balloon says in place of the message, for TalkPhase.Start or TalkPhase.Message; null for the message. Plain letters without accents: "
+            + "words are cut into lines of 30, '\\n' starts one, and each 3 lines are a page. Mod API 1.9: setting it on an older game throws NotSupportedException.",
     };
 
     /// <summary>Set along with a field: a place given to Mario counts only with has_position.</summary>

@@ -148,6 +148,18 @@ public static unsafe class Player
         set => _ = Table->Player->SetOutfit(-1, -1, value ? 1 : 0);
     }
 
+    /// <summary>His model. Mod API 1.9.</summary>
+    /// <exception cref="NotSupportedException">The game is older.</exception>
+    public static ActorModel Model => Part(SmsConstants.PartsMario);
+
+    /// <summary>Yoshi's model: none until he hatches. Mod API 1.9.</summary>
+    /// <exception cref="NotSupportedException">The game is older.</exception>
+    public static ActorModel YoshiModel => Part(SmsConstants.PartsYoshi);
+
+    /// <summary>FLUDD's model. Mod API 1.9.</summary>
+    /// <exception cref="NotSupportedException">The game is older.</exception>
+    public static ActorModel FluddModel => Part(SmsConstants.PartsFludd);
+
     /// <summary>Asks him to do something, as the game does.</summary>
     /// <param name="status">What.</param>
     /// <param name="argument">What the game takes with it.</param>
@@ -191,6 +203,41 @@ public static unsafe class Player
     /// <summary>Changes the height his fall counts from: a landing from no higher never stuns him.</summary>
     /// <param name="height">The height.</param>
     public static bool SetFallStart(float height) => Table->Player->SetFallStart(height) != 0;
+
+    /// <summary>Draws him laid along the ground below, as in the game's own slides, whatever he is doing. Mod API 1.9.</summary>
+    /// <param name="on">Whether to, until this mod is unloaded.</param>
+    /// <exception cref="NotSupportedException">The game is older.</exception>
+    public static bool SetGroundTilt(bool on)
+    {
+        Need(Table->Player, &Table->Player->SetGroundTilt);
+        Undo.Note(nameof(SetGroundTilt), static () => SetGroundTilt(false));
+        return Table->Player->SetGroundTilt(on ? 1 : 0) != 0;
+    }
+
+    /// <summary>Changes how his slide carries him on his belly or as he slips. On flat ground it dies away: ask each tick to keep it going. Mod API 1.9.</summary>
+    /// <param name="velocity">How, in units a frame. Its height does not count.</param>
+    /// <exception cref="NotSupportedException">The game is older.</exception>
+    public static bool SetSlideVelocity(Vector3 velocity)
+    {
+        Need(Table->Player, &Table->Player->SetSlideVelocity);
+        return Table->Player->SetSlideVelocity(&velocity) != 0;
+    }
+
+    /// <summary>Gives Yoshi's body a colour whatever fruit he ate, until this mod is unloaded. Mod API 1.9.</summary>
+    /// <param name="color">The colour, or null for the fruit's again.</param>
+    /// <exception cref="NotSupportedException">The game is older.</exception>
+    public static bool SetYoshiColor(Color? color)
+    {
+        Need(Table->Parts);
+        Undo.Note(nameof(SetYoshiColor), static () => SetYoshiColor(null));
+        return Table->Parts->YoshiColor(color?.Rgba ?? 0) != 0;
+    }
+
+    private static ActorModel Part(int which)
+    {
+        Need(Table->Parts);
+        return new ActorModel(Table->Parts->PlayerPart(which));
+    }
 
     private static SmsPlayer Get()
     {

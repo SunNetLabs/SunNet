@@ -14,6 +14,8 @@ internal static unsafe class FakeGame
     private static readonly SmsNetApi* Net = (SmsNetApi*)NativeMemory.AllocZeroed((nuint)sizeof(SmsNetApi));
     private static readonly SmsFilesApi* Files = (SmsFilesApi*)NativeMemory.AllocZeroed((nuint)sizeof(SmsFilesApi));
     private static readonly SmsModelApi* Models = (SmsModelApi*)NativeMemory.AllocZeroed((nuint)sizeof(SmsModelApi));
+    private static readonly SmsPartsApi* Parts = (SmsPartsApi*)NativeMemory.AllocZeroed((nuint)sizeof(SmsPartsApi));
+    private static readonly SmsBodiesApi* Bodies = (SmsBodiesApi*)NativeMemory.AllocZeroed((nuint)sizeof(SmsBodiesApi));
     private static readonly List<string> EventNames = [];
 
     private static delegate* unmanaged[Cdecl]<SmsMod*, SmsMod*, void*, int> _startScript;
@@ -47,7 +49,14 @@ internal static unsafe class FakeGame
     /// <summary>The place the last model was drawn at.</summary>
     public static float[] Place { get; } = new float[12];
 
-    public static int Load(Mod mod, ushort minor = SmsConstants.ModApiMinor)
+    /// <summary>The bodies that are there.</summary>
+    public static HashSet<uint> Solid { get; } = [];
+
+    /// <summary>Loads a mod.</summary>
+    /// <param name="mod">The mod.</param>
+    /// <param name="minor">The version of the game's API: before 9 it has no table after the models'.</param>
+    /// <param name="moved">The game has a table of its own after the models'.</param>
+    public static int Load(Mod mod, ushort minor = SmsConstants.ModApiMinor, bool moved = false)
     {
         Lines.Clear();
         Handlers.Clear();
@@ -56,6 +65,7 @@ internal static unsafe class FakeGame
         Commands.Clear();
         Provided.Clear();
         Kept.Clear();
+        Solid.Clear();
         Core->HostRuntime = &HostRuntime;
         Core->ModId = &ModId;
         Core->ModDir = &ModDir;
@@ -80,6 +90,19 @@ internal static unsafe class FakeGame
         Core->Log = &Log;
         Core->Subscribe = &Subscribe;
         Core->Unsubscribe = &Unsubscribe;
+        Parts->Size = (uint)sizeof(SmsPartsApi);
+        Parts->Magic = SmsConstants.PartsMagic;
+        Bodies->Size = (uint)sizeof(SmsBodiesApi);
+        Bodies->Magic = SmsConstants.BodiesMagic;
+        Bodies->Create = &CreateBody;
+        Bodies->Place = &PlaceBody;
+        Bodies->Destroy = &DestroyBody;
+        Core->Size = (uint)(minor < 9 ? (byte*)&Core->SetModOn - (byte*)Core : sizeof(SmsCoreApi));
+        Core->SetModOn = &SetModOn;
+        Api->Size = (uint)(minor < 9 ? (byte*)&Api->Parts - (byte*)Api : sizeof(SmsApi));
+        Api->Parts = moved ? null : Parts;
+        Api->Levels = moved ? (SmsLevelsApi*)Parts : null;
+        Api->Bodies = Bodies;
         Api->Major = 1;
         Api->Minor = minor;
         Api->Core = Core;
@@ -251,4 +274,21 @@ internal static unsafe class FakeGame
         Place.CopyTo(new Span<float>(place, 12));
         return 1;
     }
+
+    [UnmanagedCallersOnly(CallConvs = [typeof(CallConvCdecl)])]
+    private static int SetModOn(SmsMod* mod, byte* id, int on) => Marshal.PtrToStringUTF8((nint)id) == "other" ? 1 : 0;
+
+    [UnmanagedCallersOnly(CallConvs = [typeof(CallConvCdecl)])]
+    private static uint CreateBody(SmsMod* mod, System.Numerics.Vector3* corners, int triangles, uint ground)
+    {
+        uint body = Solid.Count == 0 ? 1 : Solid.Max() + 1;
+        _ = Solid.Add(body);
+        return body;
+    }
+
+    [UnmanagedCallersOnly(CallConvs = [typeof(CallConvCdecl)])]
+    private static int PlaceBody(uint body, float* place) => Solid.Contains(body) ? 1 : 0;
+
+    [UnmanagedCallersOnly(CallConvs = [typeof(CallConvCdecl)])]
+    private static int DestroyBody(SmsMod* mod, uint body) => Solid.Remove(body) ? 1 : 0;
 }

@@ -12,7 +12,7 @@ public static class SmsConstants
     /// <summary>SMS_MOD_API_MAJOR.</summary>
     public const int ModApiMajor = 1;
     /// <summary>SMS_MOD_API_MINOR.</summary>
-    public const int ModApiMinor = 8;
+    public const int ModApiMinor = 9;
     /// <summary>SMS_MOD_API_PRERELEASE.</summary>
     public const int ModApiPrerelease = 0;
     /// <summary>SMS_CONTINUE.</summary>
@@ -33,6 +33,18 @@ public static class SmsConstants
     public const int FilesCurrent = -2;
     /// <summary>"HFLD&quot;</summary>
     public const int HeldFluddMagic = 1145849416;
+    /// <summary>"PRTS&quot;</summary>
+    public const int PartsMagic = 1398035024;
+    /// <summary>SMS_PARTS_MARIO.</summary>
+    public const int PartsMario = 0;
+    /// <summary>SMS_PARTS_YOSHI.</summary>
+    public const int PartsYoshi = 1;
+    /// <summary>SMS_PARTS_FLUDD.</summary>
+    public const int PartsFludd = 2;
+    /// <summary>"LVLS&quot;</summary>
+    public const int LevelsMagic = 1397511756;
+    /// <summary>"BODS&quot;</summary>
+    public const int BodiesMagic = 1396985666;
 }
 
 /// <summary>A loaded mod, as the game holds it: only ever a pointer.</summary>
@@ -640,6 +652,8 @@ public unsafe struct SmsEvTalk
     public uint Message;
     /// <summary>TalkPhase.Message: the talk ends after this one</summary>
     public int Last;
+    /// <summary>TalkPhase.Message or TalkPhase.Start (an NPC with no message of its own): set to show this text in the balloon in place of the message&apos;s own (copied; ASCII; its words wrapped to the balloon&apos;s 30-character lines, for a line of its own, every 3 lines a page). Only on a game with SMS_API_HAS(api, parts): an older game&apos;s SmsEvTalk ends at `last` (it has no size), so setting it there writes past the event.</summary>
+    public byte* Text;
 }
 
 /// <summary>SmsEvPause of sms_mod.h.</summary>
@@ -836,6 +850,8 @@ public unsafe struct SmsCoreApi
     public delegate* unmanaged[Cdecl]<SmsMod*, byte*, byte*> ModInfo;
     /// <summary>API 1.1. Run the script mods whose mod.ini says `runtime = &lt;name &gt;` (the lua mod hosts &quot;lua&quot;). One host a runtime; script mods load after every native mod, and stop before their host unloads.</summary>
     public delegate* unmanaged[Cdecl]<SmsMod*, byte*, delegate* unmanaged[Cdecl]<SmsMod*, SmsMod*, void*, int>, delegate* unmanaged[Cdecl]<SmsMod*, SmsMod*, void*, void>, void*, int> HostRuntime;
+    /// <summary>(API 1.9; check size) Another mod loaded (on=1) or unloaded (0) for this session only: its switch in the Mods menu and the switches saved are left as they are, so the next start is as the player set it. It happens at the next frame, so is_loaded says so from then. A mod that switches one on for a while (a level that needs it) switches it off again after. 1 asked, 0 not: no such mod, or `id` is the asking mod&apos;s own.</summary>
+    public delegate* unmanaged[Cdecl]<SmsMod*, byte*, int, int> SetModOn;
 }
 
 /// <summary>SmsGameState of sms_mod.h.</summary>
@@ -986,6 +1002,8 @@ public unsafe struct SmsGameApi
     public delegate* unmanaged[Cdecl]<System.Numerics.Vector3*, float, System.Numerics.Vector3*, System.Numerics.Vector3*, int> OutOfWalls;
     /// <summary>(API 1.8; check size) One of the game&apos;s particle effects on an object, following it as it moves, as the game puts its own on its actors: at its model&apos;s joint `joint` (0 its first; a Shine&apos;s model has its effects on joint 2), or -1 at its position. The game&apos;s lasting effects (PARTICLE_* 253 to 466 and 486 to 504: a Shine&apos;s MS_SHINE_SENKO, _KIRA, _PROMI, _BOW, say) go on only while asked for: ask every tick (Events.Tick) to keep one, stop and it goes. Each such effect is on 32 objects at most at once (the game&apos;s own among them), and none on an object out of view (it starts again when seen). Any other effect plays once from the object, following it. 1 played or kept, 0 not: no such actor or joint, the actor gone or hidden, the effect not in this stage, or no room for it.</summary>
     public delegate* unmanaged[Cdecl]<nint, uint, int, int> ObjectParticle;
+    /// <summary>(API 1.9; check size) FLUDD says `text` in his balloon on the HUD, as with the game&apos;s own hints (with his voice), whether Mario has FLUDD now or not: ASCII, &apos; &apos; starts a line (wrap it yourself: about 30 letters a line, 3 lines), up to 1000 bytes (copied). It closes after `seconds` (0 or less: as long as the game&apos;s own would stay up). A mod&apos;s text up already is replaced at once (a count of 3, 2, 1 keeps up). A game message wanting the balloon takes it over. 1 shown, 0 not now (the game&apos;s own message is up, or no stage is being played): ask again later.</summary>
+    public delegate* unmanaged[Cdecl]<byte*, float, int> FluddSays;
 }
 
 /// <summary>SmsPlayer of sms_mod.h.</summary>
@@ -1088,6 +1106,10 @@ public unsafe struct SmsPlayerApi
     public delegate* unmanaged[Cdecl]<int> Burn;
     /// <summary>(API 1.8; check size) Takes points of health the game&apos;s own way, so reaching 0 loses a life. Under water it takes air instead. 0 when there is no Mario.</summary>
     public delegate* unmanaged[Cdecl]<int, int> Hurt;
+    /// <summary>(API 1.9; check size) Mario drawn laid along the ground under him (on=1), as in the game&apos;s own slides down a slope (his model turned to the ground&apos;s slant, and lifted onto it), whatever he is doing: a slide of a mod&apos;s own on a hill, so he is not drawn level, half in the slope. 0: as the game draws him. Each player&apos;s; a mod&apos;s goes when it unloads. 0 when there is no Mario.</summary>
+    public delegate* unmanaged[Cdecl]<int, int> SetGroundTilt;
+    /// <summary>(API 1.9; check size) The game&apos;s own slide motion (mSlideVel, units a frame, x and z; y unused) while Mario slides on his belly or slips: it moves him on, and the game takes him as still sliding (on flat ground its slide stops, and he gets up, once that motion has died away), so a mod keeping a slide going sets it each frame. 0 when there is no Mario.</summary>
+    public delegate* unmanaged[Cdecl]<System.Numerics.Vector3*, int> SetSlideVelocity;
 }
 
 /// <summary>SmsCamera of sms_mod.h.</summary>
@@ -1182,6 +1204,8 @@ public unsafe struct SmsDrawApi
     public delegate* unmanaged[Cdecl]<System.Numerics.Vector3*, float, int, uint, int, byte*, int> WorldText;
     /// <summary>A w x h rectangle at an anchor of the canvas for this frame, below (or above, at the bottom anchors) the ones other mods took there this frame, so panels never overlap. Returns 0 if it does not fit.</summary>
     public delegate* unmanaged[Cdecl]<SmsMod*, int, float, float, SunNet.Rect*, int> HudSlot;
+    /// <summary>(API 1.9; check size) A texture (.bti) of the player&apos;s own disc as an image: the disc file `file` itself (&quot;data/x.bti&quot;), or, with `member`, a file inside that archive (&quot;data/game_6.szs&quot;, &quot;timg/x.bti&quot;). A mod shows the game&apos;s art without carrying it. 0 if there is no such file or it is not a texture; freed like any image. Reads the disc: load once.</summary>
+    public delegate* unmanaged[Cdecl]<SmsMod*, byte*, byte*, uint> ImageFromDisc;
 }
 
 /// <summary>SmsPad of sms_mod.h.</summary>
@@ -1302,6 +1326,8 @@ public unsafe struct SmsAudioApi
     public delegate* unmanaged[Cdecl]<uint, System.Numerics.Vector3*, void> PlaySoundAt;
     /// <summary>API 1.8: a sound clip of the mod&apos;s own (16-bit mono PCM, `frames` long at `rate` a second) played over the game&apos;s sound at its effects&apos; volume, `volume` 1 as recorded. Copied: the mod&apos;s memory may go. A few at once; the oldest makes way. 1 played.</summary>
     public delegate* unmanaged[Cdecl]<short*, int, int, float, int> PlayClip;
+    /// <summary>(Check size reaches it.) Music of the mod&apos;s own: 16-bit stereo PCM (left, right interleaved; `frames` pairs at `rate` a second), played over the game&apos;s sound at the music&apos;s volume, `volume` 1 as recorded, looping from its end back to frame `loop_from`, held still while the game is paused. Copied. One at a time: a new one takes the place of the last; NULL stops it; the same music again keeps its place (its volume changed). The game&apos;s own music is silent while it plays. 1 done.</summary>
+    public delegate* unmanaged[Cdecl]<short*, int, int, int, float, int> PlayMusic;
 }
 
 /// <summary>SmsNativeApi of sms_mod.h.</summary>
@@ -1674,6 +1700,120 @@ public unsafe struct SmsModelApi
     public delegate* unmanaged[Cdecl]<SunNet.TexturedCorner*, int, uint, int, int> DrawTextured;
 }
 
+/// <summary>SmsPartsApi of sms_mod.h.</summary>
+[StructLayout(LayoutKind.Sequential)]
+public unsafe struct SmsPartsApi
+{
+    /// <summary>Size.</summary>
+    public uint Size;
+    /// <summary>SMS_PARTS_MAGIC</summary>
+    public uint Magic;
+    /// <summary>Where joint `name` of its model is in the world as it was last posed (rows: x, y, z, its axes in the first three columns, scaled as the model is, its place in the last), into out; NULL or &quot;&quot; its first joint. 1 found, 0 not (no such joint, no model). A Pianta&apos;s head: &quot;kubi&quot; (x up, y forward); a Strollin&apos; Stu&apos;s body: &quot;body&quot; (the same).</summary>
+    public delegate* unmanaged[Cdecl]<nint, byte*, float*, int> Joint;
+    /// <summary>How many joints its model has, and the name of the index-th (NULL past the last).</summary>
+    public delegate* unmanaged[Cdecl]<nint, int> JointCount;
+    /// <summary>Joint_name.</summary>
+    public delegate* unmanaged[Cdecl]<nint, int, byte*> JointName;
+    /// <summary>The parts of this one actor&apos;s model drawn with a material whose name holds `material` (&quot;fuku&quot; a Pianta&apos;s clothes; NULL or &quot;&quot; every part) drawn in a colour, as game-&gt;object_set_tint draws a whole model (its shading kept, alpha how far towards it, 0 back to its own). Kept until set again or the stage changes. Returns how many parts.</summary>
+    public delegate* unmanaged[Cdecl]<nint, byte*, uint, int> Tint;
+    /// <summary>Its materials&apos; names: how many, and the index-th (NULL past the last).</summary>
+    public delegate* unmanaged[Cdecl]<nint, int> MaterialCount;
+    /// <summary>Material_name.</summary>
+    public delegate* unmanaged[Cdecl]<nint, int, byte*> MaterialName;
+    /// <summary>(Check size reaches it.) The player&apos;s own models, which are no stage objects, as a handle the functions above take: SMS_PARTS_MARIO, SMS_PARTS_YOSHI (NULL till he has hatched) or SMS_PARTS_FLUDD. Not an object: give it to no other function. NULL none.</summary>
+    public delegate* unmanaged[Cdecl]<int, nint> PlayerPart;
+    /// <summary>Yoshi&apos;s body colour whatever fruit he last ate, as he shows it (color.a 0: the fruit&apos;s again). Kept till set again.</summary>
+    public delegate* unmanaged[Cdecl]<uint, int> YoshiColor;
+    /// <summary>(Check size reaches it.) The parts of this one model drawn with a material whose name holds `material` (NULL or &quot;&quot; every part) left out of drawing (hidden 1) or drawn again (0). Kept until set again; on a model shared by many actors, it holds for all of them. Returns how many parts.</summary>
+    public delegate* unmanaged[Cdecl]<nint, byte*, int, int> Hide;
+    /// <summary>(Check size reaches it.) Its model&apos;s vertex positions, as the model file has them (a vertex on one joint in that joint&apos;s frame, as it stands at rest): how many, one into out, and one moved to p. On a model shared by many actors, a move holds for all of them, until set again (put back what you move when you are done). 1 done, 0 not (no such vertex or model).</summary>
+    public delegate* unmanaged[Cdecl]<nint, int> VertexCount;
+    /// <summary>Vertex.</summary>
+    public delegate* unmanaged[Cdecl]<nint, int, float*, int> Vertex;
+    /// <summary>Set_vertex.</summary>
+    public delegate* unmanaged[Cdecl]<nint, int, float*, int> SetVertex;
+    /// <summary>(Check size reaches it.) Joint `name` of its model, and every joint under it, shrunk to nothing as the model is posed (hidden 1), so the parts on them are not seen; or shown again (0). This one actor&apos;s own models only (a character&apos;s far and close ones alike). Kept until set again or the stage changes. 1 done, 0 not (no such joint). A Pianta&apos;s palm-leaf hair: &quot;yashi_jnt&quot;, &quot;leafL_jnt&quot; and &quot;leafR_jnt&quot;.</summary>
+    public delegate* unmanaged[Cdecl]<nint, byte*, int, int> HideJoint;
+    /// <summary>(Check size reaches it.) What a character wears that is a model of its own (12 places: a Pianta&apos;s hat, glasses, moustache and the like): the model&apos;s name at place `index` (&quot;hatA_model&quot;; NULL if it wears nothing there), and that one left off (hidden 1: neither drawn nor moved) or put back (0). This one character only; kept until set again or the stage changes. 1 done, 0 not.</summary>
+    public delegate* unmanaged[Cdecl]<nint, int, byte*> WornName;
+    /// <summary>Hide_worn.</summary>
+    public delegate* unmanaged[Cdecl]<nint, int, int, int> HideWorn;
+    /// <summary>(Check size reaches it.) Its models&apos; animations held still (frozen 1), every one of them (skeletal, morph, colour, texture) kept at the frame it is at now, whatever its own code plays, so it stands as still as a picture; or let go (0). Its movement is not stopped (hold it with actor-&gt;set_velocity and set_position). Kept until let go or the stage changes. 1 done, 0 not (no actor, no model, or 64 already held).</summary>
+    public delegate* unmanaged[Cdecl]<nint, int, int> FreezeAnim;
+    /// <summary>A picture of the game&apos;s HUD shown as one of the mod&apos;s: the layout&apos;s picture pane named `pane` (up to 4 characters: &quot;c_ic&quot; the coin counter&apos;s coin, &quot;s_ic&quot; the Shines&apos;, &quot;d_ic&quot; the blue coins&apos;) drawn with `rgba` (8 bits each, w x h, powers of two from 4 to 256, rows from the top; copied) from the HUD&apos;s next draw, in every stage after. rgba NULL: the game&apos;s own again from the next stage. 1 done.</summary>
+    public delegate* unmanaged[Cdecl]<byte*, byte*, int, int, int> HudPicture;
+}
+
+/// <summary>SmsLevelInfo of sms_mod.h.</summary>
+[StructLayout(LayoutKind.Sequential)]
+public unsafe struct SmsLevelInfo
+{
+    /// <summary>Sizeof(SmsLevelInfo), set before asking</summary>
+    public uint Size;
+    /// <summary>Id.</summary>
+    public fixed byte Id[64];
+    /// <summary>Name.</summary>
+    public fixed byte Name[64];
+    /// <summary>Author.</summary>
+    public fixed byte Author[64];
+    /// <summary>Description.</summary>
+    public fixed byte Description[256];
+    /// <summary>Its folder: picture.png there is its picture, if it has one</summary>
+    public fixed byte Folder[260];
+    /// <summary>How many Shines it has (0: not known)</summary>
+    public int Shines;
+    /// <summary>How many blue coins</summary>
+    public int BlueCoins;
+    /// <summary>How many of its Shines this save file has</summary>
+    public int GotShines;
+    /// <summary>Got_blue_coins.</summary>
+    public int GotBlueCoins;
+}
+
+/// <summary>SmsLevelsApi of sms_mod.h.</summary>
+[StructLayout(LayoutKind.Sequential)]
+public unsafe struct SmsLevelsApi
+{
+    /// <summary>Size.</summary>
+    public uint Size;
+    /// <summary>SMS_LEVELS_MAGIC</summary>
+    public uint Magic;
+    /// <summary>How many custom levels are installed (looked for again each call), and the index-th, into out (out-&gt;size set). 1 done, 0 no such level. Sorted by name.</summary>
+    public delegate* unmanaged[Cdecl]<int> Count;
+    /// <summary>Info.</summary>
+    public delegate* unmanaged[Cdecl]<int, SmsLevelInfo*, int> Info;
+    /// <summary>Takes Mario to the index-th level now, as a stage exit does (the next stage load is there). Only while a stage is being played. 1 done, 0 not.</summary>
+    public delegate* unmanaged[Cdecl]<int, int> Enter;
+    /// <summary>The index of the level Mario is in, or -1.</summary>
+    public delegate* unmanaged[Cdecl]<int> Current;
+    /// <summary>Every custom level&apos;s Shines this save file has.</summary>
+    public delegate* unmanaged[Cdecl]<int> SpecialShines;
+    /// <summary>1: after a Shine in a level with episodes the next episode whose Shine Mario lacks starts (every one got: back as before), and a lost life in a custom level starts its stage again; 0: back where Mario came from for both (the default). Kept until changed, not saved: set it at load. Check size (offsetof) before using these two.</summary>
+    public delegate* unmanaged[Cdecl]<int, void> SetAfterShine;
+    /// <summary>After_shine.</summary>
+    public delegate* unmanaged[Cdecl]<int> AfterShine;
+}
+
+/// <summary>SmsBodiesApi of sms_mod.h.</summary>
+[StructLayout(LayoutKind.Sequential)]
+public unsafe struct SmsBodiesApi
+{
+    /// <summary>Size.</summary>
+    public uint Size;
+    /// <summary>SMS_BODIES_MAGIC</summary>
+    public uint Magic;
+    /// <summary>A body of `triangles` triangles (3 corners each, in its own units, in an order where (b - a) x (c - a) points out to the side Mario is on), copied, at most 1024. `ground` is its collision type as the stage&apos;s ground has them (TBGCheckData::mBGType: 0 plain, 3 ice, 0x0100 water...). Solid once placed; it lasts for this stage (gone when the stage changes or the mod unloads). 0 when it could not be made.</summary>
+    public delegate* unmanaged[Cdecl]<SmsMod*, System.Numerics.Vector3*, int, uint, uint> Create;
+    /// <summary>Where it is now: `place` turns and moves its corners into the world, as models-&gt;draw&apos;s place (rows: x y z, the fourth column where its origin goes). It stays there until placed again.</summary>
+    public delegate* unmanaged[Cdecl]<uint, float*, int> Place;
+    /// <summary>Out of the world (not solid) until placed again, or gone for good.</summary>
+    public delegate* unmanaged[Cdecl]<uint, int> Hide;
+    /// <summary>Destroy.</summary>
+    public delegate* unmanaged[Cdecl]<SmsMod*, uint, int> Destroy;
+    /// <summary>Whether the player (0; 1 split-screen co-op&apos;s player 2) stands on it now: 1 yes, 0 no.</summary>
+    public delegate* unmanaged[Cdecl]<uint, int, int> Standing;
+}
+
 /// <summary>SmsApi of sms_mod.h.</summary>
 [StructLayout(LayoutKind.Sequential)]
 public unsafe struct SmsApi
@@ -1718,4 +1858,10 @@ public unsafe struct SmsApi
     public SmsActorApi* Actor;
     /// <summary>API 1.8 (SMS_API_HAS(api, models))</summary>
     public SmsModelApi* Models;
+    /// <summary>API 1.9 (SMS_API_HAS(api, parts); check its magic)</summary>
+    public SmsPartsApi* Parts;
+    /// <summary>API 1.9 (SMS_API_HAS(api, levels); check its magic)</summary>
+    public SmsLevelsApi* Levels;
+    /// <summary>API 1.9 (SMS_API_HAS(api, bodies); check its magic)</summary>
+    public SmsBodiesApi* Bodies;
 }

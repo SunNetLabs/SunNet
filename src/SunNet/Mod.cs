@@ -34,6 +34,20 @@ public abstract unsafe class Mod
         }
     }
 
+    /// <summary>Loads another mod or unloads it, at the next frame and until the game closes. What the player chose in the Mods menu stays as it is. Mod API 1.9.</summary>
+    /// <param name="id">Its id.</param>
+    /// <param name="loaded">Whether it should be loaded.</param>
+    /// <returns>False when there is no such mod, or it is this one.</returns>
+    /// <exception cref="NotSupportedException">The game is older.</exception>
+    public static bool SetLoaded(string id, bool loaded)
+    {
+        NativeApi.Need(NativeApi.Table->Core, &NativeApi.Table->Core->SetModOn);
+        fixed (byte* text = NativeText.Bytes(id))
+        {
+            return NativeApi.Table->Core->SetModOn(NativeApi.Mod, text, loaded ? 1 : 0) != 0;
+        }
+    }
+
     /// <summary>The game loads the mod: add the handlers here. An exception refuses the load.</summary>
     protected internal abstract void OnLoad();
 

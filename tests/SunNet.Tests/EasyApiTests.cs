@@ -77,6 +77,43 @@ public sealed unsafe class EasyApiTests : IDisposable
     }
 
     [Fact]
+    public void MusicHasTwoChannels()
+    {
+        MusicClip stereo = MusicClip.Read(Wav(2, 16, [100, 300, -50, -150]), loopStart: 1);
+        Assert.Equal([100, 300, -50, -150], stereo.Samples.ToArray());
+        Assert.Equal((22050, 1), (stereo.Rate, stereo.LoopStart));
+        Assert.Equal([7, 7, 8, 8], MusicClip.Read(Wav(1, 16, [7, 8])).Samples.ToArray());
+        Assert.Throws<InvalidDataException>(() => MusicClip.Read(Wav(3, 16, [1, 2, 3])));
+        Assert.Throws<ArgumentException>(() => new MusicClip(new short[3], 22050));
+    }
+
+    [Fact]
+    public void ABodyGoesWithItsStage()
+    {
+        Vector3[] triangle = [Vector3.Zero, Vector3.UnitZ, Vector3.UnitX];
+        var first = new SolidBody(triangle);
+        var second = new SolidBody(triangle);
+        Assert.True(first.Place(Matrix4x4.Identity));
+        first.Dispose();
+        first.Dispose();
+        Assert.Equal([2u], FakeGame.Solid);
+        SmsEvStageLoading loading = default;
+        _ = FakeGame.Send(EventId.StageLoading, &loading);
+        Assert.Empty(FakeGame.Solid);
+        Assert.True(second.IsGone);
+        Assert.False(second.Place(Matrix4x4.Identity) || second.Hide() || second.IsStoodOn());
+
+        // Those of a mod that is loaded again go too.
+        _ = new SolidBody(triangle);
+        ModRuntime.Unload();
+        Assert.Empty(FakeGame.Solid);
+        _ = FakeGame.Load(new TestMod(() => { }));
+        var third = new SolidBody(triangle);
+        _ = FakeGame.Send(EventId.StageLoading, &loading);
+        Assert.True(third.IsGone);
+    }
+
+    [Fact]
     public void AColorHasItsPartsInOrder()
     {
         var color = new Color(1, 2, 3, 4);

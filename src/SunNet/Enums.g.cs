@@ -761,6 +761,8 @@ public enum PlayerParts : uint
     Head = 0x1,
     /// <summary>FLUDD (it still sprays)</summary>
     Fludd = 0x2,
+    /// <summary>His cap, or the hair drawn without it, left out in every view (not the diving helmet): a hat of a mod&apos;s own in its place</summary>
+    Cap = 0x4,
 }
 
 /// <summary>How text is drawn.</summary>

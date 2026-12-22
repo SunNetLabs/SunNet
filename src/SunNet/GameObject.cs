@@ -24,6 +24,9 @@ public readonly unsafe record struct GameObject(nint Address)
     /// <summary>What it is, among what the game's mod API knows by name.</summary>
     public ActorKind Kind => (ActorKind)Table->Actor->Kind(Address);
 
+    /// <summary>Its model, to change it part by part.</summary>
+    public ActorModel Model => new(Address);
+
     /// <summary>What state it is in.</summary>
     public ActorStates States => (ActorStates)Table->Actor->Flags(Address);
 

@@ -20,7 +20,7 @@ public sealed class CoverageTests
             .SelectMany(table => table.FieldType.GetElementType()!.GetFields()
                 .Where(f => f.FieldType.IsFunctionPointer)
                 .Select(f => $"{table.Name}->{f.Name}"))];
-        Assert.Equal(196, functions.Length);
+        Assert.Equal(231, functions.Length);
         Assert.Equal(LeftOut, functions.Where(f => !sources.Contains($"->{f}(", StringComparison.Ordinal)));
     }
 }

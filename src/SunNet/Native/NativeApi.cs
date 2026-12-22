@@ -6,6 +6,7 @@ namespace SunNet.Native;
 public static unsafe class NativeApi
 {
     private static SmsApi* _table;
+    private static SmsApi* _known;
     private static SmsMod* _mod;
     private static int _thread;
 
@@ -36,8 +37,21 @@ public static unsafe class NativeApi
     internal static void Attach(SmsMod* mod, SmsApi* table)
     {
         _mod = mod;
-        _table = table;
+        _table = Known(table);
         _thread = Environment.CurrentManagedThreadId;
+    }
+
+    /// <summary>Checks that the game has something newer than API 1.8.</summary>
+    /// <param name="table">The table it is in: null on a game without it.</param>
+    /// <param name="function">Its place in the table, for a table that an older game has without it.</param>
+    /// <exception cref="NotSupportedException">The game does not have it.</exception>
+    internal static void Need(void* table, void* function = null)
+    {
+        // A table starts with its size.
+        if (table is null || (function is not null && ((byte*)function - (byte*)table) + sizeof(nint) > *(uint*)table))
+        {
+            throw new NotSupportedException($"The game has mod API {Game.ApiVersion}, and this came later: update the game.");
+        }
     }
 
     /// <summary>Writes to the game's log, from any thread.</summary>
@@ -57,5 +71,37 @@ public static unsafe class NativeApi
         nint text = Marshal.StringToCoTaskMemUTF8(message.Replace("%", "%%", StringComparison.Ordinal));
         table->Core->Log(mod, (int)level, (byte*)text);
         Marshal.FreeCoTaskMem(text);
+    }
+
+    /// <summary>The game's list of tables as this library knows it: null for those an older game does not have.</summary>
+    private static SmsApi* Known(SmsApi* game)
+    {
+        if (_known is null)
+        {
+            _known = (SmsApi*)NativeMemory.Alloc((nuint)sizeof(SmsApi));
+        }
+
+        NativeMemory.Clear(_known, (nuint)sizeof(SmsApi));
+        NativeMemory.Copy(game, _known, Math.Min(game->Size, (nuint)sizeof(SmsApi)));
+
+        // Some builds of the game have tables of their own in between: these are found by their magic number.
+        _known->Parts = (SmsPartsApi*)Find(game, SmsConstants.PartsMagic);
+        _known->Levels = (SmsLevelsApi*)Find(game, SmsConstants.LevelsMagic);
+        _known->Bodies = (SmsBodiesApi*)Find(game, SmsConstants.BodiesMagic);
+        return _known;
+    }
+
+    private static void* Find(SmsApi* game, uint magic)
+    {
+        var end = (uint**)((byte*)game + game->Size);
+        for (uint** table = (uint**)&game->Models + 1; table < end; table++)
+        {
+            if (*table is not null && (*table)[1] == magic)
+            {
+                return *table;
+            }
+        }
+
+        return null;
     }
 }

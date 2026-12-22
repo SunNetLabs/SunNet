@@ -4,14 +4,14 @@ The three stages are complete. What comes next is what mods need.
 
 ## Stage 1: the game's mod API
 
-- [x] Every table, struct and enum of mod API 1.8, checked against the C header and in the game
+- [x] Every table, struct and enum of mod API 1.9, checked against the C header and in the game
 - [x] The 76 events, with what may be changed and cancelled
 - [x] Mods as native libraries, exceptions kept from the game, `await` on the game's thread
-- [x] An easy C# API over the 196 functions: player, camera, drawing, input, settings, files, net, world, water, actors, models
+- [x] An easy C# API over the 231 functions: player, camera, drawing, input, settings, files, net, world, water, actors, models, levels, solid bodies
 - [x] Custom events and services between mods
 - [x] A project template and a first playable example
 - [x] Scripts: `.cs` files compiled and reloaded while the game runs
-- [ ] Mod API 1.9, once it is released
+- [x] Mods made with API 1.9 load in games of API 1.8, and are told what those lack
 
 ## Stage 2: the game's own objects
 
@@ -29,9 +29,10 @@ The three stages are complete. What comes next is what mods need.
 
 ## Known limits
 
-- The header calls `WATER_LAND` cancellable, but the game ignores the answer in API 1.8: the event has no `Cancel`.
+- The header calls `WATER_LAND` cancellable, but the game ignores the answer in API 1.9: the event has no `Cancel`.
 - What the header calls the floor below Mario is three heights in the game: `Player.FloorHeight` and `Player.WaterHeight` tell them apart.
 - The commands of `Net` are tested without a multiplayer game: what they send is checked, not yet what players see.
+- `SolidBody` carries Mario up and down only: what slides goes from under him.
 - Each version of a script stays in memory until the game closes: the game may still hold an address in it. It is small, and only making a script does it.
 - Scripts cannot use NuGet packages.
 - The game's own objects may change with any update of the game. What is gone is told by name.

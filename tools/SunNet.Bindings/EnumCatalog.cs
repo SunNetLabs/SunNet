@@ -69,6 +69,7 @@ internal static class EnumCatalog
     {
         "SMS_MOD_API_MAJOR", "SMS_MOD_API_MINOR", "SMS_MOD_API_PRERELEASE", "SMS_CONTINUE", "SMS_CANCEL", "SMS_EPISODE_SELECT",
         "SMS_NET_MAX_PLAYERS", "SMS_NET_ALL", "SMS_GOOP_TINTS", "SMS_FILES_MOD", "SMS_FILES_CURRENT", "SMS_HELD_FLUDD_MAGIC",
+        "SMS_PARTS_MAGIC", "SMS_PARTS_MARIO", "SMS_PARTS_YOSHI", "SMS_PARTS_FLUDD", "SMS_LEVELS_MAGIC", "SMS_BODIES_MAGIC",
     };
 
     /// <summary>The constants of each enum. Every number of the header goes to one enum, or is one of <see cref="Constants"/>.</summary>

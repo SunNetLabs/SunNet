@@ -6,6 +6,7 @@ namespace SunNet.SmokeMod;
 public sealed class SmokeMod : Mod
 {
     private readonly StageChecks _stage = new();
+    private readonly NewerChecks _newer = new();
     private int _frames;
     private int _ticks;
     private int _playing;
@@ -16,7 +17,7 @@ public sealed class SmokeMod : Mod
         Checks.Expect("tables", "awaits", "nozzle", "outside a stage", "in a stage", "drawing", "later");
         SmsApi* api = NativeApi.Table;
         Log.Info($"SMOKE api {api->Major}.{api->Minor}, id {Id}, folder {Folder}, version {Info("version")}, missing {Info("nothing") ?? "null"}, 100% of the text");
-        Checks.Equal("api", api->Size, (uint)sizeof(SmsApi));
+        Checks.True(api->Size == (uint)sizeof(SmsApi) || (!NewerChecks.IsNewer && api->Size < (uint)sizeof(SmsApi)));
         CheckTable("core", api->Core, api->Core->Size, sizeof(SmsCoreApi));
         CheckTable("game", api->Game, api->Game->Size, sizeof(SmsGameApi));
         CheckTable("player", api->Player, api->Player->Size, sizeof(SmsPlayerApi));
@@ -33,6 +34,13 @@ public sealed class SmokeMod : Mod
         CheckTable("water", api->Water, api->Water->Size, sizeof(SmsWaterApi));
         CheckTable("actor", api->Actor, api->Actor->Size, sizeof(SmsActorApi));
         CheckTable("models", api->Models, api->Models->Size, sizeof(SmsModelApi));
+        if (NewerChecks.IsNewer)
+        {
+            CheckTable("parts", api->Parts, api->Parts->Size, sizeof(SmsPartsApi));
+            CheckTable("levels", api->Levels, api->Levels->Size, sizeof(SmsLevelsApi));
+            CheckTable("bodies", api->Bodies, api->Bodies->Size, sizeof(SmsBodiesApi));
+        }
+
         Checks.Done("tables");
 
         EveryEvent.Subscribe();
@@ -44,11 +52,13 @@ public sealed class SmokeMod : Mod
         _ = ComeBack();
         LoadChecks.Run();
         _stage.Start();
+        _newer.Start();
     }
 
     private static unsafe void CheckTable(string name, void* table, uint size, int expected, int unused = 0)
     {
-        Checks.Equal(name, size, (uint)expected);
+        // The tables of an older game end sooner.
+        Checks.Equal(name, NewerChecks.IsNewer ? size : Math.Max(size, (uint)expected), (uint)expected);
         int missing = 0;
         for (int i = 1; i < size / sizeof(nint); i++)
         {
@@ -124,5 +134,6 @@ public sealed class SmokeMod : Mod
         _playing += _playing > 0 ? 1 : 0;
         CheckNozzle(_playing - 400);
         _stage.Tick(_playing);
+        _newer.Tick(_playing);
     }
 }

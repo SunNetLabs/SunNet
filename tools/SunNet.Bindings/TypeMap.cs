@@ -34,6 +34,7 @@ internal static partial class TypeMap
         ["SmsColor"] = "uint",
         ["SmsMesh"] = "uint",
         ["SmsTexture"] = "uint",
+        ["SmsBody"] = "uint",
         ["SmsMod"] = "SmsMod",
     };
 

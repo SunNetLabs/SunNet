@@ -14,6 +14,9 @@ public static unsafe class ModRuntime
     /// <summary>The number of its beta, 0 for a release.</summary>
     public const uint ApiPrerelease = SmsConstants.ModApiPrerelease;
 
+    /// <summary>The oldest game a mod loads in. What came after it is checked for when it is used: <see cref="NativeApi.Need"/>.</summary>
+    internal const int OldestMinor = 8;
+
     private static Mod? _mod;
     private static bool _guarded;
 
@@ -28,9 +31,9 @@ public static unsafe class ModRuntime
             ArgumentNullException.ThrowIfNull(create);
             var table = (SmsApi*)api;
             NativeApi.Attach((SmsMod*)mod, table);
-            if (table->Minor < SmsConstants.ModApiMinor)
+            if (table->Minor < OldestMinor)
             {
-                Log.Error($"This mod needs mod API {SmsConstants.ModApiMajor}.{SmsConstants.ModApiMinor}, and the game has {table->Major}.{table->Minor}: update the game.");
+                Log.Error($"This mod needs mod API {SmsConstants.ModApiMajor}.{OldestMinor}, and the game has {table->Major}.{table->Minor}: update the game.");
                 return 1;
             }
 

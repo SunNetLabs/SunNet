@@ -76,6 +76,9 @@ public static unsafe class Game
     /// <summary>The parts of the game's HUD hidden now, by this mod or anything else.</summary>
     public static HudParts HiddenHud => (HudParts)Table->Game->HudHidden();
 
+    /// <summary>The version of the game's mod API. A mod loads from 1.8 on: ask before using what came later.</summary>
+    public static Version ApiVersion => new(Table->Major, Table->Minor);
+
     /// <summary>The build of the game: its commit.</summary>
     public static string Build => NativeText.Read(Table->Core->GameBuild()) ?? "";
 
@@ -91,6 +94,42 @@ public static unsafe class Game
     {
         Undo.Note(nameof(HideHud), static () => HideHud(HudParts.None));
         Table->Game->SetHudHidden(Self, (uint)parts);
+    }
+
+    /// <summary>Shows a picture of the mod in place of one of the HUD's, from its next drawing on, until this mod is unloaded. Mod API 1.9.</summary>
+    /// <param name="pane">The name of the HUD's: "c_ic" is the coin of the counter, "s_ic" the Shine, "d_ic" the blue coin.</param>
+    /// <param name="rgba">The red, green, blue and alpha of each pixel, from the top left. Empty for the game's own again, from the next stage.</param>
+    /// <param name="width">Its width: a power of two, 4 to 256.</param>
+    /// <param name="height">Its height: a power of two, 4 to 256.</param>
+    /// <exception cref="NotSupportedException">The game is older.</exception>
+    public static bool SetHudPicture(string pane, ReadOnlySpan<byte> rgba, int width = 0, int height = 0)
+    {
+        Need(Table->Parts);
+        if (!rgba.IsEmpty)
+        {
+            Pixels.Check(rgba, width, height);
+            Undo.Note((nameof(SetHudPicture), pane), () => SetHudPicture(pane, []));
+        }
+
+        fixed (byte* text = NativeText.Bytes(pane))
+        fixed (byte* pixels = rgba)
+        {
+            return Table->Parts->HudPicture(text, pixels, width, height) != 0;
+        }
+    }
+
+    /// <summary>Has FLUDD say something in his balloon, with his voice, whether Mario has him or not. Mod API 1.9.</summary>
+    /// <param name="text">What: plain letters without accents, 3 lines of about 30, cut with '\n'.</param>
+    /// <param name="time">How long it stays, or null for as long as the game's own would.</param>
+    /// <returns>False when he cannot now: the game itself has him talk, or no stage is played. Ask again later.</returns>
+    /// <exception cref="NotSupportedException">The game is older.</exception>
+    public static bool FluddSays(string text, TimeSpan? time = null)
+    {
+        Need(Table->Game, &Table->Game->FluddSays);
+        fixed (byte* words = NativeText.Bytes(text))
+        {
+            return Table->Game->FluddSays(words, (float)(time?.TotalSeconds ?? 0)) != 0;
+        }
     }
 
     /// <summary>Whether the file has a Shine.</summary>

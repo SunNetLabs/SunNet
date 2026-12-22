@@ -37,7 +37,14 @@ internal sealed record EventProperty(string Name, string Type, string Getter, st
             _ => (TypeMap.Map(field.Type, model), value, "value"),
         };
         string? with = EventCatalog.SetWith.GetValueOrDefault(key);
-        string? body = !changeable ? null : with is null ? $"set => {value} = {setter};" : $"set {{ {value} = {setter}; {with} }}";
-        return new EventProperty(name, type, getter, body, field.Doc);
+        if (EventCatalog.CameWith.TryGetValue(key, out string? table))
+        {
+            getter = $"NativeApi.Table->{table} is null ? default : {getter}";
+            with = $"NativeApi.Need(NativeApi.Table->{table}); {with}".TrimEnd();
+        }
+
+        // What comes with a field is done first: it may refuse it.
+        string? body = !changeable ? null : with is null ? $"set => {value} = {setter};" : $"set {{ {with} {value} = {setter}; }}";
+        return new EventProperty(name, type, getter, body, EventCatalog.Docs.GetValueOrDefault(key, field.Doc));
     }
 }

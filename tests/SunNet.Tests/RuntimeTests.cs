@@ -129,6 +129,56 @@ public sealed class RuntimeTests : IDisposable
         Assert.Contains("update the game", Assert.Single(FakeGame.Lines));
     }
 
+    /// <summary>A mod loads in a game of API 1.8, and is told what that game does not have.</summary>
+    [Fact]
+    public unsafe void WhatAnOlderGameLacksIsTold()
+    {
+        string? text = "none read";
+        Assert.Equal(0, FakeGame.Load(
+            new TestMod(() => Events.Talk += e =>
+            {
+                text = e.Text;
+                e.Message = 5;
+                e.Text = "never written";
+            }),
+            8));
+        Assert.Equal(new Version(1, 8), Game.ApiVersion);
+        Assert.Throws<NotSupportedException>(() => Mod.SetLoaded("other", true));
+        Assert.Throws<NotSupportedException>(() => Player.Model);
+        Assert.Throws<NotSupportedException>(() => Levels.All);
+        Assert.Throws<NotSupportedException>(() => new SolidBody([default, default, default]));
+
+        // An older game's payload ends before the text.
+        SmsEvTalk talk = default;
+        talk.Text = (byte*)42;
+        _ = FakeGame.Send(EventId.Talk, &talk);
+        Assert.Null(text);
+        Assert.Equal(5u, talk.Message);
+        Assert.Equal(42, (nint)talk.Text);
+        Assert.Contains("mod API 1.8", Assert.Single(FakeGame.Lines));
+    }
+
+    [Fact]
+    public unsafe void TextIsGivenToATalk()
+    {
+        _ = FakeGame.Load(new TestMod(() => Events.Talk += e => e.Text = "Hello"));
+        SmsEvTalk talk = default;
+        _ = FakeGame.Send(EventId.Talk, &talk);
+        Assert.Equal("Hello", NativeText.Read(talk.Text));
+        Assert.True(Mod.SetLoaded("other", true));
+        Assert.False(Mod.SetLoaded("nobody", true));
+    }
+
+    /// <summary>A build of the game may have a table of its own before those that came with API 1.9.</summary>
+    [Fact]
+    public unsafe void TablesAreFoundByTheirNumber()
+    {
+        _ = FakeGame.Load(new TestMod(() => { }), moved: true);
+        Assert.Equal(SmsConstants.PartsMagic, (int)NativeApi.Table->Parts->Magic);
+        Assert.True(NativeApi.Table->Levels is null);
+        Assert.Equal(SmsConstants.BodiesMagic, (int)NativeApi.Table->Bodies->Magic);
+    }
+
     private static unsafe void Frame() => _ = FakeGame.Send(EventId.Frame);
 
     [Fact]

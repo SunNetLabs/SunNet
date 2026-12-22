@@ -59,7 +59,7 @@ internal static class EveryEvent
         Events.FlagChanged += e => Seen.Add(EventId.FlagChanged, $"{e.Id} {e.Old} {e.Value}");
         Events.Sound += e => Seen.Add(EventId.Sound, $"{e.Id} {e.IsSystem} {e.HasPosition} {e.Position}");
         Events.Music += e => Seen.Add(EventId.Music, $"{e.Id} {e.Starting}");
-        Events.Talk += e => Seen.Add(EventId.Talk, $"{e.Phase} {e.Npc} {e.Message} {e.IsLast}");
+        Events.Talk += e => Seen.Add(EventId.Talk, $"{e.Phase} {e.Npc} {e.Message} {e.IsLast} {e.Text}");
         Events.Pause += e => Seen.Add(EventId.Pause, $"{e.Paused} {e.Kind}");
         Events.ModeChanged += e => Seen.Add(EventId.ModeChanged, $"{e.From} {e.To}");
         Events.CutsceneEnd += e => Seen.Add(EventId.CutsceneEnd, $"{e.Name} {e.Actor} {e.Forced}");

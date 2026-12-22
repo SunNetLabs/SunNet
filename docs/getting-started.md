@@ -218,6 +218,26 @@ Data that comes with the mod is under `Mod.Folder`.
 | `Net` | Multiplayer games: commands of the host for the players' games |
 | `CustomEvent`, `Services` | Talk to other mods |
 
+A newer game, of mod API 1.9, has these too:
+
+| | |
+| --- | --- |
+| `Levels` | The levels the player added: list them, enter one |
+| `SolidBody` | Solid shapes that move: a lift, a raft. Draw a `Mesh` with it |
+| `GameObject.Model`, `Player.Model` | A model part by part: colour it, hide it, take off a hat, find where a hand is |
+| `Sound.PlayMusic` | Your own music, from a WAV file with `MusicClip.Load` |
+| `Game.FluddSays`, `TalkEvent.Text` | Your own words for FLUDD, and for the characters |
+| `Image.FromDisc`, `Game.SetHudPicture` | A picture of the player's disc, and your own on the HUD |
+
+Your mod still loads in a game of API 1.8. There, they throw a `NotSupportedException`. To do without them, ask first:
+
+```csharp
+if (Game.ApiVersion >= new Version(1, 9))
+{
+    Game.FluddSays("Follow that road!");
+}
+```
+
 **[The game's own objects](game-objects.md)** goes further: the classes of the game itself in C#, to change what a coin does or make an actor the game never had. **[Hooks](hooks.md)** put a method of yours in place of any of 12,400 functions of the game.
 
 [samples/AirJump](../samples/AirJump/AirJumpMod.cs) is a whole mod in a hundred lines: a jump in the air on FLUDD's water, with settings, a key, a panel, a sound and a splash.
@@ -226,6 +246,7 @@ Data that comes with the mod is under `Mod.Folder`.
 
 - **The mod is not in the Mods menu.** The game looks for `mods/<id>/mod.ini` and `mods/<id>/bin/windows-x86_64/<id>.dll`. Its log says what it found.
 - **"This mod needs mod API 1.8"** in the log: update the game in the launcher.
+- **"this came later: update the game"** in the log: the mod uses something of API 1.9 in an older game.
 - **The linker is not found** when you publish: install the C++ tools of Visual Studio, above.
 - **"needs a mod that runs csharp scripts"** in the Mods menu: C# Scripts is missing or off.
 - **Your code fails**: the log has the exception, under your mod's id.

@@ -1543,7 +1543,7 @@ public readonly unsafe ref struct PlayerSpawnEvent : IGameEvent<PlayerSpawnEvent
     public System.Numerics.Vector3 Position
     {
         get => Data->Position;
-        set { Data->Position = value; HasPosition = true; }
+        set { HasPosition = true; Data->Position = value; }
     }
 
     /// <summary>Degrees, as SmsPlayer&apos;s; changeable</summary>
@@ -1979,6 +1979,13 @@ public readonly unsafe ref struct TalkEvent : IGameEvent<TalkEvent>
 
     /// <summary>TalkPhase.Message: the talk ends after this one</summary>
     public bool IsLast => Data->Last != 0;
+
+    /// <summary>What the balloon says in place of the message, for TalkPhase.Start or TalkPhase.Message; null for the message. Plain letters without accents: words are cut into lines of 30, &apos;\n&apos; starts one, and each 3 lines are a page. Mod API 1.9: setting it on an older game throws NotSupportedException.</summary>
+    public string? Text
+    {
+        get => NativeApi.Table->Parts is null ? default : NativeText.Read(Data->Text);
+        set { NativeApi.Need(NativeApi.Table->Parts); Data->Text = NativeText.Keep(value); }
+    }
 
     private SmsEvTalk* Data => (SmsEvTalk*)_context->Event->Data;
 

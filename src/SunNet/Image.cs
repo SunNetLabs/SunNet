@@ -37,6 +37,22 @@ public sealed unsafe class Image : IDisposable
         }
     }
 
+    /// <summary>Loads a picture of the game from the player's own disc: a mod shows it without carrying it. Load it once. Mod API 1.9.</summary>
+    /// <param name="file">The file of the disc: "data/game_6.szs".</param>
+    /// <param name="member">The picture in that file when it is an archive: "timg/x.bti".</param>
+    /// <exception cref="FileNotFoundException">There is no such picture.</exception>
+    /// <exception cref="NotSupportedException">The game is older.</exception>
+    public static Image FromDisc(string file, string? member = null)
+    {
+        Need(Table->Draw, &Table->Draw->ImageFromDisc);
+        fixed (byte* path = NativeText.Bytes(file))
+        fixed (byte* inside = NativeText.Bytes(member))
+        {
+            uint handle = Table->Draw->ImageFromDisc(Self, path, inside);
+            return handle != 0 ? new Image(handle) : throw new FileNotFoundException("The disc has no such picture.", member is null ? file : $"{file}/{member}");
+        }
+    }
+
     /// <summary>Makes an image from pixels.</summary>
     /// <param name="rgba">The red, green, blue and alpha of each pixel, from the top left.</param>
     /// <param name="width">Its width.</param>
