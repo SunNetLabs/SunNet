@@ -96,7 +96,7 @@ public static unsafe class Levels
     {
         var info = new SmsLevelInfo { Size = (uint)sizeof(SmsLevelInfo) };
         return Table->Levels->Info(index, &info) == 0 ? null : new CustomLevel(
-            NativeText.Read(info.Id, 64), NativeText.Read(info.Name, 64), NativeText.Read(info.Author, 64), NativeText.Read(info.Description, 256),
+            NativeText.Read(info.Id, 64), NativeText.ReadFromFile(info.Name, 64), NativeText.ReadFromFile(info.Author, 64), NativeText.ReadFromFile(info.Description, 256),
             NativeText.Read(info.Folder, 260), info.Shines, info.BlueCoins, info.GotShines, info.GotBlueCoins);
     }
 }

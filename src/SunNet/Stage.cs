@@ -13,7 +13,7 @@ public static unsafe class Stage
 
     /// <summary>The name of a stage: "DELFINO PLAZA". Empty when it has none, and while the game starts: not in OnLoad.</summary>
     /// <param name="area">The stage.</param>
-    public static string NameOf(Area area) => NativeText.Read(Table->Game->AreaName((int)area)) ?? "";
+    public static string NameOf(Area area) => NativeText.ReadFromFile(Table->Game->AreaName((int)area)) ?? "";
 
     /// <summary>The object of a name, or none (<see cref="GameObject.IsNone"/>).</summary>
     /// <param name="name">The name the stage gives it, often in Japanese.</param>
